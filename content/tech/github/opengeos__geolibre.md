@@ -1,7 +1,7 @@
 ---
 id: github:opengeos/GeoLibre
 name: GeoLibre
-quadrant: Languages
+quadrant: Platforms
 ring: Discovered
 source: GitHub
 discovered_by: scraper
@@ -11,7 +11,7 @@ company: null
 stars: 671
 momentum: 42
 tags: ["typescript"]
-topics: []
+topics: ["Geospatial"]
 archived_at: null
 first_seen: 2026-07-28
 last_seen: 2026-07-30
