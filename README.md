@@ -2,6 +2,12 @@
 
 A self-hosted technology radar that automatically discovers emerging technologies from GitHub Trending, Reddit, and RSS feeds, then lets you curate them through a CLI and view the results as an interactive static dashboard.
 
+Alongside the radar sit a handful of companion pages that share its data and
+topic vocabulary: a **Learning Library** (books, articles, videos,
+certifications, conferences), **Projects**, **People**, a **Tool Similarity**
+explorer, and a **Discover** page that matches a free-text idea against all of
+them at once.
+
 ---
 
 ## How it works
@@ -15,7 +21,7 @@ RSS Feeds         ┘                       ▲
 
 1. **Discovery** — `runner.py` runs all scrapers, deduplicates across sources using canonical GitHub URLs, and writes one Markdown file (YAML frontmatter + a free-text description body) per technology into `content/tech/`.
 2. **Curation** — `radar.py` lets you triage the inbox (`Discovered` ring), promote items to `Assess`, `Trial`, or `Adopted`, archive dead tech, assign topics, and fix metadata. Every change rebuilds `data/radar.json` automatically.
-3. **Deploy** — `build_site.py` assembles a self-contained `site/` folder you can push to GitHub Pages, Netlify, or serve locally.
+3. **Deploy** — `build_site.py` assembles a self-contained `site/` folder. A GitHub Action (`.github/workflows/deploy.yml`) runs discovery daily and publishes `site/` to GitHub Pages automatically; you can also serve it locally or host it anywhere static.
 
 ---
 
@@ -77,10 +83,28 @@ python radar.py demote <id-or-name>           # send back to Discovered
 python radar.py set <id-or-name> quadrant Platforms
 python radar.py set <id-or-name> company "Anthropic"
 python radar.py set <id-or-name> topics "AI,Agents"   # curated topics
+python radar.py set <id-or-name> description "..."    # also: momentum
 python radar.py archive <id-or-name>          # move to Archived (dated)
+
+python radar.py add "<Name>" --url <url> --quadrant Tools \
+    --description "..." --company "..."       # manual add (discovered_by: manual)
+python radar.py stale                         # inbox items not seen in 30+ days
+python radar.py stale --days 60 --archive     # …and archive them after confirming
 ```
 
-Items can be referenced by exact id (`github:oven-sh/bun`), exact name (`Bun`), or a unique partial name (`uv`).
+Items can be referenced by exact id (`github:oven-sh/bun`), exact name (`Bun`), or a unique partial name (`uv`); an ambiguous partial is rejected with the list of matches.
+
+`add` writes a new file under `content/tech/manual/` (or under the `--source`
+label you give) — open the item's real docs or repo and write a genuine
+one-to-two-sentence description rather than pasting a tagline.
+
+> **Don't commit the regenerated JSON.** `radar.py` rewrites `data/radar.json`
+> after every command as a side effect, but `data/radar.json`,
+> `data/learning.json`, `data/projects.json`, and `data/people.json` are build
+> artifacts that `build_site.py` regenerates at deploy time. Commit only the
+> per-item source files under `content/` (e.g. `git add content/tech/`, or
+> `git checkout data/radar.json` before committing). The daily discovery Action
+> commits a fresh `radar.json` on its own schedule.
 
 ### `build_site.py` — Deploy
 
@@ -88,7 +112,14 @@ Items can be referenced by exact id (`github:oven-sh/bun`), exact name (`Bun`), 
 python build_site.py    # produces ./site/ ready for static hosting
 ```
 
-Strips the `export default` from `dashboard.jsx` so it runs under the CDN/Babel setup without a build step. It also copies `config.js` (which ships as `window.RADAR_EDIT = false`), keeping the deployed dashboard read-only.
+Rebuilds `radar.json`, `learning.json`, `projects.json`, and `people.json` from
+their `content/` sources, then copies every page (`index.html`,
+`learning.html`, `similarity.html`, `projects.html`, `people.html`,
+`discover.html`) plus their data into `site/`. Optional similarity matrices
+(`data/*similarity.json`) and project artifacts are shipped when present.
+Strips the `export default` from `dashboard.jsx` / `learning.jsx` so they run
+under the CDN/Babel setup without a build step, and copies `config.js` (which
+ships as `window.RADAR_EDIT = false`), keeping the deployed dashboard read-only.
 
 ### `edit_server.py` — Curate in the browser
 
@@ -112,14 +143,19 @@ machine, only while `edit_server.py` is running.
 
 ## Tests
 
-The pure logic in `radar_core.py` — canonical-URL dedup, star-trend, topic
-normalization, id/path mapping — is covered by a stdlib `unittest` suite. No
-third-party packages, nothing touches disk.
+A stdlib `unittest` suite covers the pure logic: `radar_core.py`
+(canonical-URL dedup, star-trend, topic normalization, id/path mapping),
+`learning_core.py` (schema, Markdown parse/serialize, conference editions),
+the Calibre sync, and the Projects and People builders. No third-party
+packages, nothing touches disk.
 
 ```bash
 python -m unittest discover -s tests       # run everything
 python -m unittest tests.test_radar_core   # one module
 ```
+
+Modules: `test_radar_core`, `test_learning_core`, `test_calibre_sync`,
+`test_projects`, `test_people`.
 
 CI runs these before discovery or deploy, so a regression in the core can't
 ship to the published radar.
@@ -149,13 +185,19 @@ Archiving stamps `archived_at`, so the graveyard can be filtered by age
 ### Topics
 
 A curated, controlled vocabulary assigned per item, separate from the
-free-form `tags` scrapers emit: `AI` · `ML` · `Agents` · `Skills` ·
-`Prompts` · `Trading` · `Quant` · `RAG` · `Data Feeds` (extend `TOPICS` in
-`radar_core.py`). Filter by topic in the dashboard or with `list --topic <name>`.
+free-form `tags` scrapers emit. Currently: `AI` · `ML` · `Agents` · `Skills` ·
+`Prompts` · `Trading` · `Quant` · `RAG` · `Data Feeds` · `OCR` · `Sales` ·
+`STT` · `Tokenomics` · `Music` · `CNC` · `3D Printing` · `Wearables`.
+`TOPICS` in `radar_core.py` is the source of truth — extend it there. Filter by topic in the dashboard or with `list --topic <name>`.
 The same vocabulary is reused by the Learning Library below, so a book,
 article, video, and a technology can share a topic tag.
 
 ### Item schema
+
+Each technology is stored as `content/tech/<source>/<slug>.md`: YAML
+frontmatter for the fields below, with the `description` as the Markdown body.
+`runner.py --build` and every `radar.py` command aggregate them into `data/radar.json`, where an item looks
+like:
 
 ```json
 {
@@ -165,6 +207,7 @@ article, video, and a technology can share a topic tag.
   "quadrant": "Tools",
   "ring": "Trial",
   "source": "GitHub",
+  "discovered_by": "scraper",
   "url": "https://github.com/oven-sh/bun",
   "canonical_url": "github.com/oven-sh/bun",
   "also_seen": [
@@ -174,6 +217,8 @@ article, video, and a technology can share a topic tag.
   "stars": 78900,
   "momentum": 72,
   "tags": ["runtime"],
+  "topics": ["Skills"],
+  "archived_at": null,
   "first_seen": "2026-05-21",
   "last_seen": "2026-05-23",
   "stars_history": { "2026-05-21": 78900, "2026-05-23": 78950 },
@@ -182,7 +227,7 @@ article, video, and a technology can share a topic tag.
 }
 ```
 
-`trend` and `trend_delta` are computed by `runner.py` at build time from `stars_history` — they are not stored in the per-item files.
+`trend` and `trend_delta` are computed by `runner.py` at build time from `stars_history` — they are not stored in the per-item files. `discovered_by` is `scraper` or `manual` (set by `radar.py add`); `tags` are free-form scraper output, `topics` are curated from the `TOPICS` vocabulary; `archived_at` is stamped by `archive`.
 
 ---
 
@@ -196,10 +241,18 @@ conferences** — alongside the technologies they relate to. Hand-curated in Mar
 `learning.py` (the `learning-manage` skill):
 
 ```bash
-python learning.py list --status Reading    # what's in progress
+python learning.py list --status Reading    # what's in progress (also --type, --topic)
+python learning.py show <id-or-title>       # full detail for one item
+python learning.py find <text>              # search title / author / blurb
 python learning.py status <id-or-title> Read
 python learning.py rate <id-or-title> 5
-python learning.py add "<Title>" --type book --author "..." --topics "ML,AI"
+python learning.py set <id-or-title> pages_read 120
+python learning.py shelve <id-or-title> --note "after the exam"
+python learning.py add "<Title>" --type book --author "..." --topics "ML,AI" \
+    --blurb "..."                           # also --url --source --year --pages
+                                            # --minutes --duration --price --recurrence
+python learning.py edition <conference> --year 2027 --dates "2027-06-12..06-17" \
+    --location "..." --status Announced --cfp "..."   # record a conference year
 ```
 
 The CLI writes the `content/learning/*.md` source **and** refreshes
@@ -405,8 +458,8 @@ Prose body — what the project does. This is the text the recommender embeds,
 and its first paragraph becomes the card blurb.
 ```
 
-`topics` draws from the same `TOPICS` vocabulary as the tech radar and Reading
-List, so a project, a book, and a technology can share a topic tag.
+`topics` draws from the same `TOPICS` vocabulary as the tech radar and Learning
+Library, so a project, a book, and a technology can share a topic tag.
 
 ### Recommender quality
 
@@ -499,13 +552,93 @@ compare against the TF-IDF fallback — otherwise it falls back automatically.
 
 ---
 
+## Tool Similarity
+
+`web/similarity.html` builds a tool↔tool similarity matrix over every
+non-archived radar item so you can see which tools compete in the same space.
+It offers four views — force-directed graph, heatmap, per-tool nearest
+neighbours, and a 2-D (classical MDS) scatter — with the shared terms behind
+each link shown as the "why".
+
+Out of the box it uses in-browser TF-IDF (lexical). Running
+`build_similarity.py` writes `data/similarity.json`, a semantic-embedding
+matrix the page prefers when present, catching competitors that describe
+themselves in different words. `build_similarity.py` picks the best backend
+installed — `sentence-transformers` → `model2vec` → scikit-learn TF-IDF →
+pure-Python TF-IDF — so it always runs, and it also writes the
+`project_similarity.json` / `people_similarity.json` companions described above.
+
+```bash
+python build_similarity.py   # optional quality upgrade for Similarity, Projects, People
+```
+
+---
+
+## Discover (prototype)
+
+`web/discover.html` answers "paste a description of what you're building, find
+what's most similar." It vectorises the text into one shared TF-IDF space over
+five corpora — **Technology**, **Projects**, **People**, **Learning**, and the
+**Risks, issues & opportunities** (RIO) register rows from every project — and
+re-ranks live on each keystroke. Three views:
+
+- **Columns** — the top match per category as a hero card.
+- **Radar** — your idea at the centre, matches as blips (sector = category,
+  distance = match strength), plus an auto-assembled "build kit".
+- **Map** — a cross-category knowledge graph of item↔item similarity. Click a
+  node to inspect and expand its neighbours, hover an edge for its score and
+  shared terms, and filter by radar ring / learning status (the *Everything*
+  scope hides the Discovered inbox by default).
+
+The view, the description, and every map setting live in the URL hash, so links
+are shareable and back/forward walks an exploration. The page reads the live
+`data/*.json` when served next to it and falls back to an inline seed
+otherwise.
+
+---
+
+## Claude skills
+
+Three Claude Code skills (in `.claude/commands/`, mirrored for other agents in
+`.agents/skills/`) wrap the CLIs. Route by what the item *is*:
+
+| Skill | For | Drives |
+|---|---|---|
+| `radar-manage` | Technologies — tools, libraries, platforms, languages, techniques; rings, quadrants, triaging the inbox | `radar.py` → `content/tech/**` |
+| `learning-manage` | Learning material — books, articles, videos, courses, certifications, conferences; status, ratings, shelving | `learning.py` → `content/learning/**` |
+| `conference-track` | Refreshing recurring conferences (INCOSE IS, RAMS, …) with newly announced editions, dates, locations, CFP deadlines | `learning.py edition` + the conferences' websites |
+
+A certification about a platform belongs in the Learning Library; the platform
+itself belongs on the radar. `CLAUDE.md` holds the full routing rules and repo
+conventions.
+
+---
+
 ## Deployment
+
+The normal path is automatic. `.github/workflows/deploy.yml`:
+
+1. runs the unit tests (a failure stops everything),
+2. on the daily schedule (06:00 UTC) or a manual dispatch, runs `runner.py` and
+   commits any new discoveries in `content/tech/` + `data/` back to `main`,
+3. runs `build_site.py` and publishes `site/` to the `gh-pages` branch.
+
+It also redeploys (without scraping) on every push to `main` that touches
+`web/`, `content/`, `data/`, `build_*.py`, or the workflow. One-time setup:
+repo **Settings → Pages → Deploy from a branch → `gh-pages` / root**.
+
+Other targets:
 
 | Target | Command |
 |--------|---------|
-| Local preview | `cd site && python -m http.server 8000` |
-| GitHub Pages | Push `site/` contents to the `gh-pages` branch |
-| Netlify | Drag and drop the `site/` folder onto Netlify |
+| Local preview | `python build_site.py && cd site && python -m http.server 8000` |
+| Local editing | `python edit_server.py` (see above) |
+| Any static host (e.g. Netlify) | Upload the `site/` folder |
+
+`docs/routine-discovery.md` and `docs/routine-llm-discovery.md` describe
+optional Claude Routines: one runs the discovery pipeline on managed cloud
+infrastructure, the other uses web browsing to find emerging technologies the
+rule-based scrapers miss.
 
 ---
 
@@ -525,6 +658,8 @@ tech-radar/
 ├── calibre_sync.py     # Calibre (calibredb) → content/learning/*.md book files
 ├── build_similarity.py # optional — precompute semantic similarity matrices
 ├── edit_server.py      # local server — serves web/ with editing turned on
+├── migrate_items_to_md.py  # one-time migration: content/tech/**/*.json → *.md (done)
+├── requirements.txt    # empty by design — stdlib only (notes the CDN front-end deps)
 ├── scrapers/           # discovery sources — one module per source
 │   ├── base.py         # Scraper base class (the discover() contract)
 │   ├── github_trending.py
@@ -539,6 +674,9 @@ tech-radar/
 │   ├── similarity.html # Tool Similarity page — self-contained inline JSX
 │   ├── projects.html   # Projects page — declared stack + recommended tools
 │   ├── people.html     # People page — skills + tech/staffing/peer recommendations
+│   ├── discover.html   # Discover (prototype) — idea → matches across all corpora + Map
+│   ├── nav-mockup.html             # design mockup — nav restructure (not shipped)
+│   ├── people-rolodex-mockup.html  # design mockup — People rolodex (not shipped)
 │   └── concept-drawings/   # prototype dashboard concepts (dashboard2/3.jsx)
 ├── content/            # everything you edit by hand — one Markdown file per item
 │   ├── tech/           # the radar: one file (YAML frontmatter) per technology
@@ -549,24 +687,28 @@ tech-radar/
 │   ├── people/         # people + their skills
 │   └── projects/       # personal projects (+ artifacts/<project-id>/)
 ├── notebooks/          # calibre_sync.ipynb — async Calibre pull → content/learning/*.md
-├── tests/              # stdlib unittest suite for radar_core + learning_core
-├── docs/               # routine guides + architecture.html diagram
-├── SKILL-manage.md     # Skill definition for Claude-assisted curation
+├── tests/              # stdlib unittest suite — radar_core, learning_core, calibre_sync, projects, people
+├── docs/               # Claude Routine guides (routine-*.md) + architecture.html diagram
+├── .claude/commands/   # Claude Code skills: radar-manage, learning-manage, conference-track
+├── .agents/skills/     # the same skills, packaged for other agent runtimes
+├── .github/workflows/  # deploy.yml — tests → daily discovery → build → gh-pages
+├── CLAUDE.md           # repo guide for Claude: skill routing + conventions
+├── TODO.md             # planned work (e.g. arXiv source)
+├── SKILL-manage.md     # legacy standalone curation skill (superseded by .claude/commands/)
 ├── data/               # generated output only — never hand-edit
-│   ├── raw/            # audit trail of raw scrape output (generated)
+│   ├── raw/            # audit trail of raw scrape output (generated, gitignored)
 │   ├── radar.json      # aggregated payload for the dashboard (generated)
+│   ├── learning.json   # aggregated Learning Library payload (generated from content/learning/)
 │   ├── projects.json   # aggregated projects payload (generated from content/projects/)
 │   ├── people.json     # aggregated people payload (generated from content/people/)
-│   └── learning.json    # aggregated Learning Library payload (generated from content/learning/)
-└── site/               # deployable static site (generated by build_site.py)
-    ├── index.html
-    ├── config.js        # window.RADAR_EDIT = false → read-only public build
-    ├── dashboard.jsx
-    ├── learning.html
-    ├── learning.jsx
-    └── data/
-        ├── radar.json
-        └── learning.json
+│   ├── similarity.json # optional tool↔tool semantic matrix (build_similarity.py; tracked)
+│   └── project_similarity.json, people_similarity.json  # optional (gitignored)
+└── site/               # deployable static site (generated by build_site.py, gitignored)
+    ├── index.html, config.js, dashboard.jsx   # config.js: RADAR_EDIT = false → read-only
+    ├── learning.html, learning.jsx
+    ├── similarity.html, projects.html, people.html, discover.html
+    ├── projects/artifacts/                    # copied when present
+    └── data/           # radar, learning, projects, people + any *similarity.json
 ```
 
 ---
@@ -582,11 +724,14 @@ tech-radar/
 
 ## Suggested weekly workflow
 
-1. `python runner.py` — run discovery (or schedule it via cron)
+1. `git pull` — pick up the week's automated discoveries (the Action scrapes daily;
+   run `python runner.py` yourself only if you want a fresh scrape locally)
 2. `python radar.py list --ring Discovered` — see what's new
 3. For each interesting item: `show`, then `promote` to the right ring
-4. Fix wrong quadrants or missing companies: `set`
-5. Archive irrelevant or stale tech: `archive`
-6. `python build_site.py` — publish the updated dashboard
+4. Fix wrong quadrants, missing companies, or topics: `set`
+5. Clear the inbox: `python radar.py stale --archive`, and `archive` anything irrelevant
+6. Commit the changed `content/tech/` files (not `data/*.json`) and push to
+   `main` — the Action rebuilds and redeploys the site
 
-See `SKILL-manage.md` for Claude-assisted curation instructions.
+Or do it conversationally with the `radar-manage` skill (see
+[Claude skills](#claude-skills)).
