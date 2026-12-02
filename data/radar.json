@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-02",
   "count": 992,
   "items": [
     {
@@ -775,7 +775,7 @@
       "url": "https://github.com/Tracer-Cloud/opensre",
       "canonical_url": "github.com/tracer-cloud/opensre",
       "company": null,
-      "stars": 319,
+      "stars": 314,
       "momentum": 2,
       "tags": [
         "python"
@@ -783,7 +783,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "also_seen": [],
       "stars_history": {
         "2026-11-19": 25,
@@ -797,11 +797,12 @@
         "2026-11-27": 326,
         "2026-11-28": 270,
         "2026-11-29": 308,
-        "2026-11-30": 319
+        "2026-11-30": 319,
+        "2026-12-02": 314
       },
       "description": "The open-source agent for CI/CD reliability.",
       "trend": "down",
-      "trend_delta": -119
+      "trend_delta": -29
     },
     {
       "id": "github:mjmirza/app-store-compliance",
@@ -813,7 +814,7 @@
       "url": "https://github.com/mjmirza/app-store-compliance",
       "canonical_url": "github.com/mjmirza/app-store-compliance",
       "company": null,
-      "stars": 539,
+      "stars": 571,
       "momentum": 54,
       "tags": [
         "shell"
@@ -821,7 +822,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "also_seen": [],
       "stars_history": {
         "2026-11-19": 542,
@@ -835,11 +836,12 @@
         "2026-11-27": 531,
         "2026-11-28": 907,
         "2026-11-29": 717,
-        "2026-11-30": 539
+        "2026-11-30": 539,
+        "2026-12-02": 571
       },
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 117 documented rejection patterns and fixes, privacy manifest and Data safety checks, 95 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "trend": "down",
-      "trend_delta": -216
+      "trend_delta": -282
     },
     {
       "id": "github:XiaoYouChR/Ghost-Downloader-3",
@@ -851,7 +853,7 @@
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "canonical_url": "github.com/xiaoyouchr/ghost-downloader-3",
       "company": null,
-      "stars": 815,
+      "stars": 821,
       "momentum": 43,
       "tags": [
         "python"
@@ -859,7 +861,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "also_seen": [],
       "stars_history": {
         "2026-11-19": 432,
@@ -873,11 +875,12 @@
         "2026-11-27": 843,
         "2026-11-28": 664,
         "2026-11-29": 609,
-        "2026-11-30": 815
+        "2026-11-30": 815,
+        "2026-12-02": 821
       },
       "description": "The only downloader you need. \u4e0b\u8f7d\u5668\u7684\u96c6\u5927\u6210\u8005\u3002",
       "trend": "down",
-      "trend_delta": -263
+      "trend_delta": -129
     },
     {
       "id": "manual:american-intelligence-tdp-library",
@@ -969,7 +972,7 @@
       "url": "https://github.com/openvinotoolkit/openvino",
       "canonical_url": "github.com/openvinotoolkit/openvino",
       "company": null,
-      "stars": 144,
+      "stars": 164,
       "momentum": 1,
       "tags": [
         "c++"
@@ -977,7 +980,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "also_seen": [],
       "stars_history": {
         "2026-11-18": 18,
@@ -992,11 +995,12 @@
         "2026-11-27": 152,
         "2026-11-28": 111,
         "2026-11-29": 100,
-        "2026-11-30": 144
+        "2026-11-30": 144,
+        "2026-12-02": 164
       },
       "description": "OpenVINO\u2122 is an open source toolkit for optimizing and deploying AI inference",
       "trend": "down",
-      "trend_delta": -39
+      "trend_delta": -24
     },
     {
       "id": "github:jquery/jquery",
@@ -1087,7 +1091,7 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "canonical_url": "github.com/elementalsouls/claude-bughunter",
       "company": null,
-      "stars": 1514,
+      "stars": 1587,
       "momentum": 100,
       "tags": [
         "python"
@@ -1095,7 +1099,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "also_seen": [],
       "stars_history": {
         "2026-11-17": 1007,
@@ -1111,11 +1115,12 @@
         "2026-11-27": 1615,
         "2026-11-28": 1372,
         "2026-11-29": 1219,
-        "2026-11-30": 1514
+        "2026-11-30": 1514,
+        "2026-12-02": 1587
       },
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "trend": "down",
-      "trend_delta": -523
+      "trend_delta": -57
     },
     {
       "id": "github:google-research/paper-orchestra",
@@ -6730,7 +6735,7 @@
       "url": "https://github.com/zhouxiaoka/autoclip",
       "canonical_url": "github.com/zhouxiaoka/autoclip",
       "company": null,
-      "stars": 737,
+      "stars": 799,
       "momentum": 39,
       "tags": [
         "python"
@@ -6738,7 +6743,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "also_seen": [],
       "stars_history": {
         "2026-09-21": 395,
@@ -6754,11 +6759,12 @@
         "2026-11-27": 733,
         "2026-11-28": 517,
         "2026-11-29": 559,
-        "2026-11-30": 737
+        "2026-11-30": 737,
+        "2026-12-02": 799
       },
       "description": "AutoClip : AI-powered video clipping and highlight generation \u00b7 \u4e00\u6b3e\u667a\u80fd\u9ad8\u5149\u63d0\u53d6\u4e0e\u526a\u8f91\u7684\u4e8c\u521b\u5de5\u5177",
       "trend": "down",
-      "trend_delta": -171
+      "trend_delta": -69
     },
     {
       "id": "github:ruanyf/weekly",
@@ -8968,7 +8974,7 @@
       "url": "https://github.com/jingyaogong/minimind",
       "canonical_url": "github.com/jingyaogong/minimind",
       "company": null,
-      "stars": 683,
+      "stars": 699,
       "momentum": 47,
       "tags": [
         "python"
@@ -8976,7 +8982,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-31",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "also_seen": [],
       "stars_history": {
         "2026-08-31": 472,
@@ -8994,11 +9000,12 @@
         "2026-11-27": 667,
         "2026-11-28": 391,
         "2026-11-29": 355,
-        "2026-11-30": 683
+        "2026-11-30": 683,
+        "2026-12-02": 699
       },
       "description": "\ud83e\udde0 Train a 64M-parameter LLM from scratch in just 2h!",
       "trend": "down",
-      "trend_delta": -145
+      "trend_delta": -129
     },
     {
       "id": "github:pollen-robotics/microduck_rl",
@@ -11048,7 +11055,7 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "canonical_url": "github.com/hkuds/cli-anything",
       "company": null,
-      "stars": 724,
+      "stars": 618,
       "momentum": 11,
       "tags": [
         "python"
@@ -11056,7 +11063,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-16",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "also_seen": [],
       "stars_history": {
         "2026-08-16": 118,
@@ -11079,11 +11086,12 @@
         "2026-11-27": 668,
         "2026-11-28": 561,
         "2026-11-29": 617,
-        "2026-11-30": 724
+        "2026-11-30": 724,
+        "2026-12-02": 618
       },
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "trend": "down",
-      "trend_delta": -59
+      "trend_delta": -476
     },
     {
       "id": "github:rustdesk/rustdesk",
@@ -11122,7 +11130,7 @@
       "url": "https://github.com/cursor/plugins",
       "canonical_url": "github.com/cursor/plugins",
       "company": null,
-      "stars": 249,
+      "stars": 228,
       "momentum": 4,
       "tags": [
         "typescript"
@@ -11130,7 +11138,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-15",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "also_seen": [],
       "stars_history": {
         "2026-08-15": 41,
@@ -11157,11 +11165,12 @@
         "2026-11-27": 242,
         "2026-11-28": 214,
         "2026-11-29": 177,
-        "2026-11-30": 249
+        "2026-11-30": 249,
+        "2026-12-02": 228
       },
       "description": "Cursor plugin specification and official plugins",
       "trend": "down",
-      "trend_delta": -146
+      "trend_delta": -180
     },
     {
       "id": "github:deepseek-ai/awesome-deepseek-agent",
@@ -11544,7 +11553,7 @@
       "url": "https://github.com/cathrynlavery/diagram-design",
       "canonical_url": "github.com/cathrynlavery/diagram-design",
       "company": null,
-      "stars": 685,
+      "stars": 897,
       "momentum": 100,
       "tags": [
         "html"
@@ -11552,7 +11561,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-13",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "also_seen": [],
       "stars_history": {
         "2026-08-13": 2855,
@@ -11585,11 +11594,12 @@
         "2026-11-27": 731,
         "2026-11-28": 499,
         "2026-11-29": 532,
-        "2026-11-30": 685
+        "2026-11-30": 685,
+        "2026-12-02": 897
       },
       "description": "29 editorial diagram types for Claude Code. Self-contained HTML + SVG. No shadows, no Mermaid-slop.",
-      "trend": "up",
-      "trend_delta": 61
+      "trend": "down",
+      "trend_delta": -236
     },
     {
       "id": "github:NVIDIA-NeMo/Switchyard",
@@ -17842,7 +17852,7 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "canonical_url": "github.com/google-labs-code/stitch-skills",
       "company": null,
-      "stars": 571,
+      "stars": 465,
       "momentum": 11,
       "tags": [
         "typescript"
@@ -17850,7 +17860,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-11",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "also_seen": [],
       "stars_history": {
         "2026-07-11": 117,
@@ -17869,11 +17879,12 @@
         "2026-11-27": 311,
         "2026-11-28": 293,
         "2026-11-29": 329,
-        "2026-11-30": 571
+        "2026-11-30": 571,
+        "2026-12-02": 465
       },
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "trend": "up",
-      "trend_delta": 146
+      "trend_delta": 113
     },
     {
       "id": "github:vercel/next.js",
@@ -22298,13 +22309,13 @@
       "url": "https://github.com/toeverything/AFFiNE",
       "canonical_url": "github.com/toeverything/affine",
       "company": null,
-      "stars": 535,
+      "stars": 485,
       "momentum": 0,
       "tags": [],
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "also_seen": [],
       "stars_history": {
         "2026-11-19": 170,
@@ -22318,11 +22329,12 @@
         "2026-11-27": 469,
         "2026-11-28": 495,
         "2026-11-29": 461,
-        "2026-11-30": 535
+        "2026-11-30": 535,
+        "2026-12-02": 485
       },
       "description": "Next-generation knowledge base combining planning and creation tools",
       "trend": "down",
-      "trend_delta": -58
+      "trend_delta": -93
     },
     {
       "id": "github:browser-use/video-use",
@@ -23544,7 +23556,7 @@
       "url": "https://github.com/firecrawl/firecrawl",
       "canonical_url": "github.com/firecrawl/firecrawl",
       "company": null,
-      "stars": 796,
+      "stars": 814,
       "momentum": 51,
       "tags": [
         "typescript"
@@ -23552,7 +23564,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "also_seen": [],
       "stars_history": {
         "2026-06-22": 513,
@@ -23570,11 +23582,12 @@
         "2026-11-27": 833,
         "2026-11-28": 717,
         "2026-11-29": 657,
-        "2026-11-30": 796
+        "2026-11-30": 796,
+        "2026-12-02": 814
       },
       "description": "The API to search, scrape, and interact with the web at scale. \ud83d\udd25",
       "trend": "down",
-      "trend_delta": -124
+      "trend_delta": -317
     },
     {
       "id": "github:JCodesMore/ai-website-cloner-template",
@@ -26774,7 +26787,7 @@
       "url": "https://github.com/obra/superpowers",
       "canonical_url": "github.com/obra/superpowers",
       "company": null,
-      "stars": 910,
+      "stars": 1022,
       "momentum": 100,
       "tags": [
         "shell"
@@ -26782,7 +26795,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-06",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "also_seen": [],
       "stars_history": {
         "2026-06-06": 1008,
@@ -26844,11 +26857,12 @@
         "2026-11-27": 916,
         "2026-11-28": 809,
         "2026-11-29": 825,
-        "2026-11-30": 910
+        "2026-11-30": 910,
+        "2026-12-02": 1022
       },
       "description": "An agentic skills framework & software development methodology that works.",
       "trend": "up",
-      "trend_delta": 72
+      "trend_delta": 120
     },
     {
       "id": "github:openai/plugins",
@@ -26902,7 +26916,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-06",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "also_seen": [],
       "stars_history": {
         "2026-06-06": 39,
@@ -26918,7 +26932,8 @@
         "2026-11-27": 148,
         "2026-11-28": 131,
         "2026-11-29": 96,
-        "2026-11-30": 145
+        "2026-11-30": 145,
+        "2026-12-02": 145
       },
       "description": "The official NGINX Open Source repository.",
       "trend": "down",
@@ -27343,7 +27358,7 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "canonical_url": "github.com/mvanhorn/last30days-skill",
       "company": null,
-      "stars": 768,
+      "stars": 757,
       "momentum": 17,
       "tags": [
         "python"
@@ -27351,7 +27366,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-04",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "also_seen": [],
       "stars_history": {
         "2026-06-04": 173,
@@ -27382,11 +27397,12 @@
         "2026-11-27": 664,
         "2026-11-28": 519,
         "2026-11-29": 556,
-        "2026-11-30": 768
+        "2026-11-30": 768,
+        "2026-12-02": 757
       },
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "trend": "down",
-      "trend_delta": -22
+      "trend_delta": -193
     },
     {
       "id": "github:NVIDIA/cosmos",
