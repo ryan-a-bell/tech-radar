@@ -1,7 +1,169 @@
 {
-  "generated": "2026-12-04",
-  "count": 993,
+  "generated": "2026-12-05",
+  "count": 999,
   "items": [
+    {
+      "id": "github:ArnasDon/wacrm",
+      "name": "wacrm",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "canonical_url": "github.com/arnasdon/wacrm",
+      "company": null,
+      "stars": 156,
+      "momentum": 15,
+      "tags": [
+        "typescript"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-05": 156
+      },
+      "description": "Self-hostable CRM template for WhatsApp \u2014 shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:thesysdev/openui",
+      "name": "openui",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/thesysdev/openui",
+      "canonical_url": "github.com/thesysdev/openui",
+      "company": null,
+      "stars": 969,
+      "momentum": 96,
+      "tags": [
+        "typescript"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-05": 969
+      },
+      "description": "The Open Standard for Generative UI",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:figma/mcp-server-guide",
+      "name": "mcp-server-guide",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "canonical_url": "github.com/figma/mcp-server-guide",
+      "company": null,
+      "stars": 36,
+      "momentum": 3,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-05": 36
+      },
+      "description": "A guide on how to use the Figma MCP server",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:Infisical/infisical",
+      "name": "infisical",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/Infisical/infisical",
+      "canonical_url": "github.com/infisical/infisical",
+      "company": null,
+      "stars": 513,
+      "momentum": 51,
+      "tags": [
+        "typescript"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-05": 513
+      },
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:bitcoin/bitcoin",
+      "name": "bitcoin",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "canonical_url": "github.com/bitcoin/bitcoin",
+      "company": null,
+      "stars": 309,
+      "momentum": 30,
+      "tags": [
+        "c++"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-05": 309
+      },
+      "description": "Bitcoin Core integration/staging tree",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:Niko1221/Strata",
+      "name": "Strata",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/Niko1221/Strata",
+      "canonical_url": "github.com/niko1221/strata",
+      "company": null,
+      "stars": 787,
+      "momentum": 78,
+      "tags": [
+        "c++"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-05": 787
+      },
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "manual:cleanyourtv",
       "name": "CleanYourTV",
@@ -10889,7 +11051,7 @@
       "url": "https://github.com/jundot/omlx",
       "canonical_url": "github.com/jundot/omlx",
       "company": null,
-      "stars": 472,
+      "stars": 75,
       "momentum": 7,
       "tags": [
         "python"
@@ -10897,16 +11059,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-18",
-      "last_seen": "2026-08-20",
+      "last_seen": "2026-12-05",
       "also_seen": [],
       "stars_history": {
         "2026-08-18": 78,
         "2026-08-19": 370,
-        "2026-08-20": 472
+        "2026-08-20": 472,
+        "2026-12-05": 75
       },
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
-      "trend": "up",
-      "trend_delta": 394
+      "trend": "down",
+      "trend_delta": -397
     },
     {
       "id": "github:akitaonrails/ai-memory",
@@ -11174,7 +11337,7 @@
       "url": "https://github.com/cursor/plugins",
       "canonical_url": "github.com/cursor/plugins",
       "company": null,
-      "stars": 290,
+      "stars": 276,
       "momentum": 4,
       "tags": [
         "typescript"
@@ -11182,7 +11345,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-15",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "also_seen": [],
       "stars_history": {
         "2026-08-15": 41,
@@ -11212,11 +11375,12 @@
         "2026-11-30": 249,
         "2026-12-02": 228,
         "2026-12-03": 232,
-        "2026-12-04": 290
+        "2026-12-04": 290,
+        "2026-12-05": 276
       },
       "description": "Cursor plugin specification and official plugins",
       "trend": "up",
-      "trend_delta": 48
+      "trend_delta": 62
     },
     {
       "id": "github:deepseek-ai/awesome-deepseek-agent",
@@ -11308,7 +11472,7 @@
       "url": "https://github.com/unslothai/unsloth",
       "canonical_url": "github.com/unslothai/unsloth",
       "company": null,
-      "stars": 572,
+      "stars": 175,
       "momentum": 32,
       "tags": [
         "python"
@@ -11316,17 +11480,18 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-08-17",
+      "last_seen": "2026-12-05",
       "also_seen": [],
       "stars_history": {
         "2026-08-14": 328,
         "2026-08-15": 501,
         "2026-08-16": 434,
-        "2026-08-17": 572
+        "2026-08-17": 572,
+        "2026-12-05": 175
       },
       "description": "Local UI to run and train LLMs and diffusion models, including Qwen3.8, Kimi K3, MiniMax-H3, Gemma 4, DeepSeek-V4, FLUX and more.",
-      "trend": "up",
-      "trend_delta": 244
+      "trend": "down",
+      "trend_delta": -397
     },
     {
       "id": "github:lightningpixel/modly",
@@ -12782,7 +12947,7 @@
       "url": "https://github.com/Alishahryar1/free-claude-code",
       "canonical_url": "github.com/alishahryar1/free-claude-code",
       "company": null,
-      "stars": 636,
+      "stars": 388,
       "momentum": 27,
       "tags": [
         "python"
@@ -12790,18 +12955,19 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-04",
-      "last_seen": "2026-11-12",
+      "last_seen": "2026-12-05",
       "also_seen": [],
       "stars_history": {
         "2026-08-04": 278,
         "2026-08-24": 1081,
         "2026-08-25": 891,
         "2026-10-12": 705,
-        "2026-11-12": 636
+        "2026-11-12": 636,
+        "2026-12-05": 388
       },
       "description": "Use Claude Code, Codex and Pi for free from your terminal, app, IDE, or phone like OpenClaw (voice supported)",
       "trend": "down",
-      "trend_delta": -69
+      "trend_delta": -248
     },
     {
       "id": "github:livekit/agents",
@@ -18291,21 +18457,22 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "canonical_url": "github.com/voltagent/awesome-design-md",
       "company": null,
-      "stars": 323,
+      "stars": 687,
       "momentum": 100,
       "tags": [],
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-10",
-      "last_seen": "2026-09-02",
+      "last_seen": "2026-12-05",
       "also_seen": [],
       "stars_history": {
         "2026-07-10": 1391,
-        "2026-09-02": 323
+        "2026-09-02": 323,
+        "2026-12-05": 687
       },
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "trend": "down",
-      "trend_delta": -1068
+      "trend": "up",
+      "trend_delta": 364
     },
     {
       "id": "github:SmartlyDressedGames/U3-SDK",
@@ -19635,7 +19802,7 @@
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "canonical_url": "github.com/chromedevtools/chrome-devtools-mcp",
       "company": null,
-      "stars": 837,
+      "stars": 346,
       "momentum": 10,
       "tags": [
         "typescript"
@@ -19643,7 +19810,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-03",
-      "last_seen": "2026-11-16",
+      "last_seen": "2026-12-05",
       "also_seen": [],
       "stars_history": {
         "2026-07-03": 104,
@@ -19656,11 +19823,12 @@
         "2026-11-13": 60,
         "2026-11-14": 673,
         "2026-11-15": 718,
-        "2026-11-16": 837
+        "2026-11-16": 837,
+        "2026-12-05": 346
       },
       "description": "Chrome DevTools for coding agents",
-      "trend": "up",
-      "trend_delta": 689
+      "trend": "down",
+      "trend_delta": -491
     },
     {
       "id": "github:actions/checkout",
@@ -24468,7 +24636,7 @@
       "url": "https://github.com/mattpocock/skills",
       "canonical_url": "github.com/mattpocock/skills",
       "company": null,
-      "stars": 1223,
+      "stars": 1117,
       "momentum": 100,
       "tags": [
         "shell"
@@ -24476,7 +24644,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-17",
-      "last_seen": "2026-11-10",
+      "last_seen": "2026-12-05",
       "also_seen": [],
       "stars_history": {
         "2026-06-17": 1849,
@@ -24523,11 +24691,12 @@
         "2026-11-05": 2053,
         "2026-11-06": 2058,
         "2026-11-07": 1111,
-        "2026-11-10": 1223
+        "2026-11-10": 1223,
+        "2026-12-05": 1117
       },
       "description": "Skills for Real Engineers. Straight from my .claude directory.",
-      "trend": "up",
-      "trend_delta": 59
+      "trend": "down",
+      "trend_delta": -106
     },
     {
       "id": "github:alexzhang13/rlm",
@@ -26602,7 +26771,7 @@
       "url": "https://github.com/ggml-org/llama.cpp",
       "canonical_url": "github.com/ggml-org/llama.cpp",
       "company": null,
-      "stars": 162,
+      "stars": 169,
       "momentum": 19,
       "tags": [
         "c++"
@@ -26610,16 +26779,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-11-12",
+      "last_seen": "2026-12-05",
       "also_seen": [],
       "stars_history": {
         "2026-06-07": 199,
         "2026-06-08": 158,
-        "2026-11-12": 162
+        "2026-11-12": 162,
+        "2026-12-05": 169
       },
       "description": "LLM inference in C/C++",
       "trend": "up",
-      "trend_delta": 4
+      "trend_delta": 7
     },
     {
       "id": "github:aaif-goose/goose",
