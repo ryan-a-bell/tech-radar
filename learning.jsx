@@ -21,7 +21,7 @@ const { useState, useMemo, useEffect } = React;
    learning.html directly from disk).
    ============================================================ */
 
-const TOPICS = ["AI", "ML", "Agents", "Skills", "Prompts", "Trading", "Quant", "RAG", "Data Feeds", "Sales"];
+const TOPICS = ["AI", "ML", "Agents", "Skills", "Prompts", "Trading", "Quant", "RAG", "Data Feeds", "Sales", "3D Printing", "Lego"];
 
 // Status radius order mirrors the tech radar: the most "resolved" state
 // sits innermost (Read ~ Adopted), the inbox sits outermost (Discovered),

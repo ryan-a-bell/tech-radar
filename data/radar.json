@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-05",
-  "count": 999,
+  "count": 1002,
   "items": [
     {
       "id": "github:ArnasDon/wacrm",
@@ -161,6 +161,84 @@
         "2026-12-05": 787
       },
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "manual:mecabricks",
+      "name": "Mecabricks",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "source": "Manual",
+      "discovered_by": "manual",
+      "url": "https://www.mecabricks.com/",
+      "canonical_url": null,
+      "company": "Mecabricks",
+      "stars": 0,
+      "momentum": 0,
+      "tags": [],
+      "topics": [
+        "Lego",
+        "3D Printing"
+      ],
+      "archived_at": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "also_seen": [],
+      "stars_history": {},
+      "description": "Browser-based LEGO 3D modeler and renderer with a large parts library (no install). Step 3 of the print-your-own-kit workflow: pull the 3D model of each part from the Brick Owl inventory and export it (Blender/.dae route) to an STL for slicing.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "manual:lego-com",
+      "name": "LEGO.com",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "source": "Manual",
+      "discovered_by": "manual",
+      "url": "https://www.lego.com/en-us/service/building-instructions",
+      "canonical_url": null,
+      "company": "The LEGO Group",
+      "stars": 0,
+      "momentum": 0,
+      "tags": [],
+      "topics": [
+        "Lego",
+        "3D Printing"
+      ],
+      "archived_at": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "also_seen": [],
+      "stars_history": {},
+      "description": "The LEGO Group's official site \u2014 step 1 of the print-your-own-kit workflow: look up a kit by set number and get its building instructions (via the free LEGO Builder app, searchable by set number, theme, or year).",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "manual:brick-owl",
+      "name": "Brick Owl",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "source": "Manual",
+      "discovered_by": "manual",
+      "url": "https://www.brickowl.com/",
+      "canonical_url": null,
+      "company": "Brick Owl",
+      "stars": 0,
+      "momentum": 0,
+      "tags": [],
+      "topics": [
+        "Lego",
+        "3D Printing"
+      ],
+      "archived_at": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "also_seen": [],
+      "stars_history": {},
+      "description": "Independent LEGO marketplace and catalog; enter a set number to get the set's full part inventory (parts, colors, quantities) \u2014 step 2 of the print-your-own-kit workflow, giving the bill of materials to print. Inventories are flagged as a guide, not guaranteed complete.",
       "trend": "none",
       "trend_delta": 0
     },

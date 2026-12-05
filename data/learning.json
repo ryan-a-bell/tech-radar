@@ -859,6 +859,28 @@
       "blurb": "The Great Demo! methodology for structuring and delivering software demonstrations that resonate with buyers and win deals."
     },
     {
+      "id": "how-to-3d-print-lego-at-home-in-under-90-seconds",
+      "type": "video",
+      "title": "How to 3D Print LEGO at Home in Under 90 Seconds",
+      "author": "MikeMakes",
+      "source": "YouTube",
+      "url": "https://youtube.com/shorts/EJ2KQoBjYSE",
+      "year": null,
+      "status": "Queued",
+      "topics": [
+        "Lego",
+        "3D Printing"
+      ],
+      "duration": "<90s",
+      "rating": null,
+      "added": null,
+      "started": null,
+      "queued": "2026-12-05",
+      "finished": null,
+      "shelved": null,
+      "blurb": "A YouTube Short beginner walkthrough of 3D printing LEGO-compatible bricks at home \u2014 the how-to companion to the LEGO.com \u2192 Brick Owl \u2192 Mecabricks \u2192 print workflow on the radar."
+    },
+    {
       "id": "how-to-use-apache-kafka-to-transform-and-store-stock-market-",
       "type": "video",
       "title": "How to Use Apache Kafka to Transform and Store Stock Market Data in Apache Cassandra in Real Time!",
