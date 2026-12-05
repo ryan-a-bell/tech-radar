@@ -187,7 +187,7 @@ Archiving stamps `archived_at`, so the graveyard can be filtered by age
 A curated, controlled vocabulary assigned per item, separate from the
 free-form `tags` scrapers emit. Currently: `AI` · `ML` · `Agents` · `Skills` ·
 `Prompts` · `Trading` · `Quant` · `RAG` · `Data Feeds` · `OCR` · `Sales` ·
-`STT` · `Tokenomics` · `Music` · `CNC` · `3D Printing` · `Wearables`.
+`STT` · `Tokenomics` · `Music` · `CNC` · `3D Printing` · `Wearables` · `Lego`.
 `TOPICS` in `radar_core.py` is the source of truth — extend it there. Filter by topic in the dashboard or with `list --topic <name>`.
 The same vocabulary is reused by the Learning Library below, so a book,
 article, video, and a technology can share a topic tag.
