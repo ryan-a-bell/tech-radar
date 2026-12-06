@@ -1,7 +1,88 @@
 {
-  "generated": "2026-12-05",
-  "count": 999,
+  "generated": "2026-12-06",
+  "count": 1005,
   "items": [
+    {
+      "id": "github:andrewyng/openworker",
+      "name": "openworker",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/andrewyng/openworker",
+      "canonical_url": "github.com/andrewyng/openworker",
+      "company": null,
+      "stars": 423,
+      "momentum": 42,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-06": 423
+      },
+      "description": "A python project trending on GitHub.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:RinDig/icm-architect",
+      "name": "icm-architect",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/RinDig/icm-architect",
+      "canonical_url": "github.com/rindig/icm-architect",
+      "company": null,
+      "stars": 2810,
+      "momentum": 100,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-06": 2810
+      },
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:BitterSecurity/Decepticon",
+      "name": "Decepticon",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "canonical_url": "github.com/bittersecurity/decepticon",
+      "company": null,
+      "stars": 73,
+      "momentum": 7,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-06": 73
+      },
+      "description": "Autonomous Hacking Agent for Red Team",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:ArnasDon/wacrm",
       "name": "wacrm",
@@ -12,7 +93,7 @@
       "url": "https://github.com/ArnasDon/wacrm",
       "canonical_url": "github.com/arnasdon/wacrm",
       "company": null,
-      "stars": 156,
+      "stars": 357,
       "momentum": 15,
       "tags": [
         "typescript"
@@ -20,14 +101,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "also_seen": [],
       "stars_history": {
-        "2026-12-05": 156
+        "2026-12-05": 156,
+        "2026-12-06": 357
       },
       "description": "Self-hostable CRM template for WhatsApp \u2014 shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 201
     },
     {
       "id": "github:thesysdev/openui",
@@ -39,7 +121,7 @@
       "url": "https://github.com/thesysdev/openui",
       "canonical_url": "github.com/thesysdev/openui",
       "company": null,
-      "stars": 969,
+      "stars": 1055,
       "momentum": 96,
       "tags": [
         "typescript"
@@ -47,14 +129,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "also_seen": [],
       "stars_history": {
-        "2026-12-05": 969
+        "2026-12-05": 969,
+        "2026-12-06": 1055
       },
       "description": "The Open Standard for Generative UI",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 86
     },
     {
       "id": "github:figma/mcp-server-guide",
@@ -93,7 +176,7 @@
       "url": "https://github.com/Infisical/infisical",
       "canonical_url": "github.com/infisical/infisical",
       "company": null,
-      "stars": 513,
+      "stars": 702,
       "momentum": 51,
       "tags": [
         "typescript"
@@ -101,14 +184,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "also_seen": [],
       "stars_history": {
-        "2026-12-05": 513
+        "2026-12-05": 513,
+        "2026-12-06": 702
       },
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 189
     },
     {
       "id": "github:bitcoin/bitcoin",
@@ -120,7 +204,7 @@
       "url": "https://github.com/bitcoin/bitcoin",
       "canonical_url": "github.com/bitcoin/bitcoin",
       "company": null,
-      "stars": 309,
+      "stars": 276,
       "momentum": 30,
       "tags": [
         "c++"
@@ -128,14 +212,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "also_seen": [],
       "stars_history": {
-        "2026-12-05": 309
+        "2026-12-05": 309,
+        "2026-12-06": 276
       },
       "description": "Bitcoin Core integration/staging tree",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "down",
+      "trend_delta": -33
     },
     {
       "id": "github:Niko1221/Strata",
@@ -147,7 +232,7 @@
       "url": "https://github.com/Niko1221/Strata",
       "canonical_url": "github.com/niko1221/strata",
       "company": null,
-      "stars": 787,
+      "stars": 1171,
       "momentum": 78,
       "tags": [
         "c++"
@@ -155,12 +240,91 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "also_seen": [],
       "stars_history": {
-        "2026-12-05": 787
+        "2026-12-05": 787,
+        "2026-12-06": 1171
       },
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "trend": "up",
+      "trend_delta": 384
+    },
+    {
+      "id": "manual:mecabricks",
+      "name": "Mecabricks",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "source": "Manual",
+      "discovered_by": "manual",
+      "url": "https://www.mecabricks.com/",
+      "canonical_url": null,
+      "company": "Mecabricks",
+      "stars": 0,
+      "momentum": 0,
+      "tags": [],
+      "topics": [
+        "Lego",
+        "3D Printing"
+      ],
+      "archived_at": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "also_seen": [],
+      "stars_history": {},
+      "description": "Browser-based LEGO 3D modeler and renderer with a large parts library (no install). Step 3 of the print-your-own-kit workflow: pull the 3D model of each part from the Brick Owl inventory and export it (Blender/.dae route) to an STL for slicing.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "manual:lego-com",
+      "name": "LEGO.com",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "source": "Manual",
+      "discovered_by": "manual",
+      "url": "https://www.lego.com/en-us/service/building-instructions",
+      "canonical_url": null,
+      "company": "The LEGO Group",
+      "stars": 0,
+      "momentum": 0,
+      "tags": [],
+      "topics": [
+        "Lego",
+        "3D Printing"
+      ],
+      "archived_at": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "also_seen": [],
+      "stars_history": {},
+      "description": "The LEGO Group's official site \u2014 step 1 of the print-your-own-kit workflow: look up a kit by set number and get its building instructions (via the free LEGO Builder app, searchable by set number, theme, or year).",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "manual:brick-owl",
+      "name": "Brick Owl",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "source": "Manual",
+      "discovered_by": "manual",
+      "url": "https://www.brickowl.com/",
+      "canonical_url": null,
+      "company": "Brick Owl",
+      "stars": 0,
+      "momentum": 0,
+      "tags": [],
+      "topics": [
+        "Lego",
+        "3D Printing"
+      ],
+      "archived_at": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "also_seen": [],
+      "stars_history": {},
+      "description": "Independent LEGO marketplace and catalog; enter a set number to get the set's full part inventory (parts, colors, quantities) \u2014 step 2 of the print-your-own-kit workflow, giving the bill of materials to print. Inventories are flagged as a guide, not guaranteed complete.",
       "trend": "none",
       "trend_delta": 0
     },
@@ -8963,7 +9127,7 @@
       "url": "https://github.com/debpalash/VoiceStudio",
       "canonical_url": "github.com/debpalash/voicestudio",
       "company": null,
-      "stars": 2292,
+      "stars": 756,
       "momentum": 83,
       "tags": [
         "python"
@@ -8971,7 +9135,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-10-26",
+      "last_seen": "2026-12-06",
       "also_seen": [],
       "stars_history": {
         "2026-09-03": 832,
@@ -8990,11 +9154,12 @@
         "2026-10-16": 3024,
         "2026-10-17": 2301,
         "2026-10-18": 2125,
-        "2026-10-26": 2292
+        "2026-10-26": 2292,
+        "2026-12-06": 756
       },
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "trend": "up",
-      "trend_delta": 167
+      "trend": "down",
+      "trend_delta": -1536
     },
     {
       "id": "github:zyronon/TypeWords",
@@ -11051,7 +11216,7 @@
       "url": "https://github.com/jundot/omlx",
       "canonical_url": "github.com/jundot/omlx",
       "company": null,
-      "stars": 75,
+      "stars": 307,
       "momentum": 7,
       "tags": [
         "python"
@@ -11059,17 +11224,18 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-18",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "also_seen": [],
       "stars_history": {
         "2026-08-18": 78,
         "2026-08-19": 370,
         "2026-08-20": 472,
-        "2026-12-05": 75
+        "2026-12-05": 75,
+        "2026-12-06": 307
       },
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
       "trend": "down",
-      "trend_delta": -397
+      "trend_delta": -165
     },
     {
       "id": "github:akitaonrails/ai-memory",
@@ -11472,7 +11638,7 @@
       "url": "https://github.com/unslothai/unsloth",
       "canonical_url": "github.com/unslothai/unsloth",
       "company": null,
-      "stars": 175,
+      "stars": 476,
       "momentum": 32,
       "tags": [
         "python"
@@ -11480,18 +11646,19 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "also_seen": [],
       "stars_history": {
         "2026-08-14": 328,
         "2026-08-15": 501,
         "2026-08-16": 434,
         "2026-08-17": 572,
-        "2026-12-05": 175
+        "2026-12-05": 175,
+        "2026-12-06": 476
       },
       "description": "Local UI to run and train LLMs and diffusion models, including Qwen3.8, Kimi K3, MiniMax-H3, Gemma 4, DeepSeek-V4, FLUX and more.",
       "trend": "down",
-      "trend_delta": -397
+      "trend_delta": -96
     },
     {
       "id": "github:lightningpixel/modly",
@@ -19802,7 +19969,7 @@
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "canonical_url": "github.com/chromedevtools/chrome-devtools-mcp",
       "company": null,
-      "stars": 346,
+      "stars": 405,
       "momentum": 10,
       "tags": [
         "typescript"
@@ -19810,7 +19977,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-03",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "also_seen": [],
       "stars_history": {
         "2026-07-03": 104,
@@ -19824,11 +19991,12 @@
         "2026-11-14": 673,
         "2026-11-15": 718,
         "2026-11-16": 837,
-        "2026-12-05": 346
+        "2026-12-05": 346,
+        "2026-12-06": 405
       },
       "description": "Chrome DevTools for coding agents",
       "trend": "down",
-      "trend_delta": -491
+      "trend_delta": -432
     },
     {
       "id": "github:actions/checkout",

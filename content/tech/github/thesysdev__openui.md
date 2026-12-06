@@ -8,15 +8,15 @@ discovered_by: scraper
 url: https://github.com/thesysdev/openui
 canonical_url: github.com/thesysdev/openui
 company: null
-stars: 969
+stars: 1055
 momentum: 96
 tags: ["typescript"]
 topics: []
 archived_at: null
 first_seen: 2026-12-05
-last_seen: 2026-12-05
+last_seen: 2026-12-06
 also_seen: []
-stars_history: {"2026-12-05": 969}
+stars_history: {"2026-12-05": 969, "2026-12-06": 1055}
 ---
 
 The Open Standard for Generative UI
