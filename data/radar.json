@@ -1,7 +1,140 @@
 {
   "generated": "2026-12-07",
-  "count": 1005,
+  "count": 1010,
   "items": [
+    {
+      "id": "github:flectar/mail",
+      "name": "mail",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/flectar/mail",
+      "canonical_url": "github.com/flectar/mail",
+      "company": null,
+      "stars": 268,
+      "momentum": 26,
+      "tags": [
+        "rust"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-07": 268
+      },
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:jesdga95/basalt",
+      "name": "basalt",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/jesdga95/basalt",
+      "canonical_url": "github.com/jesdga95/basalt",
+      "company": null,
+      "stars": 304,
+      "momentum": 30,
+      "tags": [
+        "c++"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-07": 304
+      },
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:lukasz-madon/awesome-remote-job",
+      "name": "awesome-remote-job",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "canonical_url": "github.com/lukasz-madon/awesome-remote-job",
+      "company": null,
+      "stars": 1076,
+      "momentum": 100,
+      "tags": [],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-07": 1076
+      },
+      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:avelino/awesome-go",
+      "name": "awesome-go",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/avelino/awesome-go",
+      "canonical_url": "github.com/avelino/awesome-go",
+      "company": null,
+      "stars": 210,
+      "momentum": 21,
+      "tags": [
+        "go"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-07": 210
+      },
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:jackwener/OpenCLI",
+      "name": "OpenCLI",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "canonical_url": "github.com/jackwener/opencli",
+      "company": null,
+      "stars": 138,
+      "momentum": 13,
+      "tags": [
+        "javascript"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-07": 138
+      },
+      "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:andrewyng/openworker",
       "name": "openworker",
@@ -39,7 +172,7 @@
       "url": "https://github.com/RinDig/icm-architect",
       "canonical_url": "github.com/rindig/icm-architect",
       "company": null,
-      "stars": 2810,
+      "stars": 1292,
       "momentum": 100,
       "tags": [
         "python"
@@ -47,14 +180,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "also_seen": [],
       "stars_history": {
-        "2026-12-06": 2810
+        "2026-12-06": 2810,
+        "2026-12-07": 1292
       },
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "down",
+      "trend_delta": -1518
     },
     {
       "id": "github:BitterSecurity/Decepticon",
@@ -66,7 +200,7 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "canonical_url": "github.com/bittersecurity/decepticon",
       "company": null,
-      "stars": 73,
+      "stars": 751,
       "momentum": 7,
       "tags": [
         "python"
@@ -74,14 +208,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "also_seen": [],
       "stars_history": {
-        "2026-12-06": 73
+        "2026-12-06": 73,
+        "2026-12-07": 751
       },
       "description": "Autonomous Hacking Agent for Red Team",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 678
     },
     {
       "id": "github:ArnasDon/wacrm",
@@ -121,7 +256,7 @@
       "url": "https://github.com/thesysdev/openui",
       "canonical_url": "github.com/thesysdev/openui",
       "company": null,
-      "stars": 1055,
+      "stars": 1306,
       "momentum": 96,
       "tags": [
         "typescript"
@@ -129,15 +264,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "also_seen": [],
       "stars_history": {
         "2026-12-05": 969,
-        "2026-12-06": 1055
+        "2026-12-06": 1055,
+        "2026-12-07": 1306
       },
       "description": "The Open Standard for Generative UI",
       "trend": "up",
-      "trend_delta": 86
+      "trend_delta": 337
     },
     {
       "id": "github:figma/mcp-server-guide",
@@ -176,7 +312,7 @@
       "url": "https://github.com/Infisical/infisical",
       "canonical_url": "github.com/infisical/infisical",
       "company": null,
-      "stars": 702,
+      "stars": 582,
       "momentum": 51,
       "tags": [
         "typescript"
@@ -184,15 +320,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "also_seen": [],
       "stars_history": {
         "2026-12-05": 513,
-        "2026-12-06": 702
+        "2026-12-06": 702,
+        "2026-12-07": 582
       },
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "trend": "up",
-      "trend_delta": 189
+      "trend_delta": 69
     },
     {
       "id": "github:bitcoin/bitcoin",
@@ -204,7 +341,7 @@
       "url": "https://github.com/bitcoin/bitcoin",
       "canonical_url": "github.com/bitcoin/bitcoin",
       "company": null,
-      "stars": 276,
+      "stars": 573,
       "momentum": 30,
       "tags": [
         "c++"
@@ -212,15 +349,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "also_seen": [],
       "stars_history": {
         "2026-12-05": 309,
-        "2026-12-06": 276
+        "2026-12-06": 276,
+        "2026-12-07": 573
       },
       "description": "Bitcoin Core integration/staging tree",
-      "trend": "down",
-      "trend_delta": -33
+      "trend": "up",
+      "trend_delta": 264
     },
     {
       "id": "github:Niko1221/Strata",
@@ -232,7 +370,7 @@
       "url": "https://github.com/Niko1221/Strata",
       "canonical_url": "github.com/niko1221/strata",
       "company": null,
-      "stars": 1171,
+      "stars": 2847,
       "momentum": 78,
       "tags": [
         "c++"
@@ -240,15 +378,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "also_seen": [],
       "stars_history": {
         "2026-12-05": 787,
-        "2026-12-06": 1171
+        "2026-12-06": 1171,
+        "2026-12-07": 2847
       },
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "trend": "up",
-      "trend_delta": 384
+      "trend_delta": 2060
     },
     {
       "id": "manual:mecabricks",
@@ -8954,7 +9093,7 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "canonical_url": "github.com/magnitudedev/magnitude",
       "company": null,
-      "stars": 604,
+      "stars": 1026,
       "momentum": 16,
       "tags": [
         "typescript"
@@ -8962,17 +9101,18 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-09-04",
-      "last_seen": "2026-09-07",
+      "last_seen": "2026-12-07",
       "also_seen": [],
       "stars_history": {
         "2026-09-04": 161,
         "2026-09-05": 391,
         "2026-09-06": 674,
-        "2026-09-07": 604
+        "2026-09-07": 604,
+        "2026-12-07": 1026
       },
       "description": "Open source inference server that runs the best local models for your hardware, plugged into the agent you already use. Works with Pi, OpenCode, Hermes, OpenClaw, Codex, Claude Code, Oh My Pi, and Cline.",
       "trend": "up",
-      "trend_delta": 443
+      "trend_delta": 422
     },
     {
       "id": "github:superlinked/sie",
@@ -10096,7 +10236,7 @@
       "url": "https://github.com/tt-a1i/archify",
       "canonical_url": "github.com/tt-a1i/archify",
       "company": null,
-      "stars": 3991,
+      "stars": 713,
       "momentum": 100,
       "tags": [
         "javascript"
@@ -10104,7 +10244,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-27",
-      "last_seen": "2026-09-01",
+      "last_seen": "2026-12-07",
       "also_seen": [],
       "stars_history": {
         "2026-08-27": 4260,
@@ -10112,11 +10252,12 @@
         "2026-08-29": 4562,
         "2026-08-30": 3902,
         "2026-08-31": 3722,
-        "2026-09-01": 3991
+        "2026-09-01": 3991,
+        "2026-12-07": 713
       },
       "description": "Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams\u2014self-contained HTML with motion and crisp export.",
       "trend": "down",
-      "trend_delta": -269
+      "trend_delta": -3278
     },
     {
       "id": "github:DietrichGebert/ponytail",
@@ -11216,7 +11357,7 @@
       "url": "https://github.com/jundot/omlx",
       "canonical_url": "github.com/jundot/omlx",
       "company": null,
-      "stars": 307,
+      "stars": 305,
       "momentum": 7,
       "tags": [
         "python"
@@ -11224,18 +11365,19 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-18",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "also_seen": [],
       "stars_history": {
         "2026-08-18": 78,
         "2026-08-19": 370,
         "2026-08-20": 472,
         "2026-12-05": 75,
-        "2026-12-06": 307
+        "2026-12-06": 307,
+        "2026-12-07": 305
       },
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
       "trend": "down",
-      "trend_delta": -165
+      "trend_delta": -167
     },
     {
       "id": "github:akitaonrails/ai-memory",
@@ -11638,7 +11780,7 @@
       "url": "https://github.com/unslothai/unsloth",
       "canonical_url": "github.com/unslothai/unsloth",
       "company": null,
-      "stars": 476,
+      "stars": 483,
       "momentum": 32,
       "tags": [
         "python"
@@ -11646,7 +11788,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "also_seen": [],
       "stars_history": {
         "2026-08-14": 328,
@@ -11654,11 +11796,12 @@
         "2026-08-16": 434,
         "2026-08-17": 572,
         "2026-12-05": 175,
-        "2026-12-06": 476
+        "2026-12-06": 476,
+        "2026-12-07": 483
       },
       "description": "Local UI to run and train LLMs and diffusion models, including Qwen3.8, Kimi K3, MiniMax-H3, Gemma 4, DeepSeek-V4, FLUX and more.",
       "trend": "down",
-      "trend_delta": -96
+      "trend_delta": -89
     },
     {
       "id": "github:lightningpixel/modly",
@@ -19969,7 +20112,7 @@
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "canonical_url": "github.com/chromedevtools/chrome-devtools-mcp",
       "company": null,
-      "stars": 405,
+      "stars": 432,
       "momentum": 10,
       "tags": [
         "typescript"
@@ -19977,7 +20120,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-03",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "also_seen": [],
       "stars_history": {
         "2026-07-03": 104,
@@ -19992,11 +20135,12 @@
         "2026-11-15": 718,
         "2026-11-16": 837,
         "2026-12-05": 346,
-        "2026-12-06": 405
+        "2026-12-06": 405,
+        "2026-12-07": 432
       },
       "description": "Chrome DevTools for coding agents",
       "trend": "down",
-      "trend_delta": -432
+      "trend_delta": -405
     },
     {
       "id": "github:actions/checkout",
