@@ -70,7 +70,18 @@ Library, not on the radar; the platform itself lives on the radar.
 - Both CLIs match an item by exact id, exact name/title, or a *unique* partial;
   ambiguous partials are rejected with the list of matches.
 
+## Optional hosted service (`service/`)
+
+A separate, multi-user deployment (FastAPI + Postgres + per-workspace RBAC)
+for Google Cloud Run or Databricks Apps — see `service/README.md`. It is
+additive: nothing above depends on it. It reuses `radar_core` through the
+`set_store()` seam (default `FileStore` = today's files), so keep storage
+access in `radar_core` going through `_store` rather than raw file paths.
+Its deps live in `service/requirements.txt`; the repo root stays stdlib-only.
+
 ## Tests
 
 `python -m unittest discover -s tests` — stdlib `unittest`, no fixtures touch
 disk. `radar_core` and `learning_core` are pure and covered there.
+Service tests (need `service/requirements.txt` + `httpx`):
+`python -m unittest discover -s service/tests -t .`

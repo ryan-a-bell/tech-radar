@@ -40,27 +40,37 @@ def save_raw(scraper_name, items, day):
         json.dump(items, f, indent=2)
 
 
-def build_radar_json():
-    """Aggregate all per-tech files into the single file the dashboard reads.
-    Adds a computed 'trend' field (up/down/flat/none) from star history."""
-    items = core.load_all_items()
+def radar_payload(items, day=None):
+    """The dashboard's radar.json document for a list of items. Adds a
+    computed 'trend' field (up/down/flat/none) from star history. Pure — the
+    hosted service (service/) serves this straight from its database."""
     for it in items:
         direction, delta = core.star_trend(it)
         it["trend"] = direction          # up | down | flat | none
         it["trend_delta"] = delta        # +/- stars over the window
     items.sort(key=lambda x: (x.get("first_seen", ""), x["name"]), reverse=True)
-    payload = {
-        "generated": date.today().isoformat(),
+    return {
+        "generated": day or date.today().isoformat(),
         "count": len(items),
         "items": items,
     }
+
+
+def build_radar_json():
+    """Aggregate all per-tech files into the single file the dashboard reads."""
+    payload = radar_payload(core.load_all_items())
     os.makedirs(os.path.dirname(core.RADAR_JSON), exist_ok=True)
     with open(core.RADAR_JSON, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2)
-    return len(items)
+    return payload["count"]
 
 
-def run(dry_run=False):
+def run(dry_run=False, artifacts=True):
+    """Run every scraper against the active radar_core store.
+
+    artifacts=False skips the file side effects (data/raw/ replay dumps and
+    data/radar.json) — used by the hosted service, whose store is a database
+    and whose radar.json is generated per request."""
     today = date.today().isoformat()
     stats = {"new": 0, "known": 0, "merged": 0, "errors": 0}
 
@@ -77,7 +87,7 @@ def run(dry_run=False):
             stats["errors"] += 1
             continue
 
-        if not dry_run:
+        if not dry_run and artifacts:
             save_raw(scraper.name, found, today)
 
         new_here = 0
@@ -112,11 +122,12 @@ def run(dry_run=False):
           f"{stats['merged']} cross-source merges, "
           f"{stats['errors']} scraper errors")
 
-    if not dry_run:
+    if dry_run:
+        print("--- dry run: nothing written")
+    elif artifacts:
         total = build_radar_json()
         print(f"--- built radar.json ({total} technologies)")
-    else:
-        print("--- dry run: nothing written")
+    return stats
 
 
 if __name__ == "__main__":

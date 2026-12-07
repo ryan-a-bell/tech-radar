@@ -1,0 +1,36 @@
+# Local stack: Postgres + the service, with the dev identity provider.
+#   docker compose -f service/deploy/local/docker-compose.yml up --build
+#   docker compose -f service/deploy/local/docker-compose.yml run --rm app \
+#       sh -c "python -m service.cli create-workspace default --name 'My radar' && \
+#              python -m service.cli grant default dev@example.com admin && \
+#              python -m service.cli import default"
+#   open http://localhost:8080/
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: radar
+      POSTGRES_PASSWORD: radar-local-only
+      POSTGRES_DB: radar
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U radar"]
+      interval: 2s
+      retries: 20
+
+  app:
+    build:
+      context: ../../..
+      dockerfile: service/deploy/gcp/Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg://radar:radar-local-only@db:5432/radar
+      IDENTITY_PROVIDER: dev            # every request is DEV_USER_EMAIL
+      DEV_USER_EMAIL: dev@example.com
+      SECURE_COOKIES: "0"
+      PORT: "8080"
+    ports: ["8080:8080"]
+    depends_on:
+      db: {condition: service_healthy}
+
+volumes:
+  pgdata:

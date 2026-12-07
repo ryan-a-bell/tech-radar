@@ -75,8 +75,8 @@ def id_to_path(item_id):
 
 
 def exists(item_id):
-    """The entire dedup check. No file is read."""
-    return os.path.exists(id_to_path(item_id))
+    """The entire dedup check. No file is read (FileStore: one stat)."""
+    return _store.exists(item_id)
 
 
 # --- canonical url extraction (cross-source dedup, Approach A) ---------
@@ -298,15 +298,60 @@ def _write_item(path, item):
         f.write(dump_item_md(item))
 
 
+# --- storage backend ---------------------------------------------------
+# Everything below that reads or writes items goes through ONE store object.
+# The default FileStore is the original behaviour — one Markdown file per
+# tech under content/tech/. The optional hosted service (service/) swaps in a
+# database-backed store with set_store(); nothing in the CLI, runner or
+# scrapers needs to know which backend is active.
+class FileStore:
+    """content/tech/<source>/<slug>.md — the repo's source of truth."""
+
+    def exists(self, item_id):
+        return os.path.exists(id_to_path(item_id))
+
+    def get(self, item_id):
+        path = id_to_path(item_id)
+        return _read_item(path) if os.path.exists(path) else None
+
+    def put(self, item):
+        path = id_to_path(item["id"])
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        _write_item(path, item)
+
+    def all(self):
+        out = []
+        if not os.path.isdir(ITEMS_DIR):
+            return out
+        for root, _, files in os.walk(ITEMS_DIR):
+            for fn in files:
+                if fn.endswith(".md"):
+                    out.append(_read_item(os.path.join(root, fn)))
+        return out
+
+
+_store = FileStore()
+
+
+def get_store():
+    return _store
+
+
+def set_store(store):
+    """Swap the active backend (any object with exists/get/put/all).
+    Returns the previous store so callers can restore it."""
+    global _store
+    prev, _store = _store, store
+    return prev
+
+
 # --- read / write ------------------------------------------------------
 def save_new(item):
     """Write a NEW item. Returns True if written, False if it already
     existed (caller should treat False as 'skipped — known')."""
-    path = id_to_path(item["id"])
-    if os.path.exists(path):
+    if _store.exists(item["id"]):
         return False
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    _write_item(path, item)
+    _store.put(item)
     return True
 
 
@@ -314,11 +359,10 @@ def touch_last_seen(item_id, day=None, stars=None):
     """Refresh last_seen on an item we re-encountered, and optionally
     append today's star count to its history (GitHub items only).
     Leaves the human-owned fields (ring, quadrant, company) untouched."""
-    path = id_to_path(item_id)
-    if not os.path.exists(path):
+    item = _store.get(item_id)
+    if item is None:
         return False
     today = day or date.today().isoformat()
-    item = _read_item(path)
     item["last_seen"] = today
     if stars is not None:
         item.setdefault("stars_history", {})[today] = int(stars)
@@ -327,7 +371,7 @@ def touch_last_seen(item_id, day=None, stars=None):
         if len(item["stars_history"]) > 90:
             keep = dict(sorted(item["stars_history"].items())[-90:])
             item["stars_history"] = keep
-    _write_item(path, item)
+    _store.put(item)
     return True
 
 
@@ -383,15 +427,8 @@ def days_since_archived(item, today=None):
 
 
 def load_all_items():
-    """Walk the items tree and return every technology as a list."""
-    out = []
-    if not os.path.isdir(ITEMS_DIR):
-        return out
-    for root, _, files in os.walk(ITEMS_DIR):
-        for fn in files:
-            if fn.endswith(".md"):
-                out.append(_read_item(os.path.join(root, fn)))
-    return out
+    """Every technology in the active store, as a list."""
+    return _store.all()
 
 
 # --- cross-source dedup (Approach A) -----------------------------------
@@ -412,10 +449,9 @@ def record_also_seen(item_id, source, url, day=None):
     source. Appends to its `also_seen` list (deduped) and refreshes
     last_seen. Human-owned fields stay untouched. Returns True if this
     was a genuinely new sighting, False if already recorded."""
-    path = id_to_path(item_id)
-    if not os.path.exists(path):
+    item = _store.get(item_id)
+    if item is None:
         return False
-    item = _read_item(path)
     item["last_seen"] = day or date.today().isoformat()
     seen = item.setdefault("also_seen", [])
     # don't record the source the item already primarily belongs to
@@ -423,9 +459,9 @@ def record_also_seen(item_id, source, url, day=None):
         return False
     for entry in seen:
         if entry.get("source") == source and entry.get("url") == url:
-            _write_item(path, item)
+            _store.put(item)
             return False
     seen.append({"source": source, "url": url,
                  "seen": day or date.today().isoformat()})
-    _write_item(path, item)
+    _store.put(item)
     return True

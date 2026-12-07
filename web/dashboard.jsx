@@ -1452,7 +1452,7 @@ export default function App() {
   const onSetRing = async (id, ring) => {
     setSaveStatus({ status: "saving", activeid: id, name: "" });
     try {
-      const r = await fetch("/api/promote", {
+      const r = await fetch("api/promote", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ id, ring }),

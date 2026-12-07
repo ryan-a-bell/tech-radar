@@ -1,0 +1,59 @@
+# Databricks Asset Bundle: Lakebase instance + App + scheduled discovery Job.
+#   python service/deploy/databricks/stage.py
+#   cd service/deploy/databricks
+#   databricks bundle deploy -t dev && databricks bundle run tech_radar -t dev
+#
+# Written against the Databricks Apps / Lakebase bundle schema as I know it;
+# run `databricks bundle validate` first — field names in this area have
+# been evolving.
+bundle:
+  name: tech-radar
+
+variables:
+  lakebase_instance:
+    default: tech-radar-db
+
+resources:
+  database_instances:
+    radar_db:
+      name: ${var.lakebase_instance}
+      capacity: CU_1
+
+  apps:
+    tech_radar:
+      name: tech-radar
+      description: Technology radar + learning library (hosted, RBAC)
+      source_code_path: ./build/app
+      resources:
+        - name: radar-db
+          database:
+            instance_name: ${resources.database_instances.radar_db.name}
+            database_name: databricks_postgres
+            permission: CAN_CONNECT_AND_CREATE
+
+  jobs:
+    radar_discovery:
+      name: tech-radar-discovery
+      schedule:
+        quartz_cron_expression: "0 0 6 * * ?"    # 06:00 UTC, same as deploy.yml
+        timezone_id: UTC
+      tasks:
+        - task_key: discover
+          environment_key: default
+          spark_python_task:
+            python_file: ./build/app/discover_job.py
+            parameters: ["--workspace", "default",
+                         "--lakebase-instance", "${var.lakebase_instance}"]
+      environments:
+        - environment_key: default
+          spec:
+            client: "2"
+            dependencies:
+              - sqlalchemy>=2.0
+              - psycopg[binary]>=3.1
+              - databricks-sdk>=0.50
+
+targets:
+  dev:
+    mode: development
+    default: true
