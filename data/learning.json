@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "items": [
     {
       "id": "afml",
@@ -1035,6 +1035,27 @@
       "blurb": "Hands-on build of a GPT from the ground up \u2014 the clearest walk from bigram model to a working transformer you can find."
     },
     {
+      "id": "leverage-points-places-to-intervene-in-a-system",
+      "type": "article",
+      "title": "Leverage Points: Places to Intervene in a System",
+      "author": "Donella Meadows",
+      "source": "The Sustainability Institute",
+      "url": "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/",
+      "year": 1999,
+      "status": "Discovered",
+      "topics": [
+        "Skills"
+      ],
+      "minutes": 40,
+      "rating": null,
+      "added": "2026-12-07",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "The classic systems-thinking essay ranking twelve places to intervene in a complex system, from tweaking parameters (weakest) up through feedback loops, information flows, rules, goals, and paradigms (strongest) \u2014 the framework swyx leans on in 'The Case for AI Systems Engineering'."
+    },
+    {
       "id": "mastering-technical-sales-the-sales-engineer-s-handbook-4th-",
       "type": "book",
       "title": "Mastering Technical Sales: The Sales Engineer's Handbook (4th Edition)",
@@ -1586,6 +1607,28 @@
       "finished": null,
       "shelved": null,
       "blurb": "Simon Brown's Devoxx talk introducing the C4 model: a hierarchical set of context, container, component, and code diagrams for describing software architecture at different zoom levels, plus why boxes-and-lines diagrams so often fail to communicate."
+    },
+    {
+      "id": "the-case-for-ai-systems-engineering",
+      "type": "article",
+      "title": "The Case for AI Systems Engineering",
+      "author": "swyx",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/aisys/",
+      "year": 2026,
+      "status": "Discovered",
+      "topics": [
+        "AI",
+        "Agents"
+      ],
+      "minutes": 7,
+      "rating": null,
+      "added": "2026-12-07",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Essay version of swyx's AI Engineer Sydney keynote: diagnoses weak agent ROI with four bounds (intelligence, efficiency, context, throughput), borrows Goldratt's Theory of Constraints and Meadows' leverage points, and argues for AI Systems Engineering as a discipline alongside ML systems engineering."
     },
     {
       "id": "the-six-habits-of-highly-effective-sales-engineers",
