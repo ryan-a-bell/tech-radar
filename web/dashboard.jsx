@@ -17,6 +17,10 @@ import React, { useState, useMemo, useEffect } from "react";
 // True only when edit_server.py injects the flag; the static site leaves it
 // unset, so every edit affordance below stays hidden in the public build.
 const EDIT_MODE = typeof window !== "undefined" && window.RADAR_EDIT === true;
+// Where edits land: the hosted service (service/) sets window.RADAR_SERVICE;
+// edit_server.py does not, so local editing keeps saying "to disk".
+const SAVE_TARGET = typeof window !== "undefined" && window.RADAR_SERVICE
+  ? "to the team workspace" : "to disk";
 
 const QUADRANTS = ["Techniques", "Tools", "Platforms", "Languages"];
 // Rings run center→out: Adopted (most confidence) to Archived (retired).
@@ -308,7 +312,7 @@ function RingEditor({ item, onSetRing, saveStatus }) {
         marginTop: 7, fontFamily: "'IBM Plex Mono', monospace",
         fontSize: 10, color: "#9a9384", lineHeight: 1.5,
       }}>
-        Click a ring to save immediately to disk.
+        Click a ring to save immediately {SAVE_TARGET}.
       </div>
     </div>
   );
@@ -536,7 +540,7 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
           color: "#6b6456", letterSpacing: 0.5, margin: "10px 0 0",
         }}>
           Click any card to open the detail panel and move it between rings.
-          Changes save to disk immediately.
+          Changes save {SAVE_TARGET} immediately.
         </div>
       )}
 

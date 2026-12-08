@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workspace admin — tech radar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<!-- Hosted service only (service/web/). Served at /w/<slug>/admin.html to
+     workspace admins; everything here goes through /api/v1 and is checked
+     server-side again. -->
+<style>
+:root{--paper:#f3efe4;--card:#fffdf7;--ink:#1a1a1a;--mute:#6b6456;--rule:#d8d2c4;--adopt:#1f8a4c;--trial:#1d6fb8;--assess:#b8860b;--disc:#6c4ab6;--bad:#b3261e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 Georgia,serif}
+.mono{font-family:'IBM Plex Mono',monospace}
+header{background:var(--ink);color:#f4f0e6;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;padding:14px max(3vw,16px)}
+header .brand{font:600 13px 'IBM Plex Mono',monospace;letter-spacing:3px}
+header a{color:#8fd3ff;font:12px 'IBM Plex Mono',monospace;letter-spacing:1px}
+header .me{margin-left:auto;font:12px 'IBM Plex Mono',monospace;color:#bdb5a3}
+main{max-width:1100px;margin:0 auto;padding:28px max(3vw,16px) 60px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.05;margin:0 0 4px;letter-spacing:-.02em}
+.sub{color:var(--mute);margin:0 0 26px;font:12px 'IBM Plex Mono',monospace;letter-spacing:1px}
+section{background:var(--card);border:1px solid var(--rule);padding:18px 20px;margin-bottom:22px}
+h2{font-size:22px;margin:0 0 4px}
+.hint{color:var(--mute);font-size:14px;margin:0 0 14px}
+label{display:block;font:11px 'IBM Plex Mono',monospace;letter-spacing:1.5px;color:var(--mute);margin-bottom:5px}
+input[type=text],input[type=email],select{font:16px Georgia,serif;padding:9px 10px;border:1.5px solid #bfb7a5;background:#fff;color:var(--ink);border-radius:3px;min-height:44px}
+input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--trial);outline-offset:1px}
+button{font:12px 'IBM Plex Mono',monospace;letter-spacing:1px;padding:0 16px;min-height:44px;border:1.5px solid var(--ink);background:var(--ink);color:#fff;border-radius:3px;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink)}
+button.danger{background:transparent;color:var(--bad);border-color:var(--bad)}
+button:disabled{opacity:.5;cursor:wait}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.grow{flex:1 1 260px}
+.grow input{width:100%}
+.toggle{display:flex;gap:10px;align-items:center;font-size:15px;min-height:44px}
+.toggle input{width:20px;height:20px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{text-align:left;font:11px 'IBM Plex Mono',monospace;letter-spacing:1.5px;color:var(--mute);font-weight:400;padding:8px;border-bottom:1.5px solid var(--ink)}
+td{padding:8px;border-bottom:1px solid var(--rule);vertical-align:middle}
+td.when{white-space:nowrap;font:12.5px 'IBM Plex Mono',monospace;color:var(--mute)}
+.pill{display:inline-block;font:11px/1 'IBM Plex Mono',monospace;letter-spacing:1px;padding:4px 7px;color:#fff}
+.r-admin{background:var(--disc)}.r-editor{background:var(--adopt)}.r-viewer{background:#7a7263}
+.chg{font:12.5px 'IBM Plex Mono',monospace;overflow-wrap:anywhere}
+.chg s{color:var(--bad);text-decoration:none}.chg b{color:var(--adopt);font-weight:600}
+#status{position:sticky;top:0;z-index:2;font:12px 'IBM Plex Mono',monospace;padding:0 max(3vw,16px);min-height:0}
+#status:not(:empty){padding:10px max(3vw,16px);background:#fff4d6;border-bottom:1px solid #e7cf86}
+#status.err{background:#fde4e1;border-color:#e8a59e;color:var(--bad)}
+.empty{color:var(--mute);font-style:italic;padding:12px 8px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filters button{min-height:36px;padding:0 12px}
+.filters button[aria-pressed=false]{background:transparent;color:var(--ink)}
+@media(max-width:640px){td,th{padding:6px 4px}.members td:nth-child(1){overflow-wrap:anywhere}}
+</style>
+</head>
+<body>
+<header>
+  <span class="brand">TECH RADAR</span>
+  <a id="back" href="./">← Back to the radar</a>
+  <span class="me" id="me"></span>
+</header>
+<div id="status" role="status" aria-live="polite"></div>
+<main>
+  <h1 id="title">Workspace admin</h1>
+  <p class="sub" id="sub"></p>
+
+  <section aria-labelledby="h-settings">
+    <h2 id="h-settings">Workspace</h2>
+    <p class="hint">A public workspace is readable by anyone with the link, without signing in. Editing always needs a role.</p>
+    <form id="settings" class="row">
+      <div class="grow"><label for="ws-name">NAME</label><input id="ws-name" type="text" required maxlength="200"></div>
+      <label class="toggle" for="ws-public"><input id="ws-public" type="checkbox"> Public read access</label>
+      <button type="submit">SAVE</button>
+    </form>
+  </section>
+
+  <section aria-labelledby="h-members">
+    <h2 id="h-members">Members</h2>
+    <p class="hint">Access is by e-mail address, so you can add someone before their first sign-in. Viewers read; editors move rings and edit items; admins also manage this page.</p>
+    <form id="add" class="row" style="margin-bottom:16px">
+      <div class="grow"><label for="new-email">E-MAIL</label><input id="new-email" type="email" required placeholder="name@company.com"></div>
+      <div><label for="new-role">ROLE</label>
+        <select id="new-role"><option value="viewer">viewer</option><option value="editor" selected>editor</option><option value="admin">admin</option></select></div>
+      <button type="submit">ADD MEMBER</button>
+    </form>
+    <div class="scroll"><table class="members"><thead><tr><th>MEMBER</th><th>ROLE</th><th></th></tr></thead><tbody id="members"></tbody></table></div>
+  </section>
+
+  <section aria-labelledby="h-audit">
+    <h2 id="h-audit">Audit log</h2>
+    <p class="hint">Every change in this workspace: who, when, and what changed. Newest first.</p>
+    <div class="filters" id="filters"></div>
+    <div class="scroll"><table><thead><tr><th>WHEN</th><th>WHO</th><th>WHAT</th><th>CHANGE</th></tr></thead><tbody id="audit"></tbody></table></div>
+    <div style="margin-top:12px"><button class="ghost" id="more" type="button">LOAD OLDER</button></div>
+  </section>
+</main>
+
+<script>
+{
+  const slug = decodeURIComponent(location.pathname.split("/")[2] || "");
+  const API = "/api/v1/w/" + encodeURIComponent(slug);
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, props, kids) => {
+    const n = document.createElement(tag);
+    Object.assign(n, props || {});
+    for (const k of kids || []) n.append(k);
+    return n;
+  };
+  const status = (msg, err) => { $("status").textContent = msg || ""; $("status").className = err ? "err" : ""; };
+  const api = async (path, opts) => {
+    const o = opts || {};
+    const r = await fetch(API + path, {
+      method: o.method || "GET",
+      headers: o.body ? { "Content-Type": "application/json" } : {},
+      body: o.body ? JSON.stringify(o.body) : undefined,
+    });
+    const data = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(data.error || ("HTTP " + r.status));
+    return data;
+  };
+  const busy = async (btn, fn) => {
+    if (btn) btn.disabled = true;
+    try { await fn(); } catch (e) { status(e.message, true); } finally { if (btn) btn.disabled = false; }
+  };
+
+  // --- workspace settings ---------------------------------------------------
+  async function loadSettings() {
+    const all = await fetch("/api/v1/workspaces").then((r) => r.json());
+    const ws = all.find((w) => w.slug === slug);
+    if (!ws) throw new Error("workspace not found");
+    $("ws-name").value = ws.name;
+    $("ws-public").checked = !!ws.public_read;
+    $("title").textContent = ws.name;
+    $("sub").textContent = "WORKSPACE " + slug.toUpperCase() + " · " + (ws.public_read ? "PUBLIC READ" : "PRIVATE");
+    document.title = ws.name + " — admin";
+  }
+  $("settings").addEventListener("submit", (e) => {
+    e.preventDefault();
+    busy(e.submitter, async () => {
+      await api("", { method: "PATCH", body: { name: $("ws-name").value.trim(), public_read: $("ws-public").checked } });
+      await loadSettings(); await loadAudit(true);
+      status("Workspace saved.");
+    });
+  });
+
+  // --- members ------------------------------------------------------------------
+  async function loadMembers() {
+    const rows = await api("/members");
+    const tb = $("members");
+    tb.replaceChildren();
+    if (!rows.length) tb.append(el("tr", {}, [el("td", { className: "empty", colSpan: 3, textContent: "No members yet." })]));
+    for (const m of rows) {
+      const sel = el("select", { ariaLabel: "Role for " + m.email });
+      for (const r of ["viewer", "editor", "admin"]) sel.append(el("option", { value: r, textContent: r, selected: r === m.role }));
+      sel.addEventListener("change", () => busy(sel, async () => {
+        try {
+          await api("/members/" + encodeURIComponent(m.email), { method: "PUT", body: { role: sel.value } });
+          status(m.email + " is now " + sel.value + ".");
+        } finally { await loadMembers(); await loadAudit(true); }
+      }));
+      const rm = el("button", { className: "danger", type: "button", textContent: "REMOVE" });
+      rm.addEventListener("click", () => {
+        if (!confirm("Remove " + m.email + " from this workspace?")) return;
+        busy(rm, async () => {
+          await api("/members/" + encodeURIComponent(m.email), { method: "DELETE" });
+          status(m.email + " removed.");
+          await loadMembers(); await loadAudit(true);
+        });
+      });
+      tb.append(el("tr", {}, [el("td", { textContent: m.email }), el("td", {}, [sel]), el("td", { style: "text-align:right" }, [rm])]));
+    }
+  }
+  $("add").addEventListener("submit", (e) => {
+    e.preventDefault();
+    busy(e.submitter, async () => {
+      const email = $("new-email").value.trim().toLowerCase();
+      await api("/members/" + encodeURIComponent(email), { method: "PUT", body: { role: $("new-role").value } });
+      $("new-email").value = "";
+      status(email + " added as " + $("new-role").value + ".");
+      await loadMembers(); await loadAudit(true);
+    });
+  });
+
+  // --- audit log ------------------------------------------------------------------
+  const FILTERS = [["", "All"], ["tech", "Radar"], ["learning", "Learning"], ["members", "Members"], ["workspace", "Workspace"]];
+  let filter = "", lastId = null;
+  for (const [v, label] of FILTERS) {
+    const b = el("button", { type: "button", textContent: label.toUpperCase() });
+    b.setAttribute("aria-pressed", String(v === filter));
+    b.addEventListener("click", () => {
+      filter = v;
+      for (const x of $("filters").children) x.setAttribute("aria-pressed", String(x === b));
+      busy(null, () => loadAudit(true));
+    });
+    $("filters").append(b);
+  }
+  const VERB = { create: "added", update: "changed", grant: "set role of", revoke: "removed", import: "imported from" };
+  const short = (v) => {
+    if (v === null || v === undefined || v === "") return "—";
+    const t = typeof v === "string" ? v : JSON.stringify(v);
+    return t.length > 80 ? t.slice(0, 77) + "…" : t;
+  };
+  function changeCell(changes) {
+    const td = el("td", { className: "chg" });
+    const keys = Object.keys(changes || {});
+    if (!keys.length) { td.textContent = ""; return td; }
+    keys.forEach((k, i) => {
+      const [a, b] = changes[k] || [];
+      if (i) td.append(el("br"));
+      td.append(k + ": ", el("s", { textContent: short(a) }), " → ", el("b", { textContent: short(b) }));
+    });
+    return td;
+  }
+  async function loadAudit(reset) {
+    if (reset) { lastId = null; $("audit").replaceChildren(); }
+    const q = new URLSearchParams({ limit: "50" });
+    if (filter) q.set("collection", filter);
+    if (lastId !== null) q.set("before", String(lastId));
+    const rows = await api("/audit?" + q);
+    if (reset && !rows.length) $("audit").append(el("tr", {}, [el("td", { className: "empty", colSpan: 4, textContent: "Nothing recorded yet." })]));
+    for (const e of rows) {
+      const when = new Date(e.ts.endsWith("Z") || e.ts.includes("+") ? e.ts : e.ts + "Z");
+      $("audit").append(el("tr", {}, [
+        el("td", { className: "when", textContent: when.toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) }),
+        el("td", { textContent: e.actor }),
+        el("td", { textContent: (VERB[e.action] || e.action) + " " + e.item_id }),
+        changeCell(e.changes),
+      ]));
+      lastId = e.id;
+    }
+    $("more").hidden = rows.length < 50;
+  }
+  $("more").addEventListener("click", (e) => busy(e.currentTarget, () => loadAudit(false)));
+
+  // --- boot -----------------------------------------------------------------------------
+  fetch("/auth/me").then((r) => r.json()).then((m) => { $("me").textContent = m.user ? m.user.email : ""; }).catch(() => {});
+  busy(null, async () => { await loadSettings(); await loadMembers(); await loadAudit(true); });
+}
+</script>
+</body>
+</html>

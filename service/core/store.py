@@ -17,10 +17,13 @@ def _tech_columns(item):
 
 
 class SqlStore:
-    def __init__(self, session, workspace_id, actor="system:discover"):
+    def __init__(self, session, workspace_id, actor="system:discover", audit_creates=True):
         self.s = session
         self.ws = workspace_id
         self.actor = actor
+        # one audit row per new item (discovery); a bulk import records a
+        # single summary row instead (repo_sync.import_repo)
+        self.audit_creates = audit_creates
 
     def exists(self, item_id):
         return self.s.get(TechItem, (self.ws, item_id)) is not None
@@ -33,8 +36,9 @@ class SqlStore:
         row = self.s.get(TechItem, (self.ws, item["id"]))
         if row is None:
             self.s.add(TechItem(workspace_id=self.ws, id=item["id"], **_tech_columns(item)))
-            self.s.add(AuditEvent(workspace_id=self.ws, actor=self.actor, collection="tech",
-                                  item_id=item["id"], action="create", changes={}))
+            if self.audit_creates:
+                self.s.add(AuditEvent(workspace_id=self.ws, actor=self.actor, collection="tech",
+                                      item_id=item["id"], action="create", changes={}))
         else:
             for k, v in _tech_columns(dict(item)).items():
                 setattr(row, k, v)

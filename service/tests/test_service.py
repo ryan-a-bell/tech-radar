@@ -13,8 +13,8 @@ from sqlalchemy import select
 
 import radar_core
 from service.core.app import create_app
-from service.core.db import (AuditEvent, Membership, Workspace, init_db,
-                             make_engine, make_sessionmaker)
+from service.core.db import (AuditEvent, Collection, Membership, Workspace,
+                             init_db, make_engine, make_sessionmaker)
 from service.core.repo_sync import export_repo
 from service.core.settings import Settings
 from service.core.store import SqlStore, put_learning
@@ -37,7 +37,9 @@ def tech(item_id="github:acme/widget", name="Widget", ring="Discovered"):
     return it
 
 
-class ServiceTest(unittest.TestCase):
+class _Fixture(unittest.TestCase):
+    """Two workspaces (pub: public, priv: private) and three members."""
+
     def setUp(self):
         self.settings = Settings(database_url="sqlite://", identity_provider="none",
                                  superadmins=["root@x.io"])
@@ -64,6 +66,9 @@ class ServiceTest(unittest.TestCase):
 
     def as_(self, who):
         return {"x-test-user": who} if who else {}
+
+
+class ServiceTest(_Fixture):
 
     # --- read access -------------------------------------------------------
     def test_public_workspace_is_readable_anonymously_but_not_editable(self):
@@ -164,6 +169,73 @@ class ServiceTest(unittest.TestCase):
                 counts = export_repo(s, ws.id, out)
                 self.assertEqual(counts, {"tech": 2, "learning": 1})
                 self.assertTrue(os.path.exists(os.path.join(out, "content", "tech", "github", "acme__gadget.md")))
+
+
+class NotesAdminPagesTest(_Fixture):
+    """Notes API, admin page, last-admin guard, extra pages + collections."""
+
+    def test_notes_are_private_per_user(self):
+        key = "/w/priv/api/notes/note:manual_open_webui"
+        ed, vi = self.as_("ed@x.io"), self.as_("vi@x.io")
+        self.assertEqual(self.c.get(key, headers=ed).status_code, 404)
+        self.assertEqual(self.c.put(key, json={"value": "try with Ollama"}, headers=ed).status_code, 200)
+        self.assertEqual(self.c.get(key, headers=ed).json()["value"], "try with Ollama")
+        self.assertEqual(self.c.get(key, headers=vi).status_code, 404)       # viewer has their own
+        self.assertEqual(self.c.put(key, json={"value": "mine"}, headers=vi).status_code, 200)
+        self.assertEqual(self.c.get(key, headers=ed).json()["value"], "try with Ollama")
+        self.assertEqual(self.c.delete(key, headers=ed).status_code, 200)
+        self.assertEqual(self.c.get(key, headers=ed).status_code, 404)
+
+    def test_notes_need_sign_in_and_read_access(self):
+        self.assertEqual(self.c.put("/w/pub/api/notes/k", json={"value": "x"}).status_code, 401)
+        self.assertEqual(self.c.put("/w/priv/api/notes/k", json={"value": "x"},
+                                    headers=self.as_("nobody@x.io")).status_code, 403)
+        self.assertEqual(self.c.put("/w/priv/api/notes/k", json={"value": 3},
+                                    headers=self.as_("vi@x.io")).status_code, 400)
+
+    def test_config_js_carries_storage_shim_and_account_info(self):
+        js = self.c.get("/w/priv/config.js", headers=self.as_("root@x.io")).text
+        self.assertIn("window.storage", js)
+        self.assertIn('"admin": true', js)
+        self.assertIn('"admin": false', self.c.get("/w/priv/config.js", headers=self.as_("ed@x.io")).text)
+
+    def test_admin_page_is_admin_only(self):
+        self.assertEqual(self.c.get("/w/priv/admin.html", headers=self.as_("ed@x.io")).status_code, 403)
+        r = self.c.get("/w/priv/admin.html", headers=self.as_("root@x.io"))
+        self.assertEqual(r.status_code, 200)
+        self.assertIn("Audit log", r.text)
+
+    def test_last_admin_cannot_be_removed_or_demoted(self):
+        with self.Session() as s:
+            ws = s.scalar(select(Workspace).where(Workspace.slug == "priv"))
+            s.add(Membership(workspace_id=ws.id, email="ad@x.io", role="admin")); s.commit()
+        ad = self.as_("ad@x.io")
+        self.assertEqual(self.c.put("/api/v1/w/priv/members/ad@x.io", json={"role": "editor"}, headers=ad).status_code, 409)
+        self.assertEqual(self.c.delete("/api/v1/w/priv/members/ad@x.io", headers=ad).status_code, 409)
+        self.assertEqual(self.c.put("/api/v1/w/priv/members/ed@x.io", json={"role": "admin"}, headers=ad).status_code, 200)
+        self.assertEqual(self.c.delete("/api/v1/w/priv/members/ad@x.io", headers=ad).status_code, 200)
+
+    def test_audit_paging_and_filter(self):
+        root = self.as_("root@x.io")
+        for r in ("Assess", "Trial", "Adopted"):
+            self.c.patch("/api/v1/w/priv/tech/github:acme/widget", json={"ring": r}, headers=root)
+        first = self.c.get("/api/v1/w/priv/audit?limit=2&collection=tech", headers=root).json()
+        self.assertEqual([e["changes"]["ring"][1] for e in first], ["Adopted", "Trial"])
+        older = self.c.get(f"/api/v1/w/priv/audit?limit=2&collection=tech&before={first[-1]['id']}", headers=root).json()
+        self.assertEqual(older[0]["changes"]["ring"][1], "Assess")
+
+    def test_extra_pages_and_empty_collections(self):
+        for page in ("projects.html", "people.html", "discover.html", "similarity.html"):
+            self.assertEqual(self.c.get(f"/w/pub/{page}").status_code, 200, page)
+        self.assertEqual(self.c.get("/w/pub/data/people.json").json()["people"], [])
+        self.assertEqual(self.c.get("/w/pub/data/projects.json").json()["projects"], [])
+        self.assertEqual(self.c.get("/w/pub/data/similarity.json").status_code, 404)
+        with self.Session() as s:
+            ws = s.scalar(select(Workspace).where(Workspace.slug == "priv"))
+            s.add(Collection(workspace_id=ws.id, name="people", data={"generated": "x", "people": [{"id": "p1"}]}))
+            s.commit()
+        self.assertEqual(self.c.get("/w/priv/data/people.json", headers=self.as_("vi@x.io")).json()["people"], [{"id": "p1"}])
+        self.assertEqual(self.c.get("/w/priv/data/people.json").status_code, 401)
 
 
 if __name__ == "__main__":

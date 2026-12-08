@@ -78,6 +78,27 @@ class LearningItem(Base):
     updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, onupdate=utcnow)
 
 
+class Note(Base):
+    """Private per-user notes from the dashboard's detail panel (its
+    window.storage calls, served by the shim in config.js). Never shared."""
+    __tablename__ = "notes"
+    workspace_id: Mapped[int] = mapped_column(ForeignKey("workspaces.id", ondelete="CASCADE"), primary_key=True)
+    email: Mapped[str] = mapped_column(String(320), primary_key=True)
+    key: Mapped[str] = mapped_column(String(300), primary_key=True)
+    value: Mapped[str] = mapped_column(Text)
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, onupdate=utcnow)
+
+
+class Collection(Base):
+    """Read-only aggregate documents a workspace opted into at import time:
+    "projects" (data/projects.json) and "people" (data/people.json)."""
+    __tablename__ = "collections"
+    workspace_id: Mapped[int] = mapped_column(ForeignKey("workspaces.id", ondelete="CASCADE"), primary_key=True)
+    name: Mapped[str] = mapped_column(String(32), primary_key=True)
+    data: Mapped[dict] = mapped_column(JSONType)
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, onupdate=utcnow)
+
+
 class AuditEvent(Base):
     """Who changed what — the hosted equivalent of `git log content/`."""
     __tablename__ = "audit_events"

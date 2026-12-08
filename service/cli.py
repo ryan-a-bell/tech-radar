@@ -5,6 +5,7 @@
   python -m service.cli grant default alice@example.com editor
   python -m service.cli revoke default alice@example.com
   python -m service.cli import default            # content/ -> DB
+  python -m service.cli import default --with projects,people   # + opt-in snapshots
   python -m service.cli export default --out ./exported   # DB -> content/
 """
 
@@ -15,7 +16,7 @@ from sqlalchemy import select
 from .core.db import (AuditEvent, Membership, Workspace, init_db, make_engine,
                       make_sessionmaker)
 from .core.rbac import Role
-from .core.repo_sync import export_repo, import_repo
+from .core.repo_sync import export_repo, import_collections, import_repo
 from .core.settings import Settings
 
 
@@ -34,6 +35,7 @@ def main(argv=None):
     p = sub.add_parser("grant"); p.add_argument("slug"); p.add_argument("email"); p.add_argument("role")
     p = sub.add_parser("revoke"); p.add_argument("slug"); p.add_argument("email")
     p = sub.add_parser("import"); p.add_argument("slug"); p.add_argument("--only", choices=["tech", "learning"])
+    p.add_argument("--with", dest="with_", default="", help="also snapshot: projects,people (opt-in: holds people's details)")
     p = sub.add_parser("export"); p.add_argument("slug"); p.add_argument("--out", required=True)
     args = ap.parse_args(argv)
 
@@ -68,6 +70,10 @@ def main(argv=None):
                                  tech=args.only in (None, "tech"),
                                  learning=args.only in (None, "learning"))
             print(f"imported {counts['tech']} tech, {counts['learning']} learning items")
+            extra = [n.strip() for n in args.with_.split(",") if n.strip()]
+            if extra:
+                got = import_collections(s, _ws(s, args.slug).id, extra)
+                print("snapshotted " + ", ".join(f"{v} {k}" for k, v in got.items()))
         elif args.cmd == "export":
             counts = export_repo(s, _ws(s, args.slug).id, args.out)
             print(f"exported {counts['tech']} tech, {counts['learning']} learning items to {args.out}")

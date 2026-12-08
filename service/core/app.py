@@ -38,13 +38,21 @@ from build_site import browserize_jsx
 from runner import radar_payload
 
 from ..identity import build_provider
-from .db import (AuditEvent, LearningItem, Membership, TechItem, User,
+from .db import (AuditEvent, Collection, LearningItem, Membership, Note, TechItem, User,
                  Workspace, make_engine, make_sessionmaker, utcnow)
 from .rbac import Role, effective_role
 from .settings import Settings
 from .store import SqlStore, all_learning, put_learning
 
-PAGES = {"index.html", "learning.html"}
+# web/ pages served as-is. Projects / People / Discover / Similarity read the
+# optional data/projects.json + data/people.json (empty unless the workspace
+# opted in at import) and fall back to in-browser TF-IDF without the
+# *_similarity.json matrices.
+PAGES = {"index.html", "learning.html", "projects.html", "people.html",
+         "discover.html", "similarity.html"}
+# service-only pages and scripts, from service/web/
+SERVICE_WEB = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "web")
+MAX_NOTE_CHARS = 20000
 JSX = {"dashboard.jsx": "App", "learning.jsx": "LearningApp"}
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,62}$")
 
@@ -181,9 +189,12 @@ def create_app(settings: Optional[Settings] = None, engine=None, provider=None) 
             ws, ident, role = workspace_ctx(request, s, slug)
         info = {"workspace": ws.slug, "name": ws.name, "role": role.name.lower(),
                 "user": ident.email if ident else None,
-                "login": f"/auth/login?next={quote(f'/w/{slug}/')}" if provider.has_login_page else None}
+                "login": f"/auth/login?next={quote(f'/w/{slug}/')}" if provider.has_login_page else None,
+                "logout": provider.has_login_page and ident is not None,
+                "admin": role >= Role.ADMIN}
         body = (f"window.RADAR_EDIT = {'true' if role >= Role.EDITOR else 'false'};\n"
-                f"window.RADAR_SERVICE = {json.dumps(info).replace('<', chr(92) + 'u003c')};\n")
+                f"window.RADAR_SERVICE = {json.dumps(info).replace('<', chr(92) + 'u003c')};\n"
+                + _service_file("service-client.js"))
         return Response(body, media_type="application/javascript",
                         headers={"Cache-Control": "no-store"})
 
@@ -202,6 +213,60 @@ def create_app(settings: Optional[Settings] = None, engine=None, provider=None) 
         return JSONResponse({"generated": date.today().isoformat(), "items": items},
                             headers={"Cache-Control": "no-store"})
 
+    @app.get("/w/{slug}/data/{name}.json")
+    def ws_collection_json(request: Request, slug: str, name: str):
+        """projects.json / people.json: the workspace's opt-in snapshot, or an
+        EMPTY document — never 404, so Discover shows nothing rather than
+        falling back to its built-in sample people and projects."""
+        if name not in ("projects", "people"):
+            raise HTTPException(404, "not served by the hosted radar")
+        with session_scope() as s:
+            ws, _, _ = workspace_ctx(request, s, slug)
+            row = s.get(Collection, (ws.id, name))
+            doc = dict(row.data) if row else {"generated": date.today().isoformat(), name: []}
+        return JSONResponse(doc, headers={"Cache-Control": "no-store"})
+
+    # --- private notes: backs the dashboard's window.storage get/set/delete ---
+    def _note_ctx(request, s, slug, key):
+        ws, ident, _ = workspace_ctx(request, s, slug)
+        if ident is None:
+            raise HTTPException(401, "sign in to keep notes")
+        if not key or len(key) > 300:
+            raise HTTPException(400, "bad note key")
+        return ws, ident
+
+    @app.get("/w/{slug}/api/notes/{key:path}")
+    def get_note(request: Request, slug: str, key: str):
+        with session_scope() as s:
+            ws, ident = _note_ctx(request, s, slug, key)
+            n = s.get(Note, (ws.id, ident.email, key))
+            if n is None:
+                raise HTTPException(404, "no note")
+            return {"key": key, "value": n.value}
+
+    @app.put("/w/{slug}/api/notes/{key:path}")
+    def put_note(request: Request, slug: str, key: str, body: dict = Body(...)):
+        value = body.get("value")
+        if not isinstance(value, str) or len(value) > MAX_NOTE_CHARS:
+            raise HTTPException(400, f"value must be text up to {MAX_NOTE_CHARS} characters")
+        with session_scope() as s:
+            ws, ident = _note_ctx(request, s, slug, key)
+            n = s.get(Note, (ws.id, ident.email, key))
+            if n is None:
+                s.add(Note(workspace_id=ws.id, email=ident.email, key=key, value=value))
+            else:
+                n.value = value
+        return {"key": key, "value": value}
+
+    @app.delete("/w/{slug}/api/notes/{key:path}")
+    def delete_note(request: Request, slug: str, key: str):
+        with session_scope() as s:
+            ws, ident = _note_ctx(request, s, slug, key)
+            n = s.get(Note, (ws.id, ident.email, key))
+            if n is not None:
+                s.delete(n)
+        return {"key": key, "deleted": True}
+
     @app.post("/w/{slug}/api/promote")
     def ws_promote(request: Request, slug: str, body: dict = Body(...)):
         """Same contract as edit_server.py's POST /api/promote."""
@@ -214,12 +279,14 @@ def create_app(settings: Optional[Settings] = None, engine=None, provider=None) 
     def ws_asset(request: Request, slug: str, asset: str):
         if asset in PAGES:
             return page(request, slug, asset)
+        if asset == "admin.html":
+            return page(request, slug, asset, need=Role.ADMIN, web_dir=SERVICE_WEB)
         if asset in JSX:
             return Response(_browserized(settings.web_dir, asset),
                             media_type="text/babel; charset=utf-8")
         raise HTTPException(404, "not served by the hosted radar")
 
-    def page(request, slug, name):
+    def page(request, slug, name, need=Role.VIEWER, web_dir=None):
         with session_scope() as s:
             ws = s.scalar(select(Workspace).where(Workspace.slug == slug))
             if ws is None:
@@ -230,7 +297,9 @@ def create_app(settings: Optional[Settings] = None, engine=None, provider=None) 
             if ident is None and provider.has_login_page:
                 return RedirectResponse(f"/auth/login?next={quote(str(request.url.path))}")
             raise HTTPException(403 if ident else 401, "no access to this workspace")
-        with open(os.path.join(settings.web_dir, name), encoding="utf-8") as f:
+        if role < need:
+            raise HTTPException(403, f"requires {need.name.lower()} role")
+        with open(os.path.join(web_dir or settings.web_dir, name), encoding="utf-8") as f:
             return HTMLResponse(f.read(), headers={"Cache-Control": "no-store"})
 
     # --------------------------------------------------------- REST: workspaces
@@ -433,6 +502,8 @@ def create_app(settings: Optional[Settings] = None, engine=None, provider=None) 
             ws, ident, _ = workspace_ctx(request, s, slug, Role.ADMIN)
             m = s.get(Membership, (ws.id, email))
             old = m.role if m else None
+            if old == "admin" and role != Role.ADMIN:
+                _keep_an_admin(s, ws, ident)
             if m is None:
                 s.add(Membership(workspace_id=ws.id, email=email, role=role.name.lower()))
             else:
@@ -448,21 +519,45 @@ def create_app(settings: Optional[Settings] = None, engine=None, provider=None) 
             m = s.get(Membership, (ws.id, email))
             if m is None:
                 raise HTTPException(404, "not a member")
+            if m.role == "admin":
+                _keep_an_admin(s, ws, ident)
             audit(s, ws, ident, "members", email, "revoke", {"role": [m.role, None]})
             s.delete(m)
         return {"ok": True}
 
     @app.get("/api/v1/w/{slug}/audit")
-    def list_audit(request: Request, slug: str, limit: int = 100):
+    def list_audit(request: Request, slug: str, limit: int = 100,
+                   before: Optional[int] = None, collection: Optional[str] = None):
+        """Newest first. Page back with before=<id of the last row seen>."""
         with session_scope() as s:
             ws, _, _ = workspace_ctx(request, s, slug, Role.ADMIN)
-            rows = s.scalars(select(AuditEvent).where(AuditEvent.workspace_id == ws.id)
-                             .order_by(AuditEvent.id.desc()).limit(max(1, min(limit, 1000))))
-            return [{"ts": e.ts.isoformat(), "actor": e.actor, "collection": e.collection,
+            stmt = select(AuditEvent).where(AuditEvent.workspace_id == ws.id)
+            if before is not None:
+                stmt = stmt.where(AuditEvent.id < before)
+            if collection:
+                stmt = stmt.where(AuditEvent.collection == collection)
+            rows = s.scalars(stmt.order_by(AuditEvent.id.desc()).limit(max(1, min(limit, 1000))))
+            return [{"id": e.id, "ts": e.ts.isoformat(), "actor": e.actor, "collection": e.collection,
                      "item_id": e.item_id, "action": e.action, "changes": e.changes}
                     for e in rows]
 
+    def _keep_an_admin(s, ws, ident):
+        """Refuse to remove or demote a workspace's last admin membership
+        (a superadmin may still do it: they can always get back in)."""
+        if ident is not None and ident.email in settings.superadmins:
+            return
+        admins = s.scalars(select(Membership).where(Membership.workspace_id == ws.id,
+                                                    Membership.role == "admin")).all()
+        if len(admins) <= 1:
+            raise HTTPException(409, "a workspace needs at least one admin")
+
     return app
+
+
+@lru_cache(maxsize=8)
+def _service_file(name):
+    with open(os.path.join(SERVICE_WEB, name), encoding="utf-8") as f:
+        return f.read()
 
 
 TECH_EDITABLE = {"ring", "quadrant", "topics", "name", "description", "company", "url", "tags"}

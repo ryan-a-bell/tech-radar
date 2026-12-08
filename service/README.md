@@ -17,6 +17,7 @@ content/**/*.md ─┤ build_site.py → gh-pages (static)  │
 │ core/store.py SqlStore → radar_core.set_store() seam              │
 │ core/rbac.py  viewer / editor / admin per workspace               │
 │ identity/     oidc_jwt (GCP) · databricks_headers · dev · none    │
+│ web/          admin.html · service-client.js (notes + account bar)│
 │ discover.py   unchanged runner.py scrapers → DB (scheduled job)   │
 │ deploy/gcp         Dockerfile + Terraform (Cloud Run, Cloud SQL)  │
 │ deploy/databricks  app.yaml + bundle (Apps, Lakebase, Jobs)       │
@@ -33,7 +34,8 @@ content/**/*.md ─┤ build_site.py → gh-pages (static)  │
 | `runner.radar_payload()` | `/w/<ws>/data/radar.json`, the same document the static build writes |
 | `learning_core` | Status transitions, topics, export serialization |
 | `build_site.browserize_jsx()` | Serves `dashboard.jsx` / `learning.jsx` exactly as the static build ships them |
-| `web/` | Served as-is. `config.js` is generated: `RADAR_EDIT = role >= editor` |
+| `web/` | All six pages served as-is. `config.js` is generated: `RADAR_EDIT = role >= editor`, plus `service/web/service-client.js` (below) |
+| `build_projects` / `build_people` | Opt-in snapshot of `data/projects.json` / `data/people.json` at import time |
 
 ## RBAC
 
@@ -50,6 +52,43 @@ first sign-in. Every change writes an `audit_events` row (who, what, old → new
 The UI's edit switch only changes what's displayed; the server checks the role
 on every write. Cookie-authenticated writes are also protected by
 `SameSite=Lax` cookies and an `Origin` check.
+
+## What the service adds to the unchanged pages
+
+`config.js` (served per user) appends `service/web/service-client.js`. The
+static site and `edit_server.py` never load it.
+
+- **Private notes.** The dashboard's detail panel saves notes through
+  `window.storage`. The shim sends those calls to
+  `/w/<ws>/api/notes/<key>`, so notes are stored per user and per workspace,
+  and follow you to any browser. Nobody else, admins included, can read them
+  through the API. Saving notes requires signing in.
+- **Account bar** (bottom right): the workspace, who you are and your role,
+  plus links to **Admin** (admins only) and to sign in or out (OIDC).
+- **Wording:** edit-mode hints say "to the team workspace" instead of "to disk".
+
+`/w/<ws>/admin.html` (admins only; source in `service/web/admin.html`):
+
+- **Workspace:** rename it, or turn public read on or off.
+- **Members:** add someone by e-mail, change their role, or remove them. The
+  last admin can't be demoted or removed (superadmins excepted).
+- **Audit log:** newest first, filterable by radar, learning, members or
+  workspace, with "load older" paging. An import is logged as one summary
+  row; items the discovery job finds get one row each.
+
+**Projects, People, Discover and Similarity** are served as-is. They read
+`data/projects.json` and `data/people.json`, which are empty unless the
+workspace opted in at import:
+
+```bash
+python -m service.cli import acme --with projects          # or projects,people
+```
+
+They're read-only snapshots; re-run the import to refresh them. `people` holds
+details about real people, which is why it's never imported by default. Run
+this import from a repo checkout: the container image deliberately doesn't
+include `content/projects` or `content/people`. The similarity matrices
+aren't served, so those pages use their built-in in-browser TF-IDF matching.
 
 ## Configuration (environment)
 
@@ -124,7 +163,10 @@ databricks bundle run tech_radar -t dev
   credentials available here). Run `terraform plan` / `databricks bundle validate`.
 - **Schema:** tables are created on start-up. Add Alembic before changing
   the schema on a live database.
-- **Pages:** the Projects, People and Discover pages aren't served by the
-  service yet, so their nav links return 404. Radar and Learning are served.
-- The UI has no members or admin screen yet; use the `/api/v1/.../members`
-  endpoints or `python -m service.cli grant`.
+- **Read-only collections:** Projects and People can't be edited in the
+  service, and project artifact files (SysML models, registers) linked from
+  the Projects page aren't served yet.
+- **Learning edits** exist in the API (`PATCH /api/v1/w/<ws>/learning/<id>`)
+  but not yet in the Learning page's UI.
+- **Account bar:** only on the radar page (the other pages don't load
+  `config.js`).
