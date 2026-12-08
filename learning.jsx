@@ -30,8 +30,8 @@ const TOPICS = ["AI", "ML", "Agents", "Skills", "Prompts", "Trading", "Quant", "
 // between Discovered and Reading: found it AND decided to read it, just
 // hasn't started — distinct from Shelved, which is "not for now."
 const STATUS_ORDER = ["Read", "Reading", "Queued", "Discovered", "Shelved"];
-const STATUS_COLOR = { Discovered: "#6d4fc4", Queued: "#c17a1a", Reading: "#1d6fb8", Read: "#1a7f4b", Shelved: "#7a7364" };
-const STATUS_BG = { Discovered: "#f6f1ff", Queued: "#fdf3e6", Reading: "#eef6ff", Read: "#eefbf3", Shelved: "#efece2" };
+const STATUS_COLOR = { Discovered: "var(--ring-discovered)", Queued: "var(--st-queued)", Reading: "var(--ring-trial)", Read: "var(--ring-adopted)", Shelved: "var(--st-shelved)" };
+const STATUS_BG = { Discovered: "var(--bg-discovered)", Queued: "var(--bg-queued)", Reading: "var(--bg-reading)", Read: "var(--bg-read)", Shelved: "var(--bg-shelved)" };
 const STATUS_LABEL = { Discovered: "Discovered", Queued: "Queued", Reading: "In Progress", Read: "Done", Shelved: "Shelved" };
 
 // Content types. A small glyph + label brands each card so books,
@@ -44,7 +44,7 @@ const TYPE_ICON = { book: "▣", article: "❡", video: "▶", certification: "�
 // Per-edition status of a conference occurrence — its own small vocabulary,
 // distinct from the consumption STATUS_COLOR above. Announced = dates known;
 // then the personal states an attendee moves through.
-const EDITION_STATUS_COLOR = { Announced: "#6b6456", Interested: "#c17a1a", Registered: "#1d6fb8", Attended: "#1a7f4b", Skipped: "#a05252" };
+const EDITION_STATUS_COLOR = { Announced: "var(--muted)", Interested: "var(--st-queued)", Registered: "var(--ring-trial)", Attended: "var(--ring-adopted)", Skipped: "var(--st-skipped)" };
 
 /* Fallback sample — used if data/learning.json can't be fetched. */
 const SAMPLE = {
@@ -171,9 +171,9 @@ function useLearningData() {
 function Pill({ label, active, onClick, color }) {
   return (
     <button onClick={onClick} style={{
-      border: "1.5px solid " + (active ? (color || "#1a1a1a") : "#d8d2c4"),
-      background: active ? (color || "#1a1a1a") : "transparent",
-      color: active ? "#fff" : "#6b6456",
+      border: "1.5px solid " + (active ? (color || "var(--frame)") : "var(--rule)"),
+      background: active ? (color || "var(--ink)") : "transparent",
+      color: active ? "var(--on-fill)" : "var(--muted)",
       fontFamily: "'IBM Plex Mono', monospace", fontSize: 10.5, letterSpacing: 1,
       padding: "5px 11px", borderRadius: 20, cursor: "pointer",
       marginRight: 6, marginBottom: 6,
@@ -188,8 +188,8 @@ function TopicChips({ topics }) {
       {topics.map((t) => (
         <span key={t} style={{
           fontFamily: "'IBM Plex Mono', monospace", fontSize: 8.5, letterSpacing: 1,
-          color: "#1a1a1a", background: "#efe9da",
-          border: "1px solid #d8d2c4", padding: "2px 7px", borderRadius: 20,
+          color: "var(--ink)", background: "var(--chip)",
+          border: "1px solid var(--rule)", padding: "2px 7px", borderRadius: 20,
         }}>{t.toUpperCase()}</span>
       ))}
     </div>
@@ -202,7 +202,7 @@ function TypeTag({ type }) {
   return (
     <span style={{
       fontFamily: "'IBM Plex Mono', monospace", fontSize: 9, letterSpacing: 1.2,
-      color: "#1a1a1a", background: "#efe9da", border: "1px solid #d8d2c4",
+      color: "var(--ink)", background: "var(--chip)", border: "1px solid var(--rule)",
       padding: "2px 7px", borderRadius: 3, textTransform: "uppercase",
       whiteSpace: "nowrap",
     }}>{TYPE_ICON[type] || "▣"} {TYPE_LABEL[type] || type}</span>
@@ -212,7 +212,7 @@ function TypeTag({ type }) {
 function Stat({ label, value, color }) {
   return (
     <div>
-      <div style={{ fontSize: 22, fontWeight: 800, color: color || "#1a1a1a",
+      <div style={{ fontSize: 22, fontWeight: 800, color: color || "var(--ink)",
         fontFamily: "Georgia, serif", lineHeight: 1, fontVariantNumeric: "tabular-nums" }}>
         {value}
       </div>
@@ -223,13 +223,13 @@ function Stat({ label, value, color }) {
 
 function Stars({ rating }) {
   if (!rating) return null;
-  return <span style={{ color: "#b8841d", letterSpacing: 1 }}>{"★".repeat(rating)}{"☆".repeat(5 - rating)}</span>;
+  return <span style={{ color: "var(--star)", letterSpacing: 1 }}>{"★".repeat(rating)}{"☆".repeat(5 - rating)}</span>;
 }
 
 function ProgressBar({ pct, color, width = 44 }) {
   return (
     <span style={{
-      display: "inline-block", width, height: 5, background: "rgba(0,0,0,0.08)",
+      display: "inline-block", width, height: 5, background: "var(--track)",
       borderRadius: 3, overflow: "hidden", verticalAlign: "middle", marginLeft: 5,
     }}>
       <span style={{ display: "block", height: "100%", width: pct + "%", background: color }} />
@@ -246,7 +246,7 @@ function OpenLink({ url, small }) {
       onClick={(e) => e.stopPropagation()}
       style={{
         fontFamily: "'IBM Plex Mono', monospace", fontSize: small ? 9.5 : 10.5,
-        letterSpacing: 1, color: "#1d6fb8", textDecoration: "none",
+        letterSpacing: 1, color: "var(--link)", textDecoration: "none",
         borderBottom: "1px solid rgba(29,111,184,0.4)", whiteSpace: "nowrap",
       }}>OPEN ↗</a>
   );
@@ -317,7 +317,7 @@ function RadarPlot({ items, statusFilter, setStatusFilter, topicFilter, setTopic
       {STATUS_ORDER.map((key) => (
         <g key={key}>
           <circle cx={cx} cy={cy} r={ringR[key]} fill="none"
-            stroke={key === "Shelved" ? STATUS_COLOR.Shelved : "#1a1a1a"}
+            stroke={key === "Shelved" ? STATUS_COLOR.Shelved : "var(--ink)"}
             strokeOpacity={key === "Shelved" ? 0.45 : 0.18}
             strokeWidth="1"
             strokeDasharray={key === "Shelved" ? "3 4" : "0"} />
@@ -338,7 +338,7 @@ function RadarPlot({ items, statusFilter, setStatusFilter, topicFilter, setTopic
           <line key={i}
             x1={cx} y1={cy}
             x2={cx + Math.cos(ang) * 272} y2={cy - Math.sin(ang) * 272}
-            stroke="#1a1a1a" strokeOpacity="0.14" />
+            stroke="var(--ink)" strokeOpacity="0.14" />
         );
       })}
       {TOPICS.map((t, i) => {
@@ -350,7 +350,7 @@ function RadarPlot({ items, statusFilter, setStatusFilter, topicFilter, setTopic
         const on = topicFilter === t;
         return (
           <text key={t} x={x} y={y + 3} textAnchor={anchor}
-            fill={on ? "#1a1a1a" : "#6b6456"}
+            fill={on ? "var(--ink)" : "var(--muted)"}
             style={{
               fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5, letterSpacing: 1,
               fontWeight: on ? 800 : 600, cursor: "pointer",
@@ -372,7 +372,7 @@ function RadarPlot({ items, statusFilter, setStatusFilter, topicFilter, setTopic
                 stroke={color} strokeWidth={isHover ? 1.5 : 1} opacity={isHover ? 0.7 : 0.35} />
             )}
             <circle cx={b.x} cy={b.y} r={isHover ? 7 : 5} fill={color}
-              stroke={isHover ? "#1a1a1a" : "#fffdf7"} strokeWidth={isHover ? 2 : 1.5}
+              stroke={isHover ? "var(--ink)" : "var(--surface-1)"} strokeWidth={isHover ? 2 : 1.5}
               opacity={!isHover && b.status === "Shelved" ? 0.55 : 1} />
           </g>
         );
@@ -388,7 +388,7 @@ function ItemCard({ b, hoverId, setHoverId, onSelect }) {
       onMouseEnter={() => setHoverId(b.id)} onMouseLeave={() => setHoverId(null)}
       onClick={() => onSelect(b)}
       style={{
-        background: "#fffdf7", border: "1px solid #1a1a1a",
+        background: "var(--surface-1)", border: "1px solid var(--frame)",
         boxShadow: isHover ? `7px 7px 0 ${STATUS_COLOR[b.status]}` : `4px 4px 0 ${STATUS_COLOR[b.status]}`,
         padding: "14px 14px 12px", position: "relative", cursor: "pointer",
         transition: "box-shadow .12s, transform .12s",
@@ -396,20 +396,20 @@ function ItemCard({ b, hoverId, setHoverId, onSelect }) {
       }}>
       <div style={{
         position: "absolute", top: -1, right: -1,
-        background: STATUS_COLOR[b.status], color: "#fff",
+        background: STATUS_COLOR[b.status], color: "var(--on-fill)",
         fontFamily: "'IBM Plex Mono', monospace", fontSize: 9, letterSpacing: 1.5,
         padding: "3px 8px", textTransform: "uppercase",
       }}>{STATUS_LABEL[b.status]}</div>
       <div style={{ marginBottom: 6 }}><TypeTag type={b.type} /></div>
       <div style={{
-        fontFamily: "'IBM Plex Mono', monospace", fontSize: 9, color: "#6b6456",
+        fontFamily: "'IBM Plex Mono', monospace", fontSize: 9, color: "var(--muted)",
         letterSpacing: 1.2, marginBottom: 5, textTransform: "uppercase", paddingRight: 70,
       }}>{byline(b)}</div>
       <h3 style={{ margin: "0 0 6px", fontSize: 17, fontWeight: 800, letterSpacing: -0.3, lineHeight: 1.2 }}>
         {b.title}
       </h3>
       <p style={{
-        margin: "0 0 10px", fontSize: 12.5, lineHeight: 1.5, color: "#33312b",
+        margin: "0 0 10px", fontSize: 12.5, lineHeight: 1.5, color: "var(--ink-2)",
         display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical", overflow: "hidden",
       }}>{b.blurb}</p>
       {b.status === "Shelved" && b.shelved_note && (
@@ -420,9 +420,9 @@ function ItemCard({ b, hoverId, setHoverId, onSelect }) {
       )}
       <TopicChips topics={b.topics} />
       <div style={{
-        borderTop: "1px solid #d8d2c4", paddingTop: 8,
+        borderTop: "1px solid var(--rule)", paddingTop: 8,
         display: "flex", justifyContent: "space-between", alignItems: "center",
-        fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5, color: "#6b6456",
+        fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5, color: "var(--muted)",
       }}><CardFoot b={b} /></div>
     </article>
   );
@@ -439,12 +439,12 @@ function DetailModal({ item, onClose }) {
   const len = lengthLabel(b);
   return (
     <div onClick={onClose} style={{
-      position: "fixed", inset: 0, background: "rgba(20,18,12,0.55)",
+      position: "fixed", inset: 0, background: "var(--scrim)",
       display: "flex", alignItems: "center", justifyContent: "center",
       padding: 20, zIndex: 50,
     }}>
       <article onClick={(e) => e.stopPropagation()} style={{
-        background: "#fffdf7", border: "1px solid #1a1a1a",
+        background: "var(--surface-1)", border: "1px solid var(--frame)",
         boxShadow: `8px 8px 0 ${STATUS_COLOR[b.status]}`,
         padding: "22px 24px", position: "relative",
         width: "100%", maxWidth: 520, maxHeight: "86vh", overflowY: "auto",
@@ -453,22 +453,22 @@ function DetailModal({ item, onClose }) {
         <button onClick={onClose} aria-label="Close" style={{
           position: "absolute", top: 8, right: 10,
           background: "transparent", border: "none", cursor: "pointer",
-          fontFamily: "'IBM Plex Mono', monospace", fontSize: 20, color: "#6b6456",
+          fontFamily: "'IBM Plex Mono', monospace", fontSize: 20, color: "var(--muted)",
           padding: "4px 8px", lineHeight: 1,
         }}>×</button>
         <div style={{ display: "flex", gap: 8, alignItems: "center", marginBottom: 14, flexWrap: "wrap" }}>
           <span style={{
-            display: "inline-block", color: "#fff", background: STATUS_COLOR[b.status],
+            display: "inline-block", color: "var(--on-fill)", background: STATUS_COLOR[b.status],
             fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5, letterSpacing: 1.5,
             padding: "4px 9px", textTransform: "uppercase",
           }}>{STATUS_LABEL[b.status]}</span>
           <TypeTag type={b.type} />
         </div>
         <h2 style={{ margin: "0 0 4px", fontSize: 26, letterSpacing: -0.5, lineHeight: 1.1 }}>{b.title}</h2>
-        <div style={{ fontSize: 12.5, color: "#6b6456", fontStyle: "italic", marginBottom: 12 }}>
+        <div style={{ fontSize: 12.5, color: "var(--muted)", fontStyle: "italic", marginBottom: 12 }}>
           {byline(b)}
         </div>
-        <p style={{ fontSize: 14.5, lineHeight: 1.6, color: "#33312b", margin: "0 0 14px" }}>{b.blurb}</p>
+        <p style={{ fontSize: 14.5, lineHeight: 1.6, color: "var(--ink-2)", margin: "0 0 14px" }}>{b.blurb}</p>
         {b.status === "Shelved" && b.shelved_note && (
           <p style={{
             fontSize: 13, lineHeight: 1.6, fontStyle: "italic", color: STATUS_COLOR.Shelved,
@@ -479,25 +479,25 @@ function DetailModal({ item, onClose }) {
           <div style={{ margin: "0 0 14px" }}>
             <div style={{
               fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5,
-              letterSpacing: 1.5, color: "#6b6456", textTransform: "uppercase",
+              letterSpacing: 1.5, color: "var(--muted)", textTransform: "uppercase",
               marginBottom: 6,
             }}>Editions</div>
             {b.editions.map((e) => (
               <div key={e.year} style={{
                 display: "flex", gap: 8, alignItems: "baseline",
-                padding: "6px 0", borderBottom: "1px solid #ece7d9",
-                fontFamily: "'IBM Plex Mono', monospace", fontSize: 11, color: "#33312b",
+                padding: "6px 0", borderBottom: "1px solid var(--track)",
+                fontFamily: "'IBM Plex Mono', monospace", fontSize: 11, color: "var(--ink-2)",
               }}>
                 <span style={{ fontWeight: 700, minWidth: 34 }}>{e.year}</span>
                 <span style={{
-                  color: "#fff", background: EDITION_STATUS_COLOR[e.status] || "#6b6456",
+                  color: "var(--on-fill)", background: EDITION_STATUS_COLOR[e.status] || "var(--muted)",
                   fontSize: 8.5, letterSpacing: 1, padding: "2px 6px",
                   textTransform: "uppercase", alignSelf: "center",
                 }}>{e.status || "—"}</span>
                 <span style={{ flex: 1 }}>
                   {[e.dates, e.location].filter(Boolean).join(" · ") || "dates TBD"}
                   {e.cfp && (
-                    <span style={{ display: "block", color: "#9a5b1d", fontSize: 10 }}>
+                    <span style={{ display: "block", color: "var(--warn)", fontSize: 10 }}>
                       CFP: {e.cfp}
                     </span>
                   )}
@@ -512,8 +512,8 @@ function DetailModal({ item, onClose }) {
         )}
         <TopicChips topics={b.topics} />
         <div style={{
-          display: "flex", justifyContent: "space-between", borderTop: "1px solid #d8d2c4",
-          paddingTop: 10, fontFamily: "'IBM Plex Mono', monospace", fontSize: 10, color: "#6b6456",
+          display: "flex", justifyContent: "space-between", borderTop: "1px solid var(--rule)",
+          paddingTop: 10, fontFamily: "'IBM Plex Mono', monospace", fontSize: 10, color: "var(--muted)",
         }}>
           {b.status === "Reading" && (
             b.type === "book" && b.pages_read && b.pages
@@ -568,7 +568,7 @@ function ConferenceTable({ items }) {
 
   if (!confs.length) {
     return (
-      <div style={{ fontFamily: "Georgia, serif", fontSize: 14, fontStyle: "italic", color: "#6b6456", padding: 20 }}>
+      <div style={{ fontFamily: "Georgia, serif", fontSize: 14, fontStyle: "italic", color: "var(--muted)", padding: 20 }}>
         No conferences tracked yet.
       </div>
     );
@@ -591,13 +591,13 @@ function ConferenceTable({ items }) {
   const th = {
     textAlign: "left", padding: "7px 10px", whiteSpace: "nowrap",
     fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5, letterSpacing: 1.2,
-    color: "#6b6456", textTransform: "uppercase", borderBottom: "2px solid #1a1a1a",
+    color: "var(--muted)", textTransform: "uppercase", borderBottom: "2px solid var(--ink)",
   };
   const td = {
-    padding: "7px 10px", verticalAlign: "top", borderBottom: "1px solid #ece7d9",
-    fontFamily: "'IBM Plex Mono', monospace", fontSize: 11, color: "#33312b",
+    padding: "7px 10px", verticalAlign: "top", borderBottom: "1px solid var(--track)",
+    fontFamily: "'IBM Plex Mono', monospace", fontSize: 11, color: "var(--ink-2)",
   };
-  const link = { color: "#1d6fb8", textDecoration: "none" };
+  const link = { color: "var(--link)", textDecoration: "none" };
   const ext = (url, label) => (
     <a href={url} target="_blank" rel="noopener noreferrer" style={link}>{label}</a>
   );
@@ -607,9 +607,9 @@ function ConferenceTable({ items }) {
     </td>
   );
   const orgCell = (c, rowSpan) => (
-    <td style={{ ...td, color: "#6b6456" }} rowSpan={rowSpan}>
+    <td style={{ ...td, color: "var(--muted)" }} rowSpan={rowSpan}>
       {c.author || "—"}
-      {c.recurrence && <div style={{ color: "#9a9384", fontSize: 9.5, marginTop: 2 }}>{c.recurrence}</div>}
+      {c.recurrence && <div style={{ color: "var(--faint)", fontSize: 9.5, marginTop: 2 }}>{c.recurrence}</div>}
     </td>
   );
   const editionCells = (c, e) => (e ? (
@@ -620,18 +620,18 @@ function ConferenceTable({ items }) {
       <td style={td}>{e.dates || "TBD"}</td>
       <td style={td}>
         {e.location || "—"}
-        {e.cfp && <div style={{ color: "#9a5b1d", fontSize: 9.5, marginTop: 2 }}>CFP: {e.cfp}</div>}
+        {e.cfp && <div style={{ color: "var(--warn)", fontSize: 9.5, marginTop: 2 }}>CFP: {e.cfp}</div>}
       </td>
       <td style={td}>
         <span style={{
-          color: "#fff", background: EDITION_STATUS_COLOR[e.status] || "#6b6456",
+          color: "var(--on-fill)", background: EDITION_STATUS_COLOR[e.status] || "var(--muted)",
           fontSize: 8.5, letterSpacing: 0.8, padding: "2px 6px", textTransform: "uppercase",
           whiteSpace: "nowrap", display: "inline-block",
         }}>{e.status || "—"}</span>
       </td>
     </>
   ) : (
-    <td style={{ ...td, color: "#9a9384", fontStyle: "italic" }} colSpan={4}>
+    <td style={{ ...td, color: "var(--faint)", fontStyle: "italic" }} colSpan={4}>
       no editions recorded yet
     </td>
   ));
@@ -640,8 +640,8 @@ function ConferenceTable({ items }) {
     <button onClick={() => setMode(m)} style={{
       fontFamily: "'IBM Plex Mono', monospace", fontSize: 10, letterSpacing: 1,
       padding: "5px 10px", cursor: "pointer",
-      border: "1.5px solid " + (mode === m ? "#1a1a1a" : "#d8d2c4"),
-      background: mode === m ? "#1a1a1a" : "transparent", color: mode === m ? "#fff" : "#6b6456",
+      border: "1.5px solid " + (mode === m ? "var(--frame)" : "var(--rule)"),
+      background: mode === m ? "var(--ink)" : "transparent", color: mode === m ? "var(--on-fill)" : "var(--muted)",
     }}>{label}</button>
   );
 
@@ -649,12 +649,12 @@ function ConferenceTable({ items }) {
     <div style={{ marginBottom: 22 }}>
       <div style={{
         display: "flex", justifyContent: "space-between", alignItems: "baseline",
-        borderBottom: "3px solid #1a1a1a", paddingBottom: 6,
+        borderBottom: "3px solid var(--ink)", paddingBottom: 6,
       }}>
         <h2 style={{ margin: 0, fontSize: 22, fontWeight: 800, letterSpacing: -0.5 }}>
           ◈ Conference Schedule
         </h2>
-        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 10, color: "#6b6456", letterSpacing: 1 }}>
+        <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 10, color: "var(--muted)", letterSpacing: 1 }}>
           {visible.length === confs.length ? `${confs.length} tracked` : `${visible.length}/${confs.length} match`} · {edCount} editions
         </span>
       </div>
@@ -665,16 +665,16 @@ function ConferenceTable({ items }) {
           placeholder="Filter conferences — name, organizer, topic, description…"
           style={{
             flex: "1 1 260px", minWidth: 200, fontFamily: "Georgia, serif", fontSize: 13,
-            padding: "7px 11px", border: "1.5px solid #1a1a1a", background: "#fffdf7", color: "#1a1a1a",
+            padding: "7px 11px", border: "1.5px solid var(--frame)", background: "var(--surface-1)", color: "var(--ink)",
           }} />
         <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
-          <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 10, color: "#6b6456", letterSpacing: 1.5 }}>SORT</span>
+          <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 10, color: "var(--muted)", letterSpacing: 1.5 }}>SORT</span>
           {sortBtn("time", "By time")}
           {sortBtn("name", "By name")}
         </div>
       </div>
 
-      <div style={{ overflowX: "auto", border: "1px solid #1a1a1a", background: "#fffdf7" }}>
+      <div style={{ overflowX: "auto", border: "1px solid var(--frame)", background: "var(--surface-1)" }}>
         <table style={{ borderCollapse: "collapse", width: "100%", minWidth: 660 }}>
           <thead>
             <tr>
@@ -688,7 +688,7 @@ function ConferenceTable({ items }) {
           </thead>
           <tbody>
             {visible.length === 0 && (
-              <tr><td style={{ ...td, color: "#9a9384", fontStyle: "italic" }} colSpan={6}>
+              <tr><td style={{ ...td, color: "var(--faint)", fontStyle: "italic" }} colSpan={6}>
                 No conferences match “{query}”.
               </td></tr>
             )}
@@ -790,7 +790,7 @@ function LearningApp() {
   if (!data) {
     return (
       <div style={{
-        minHeight: "100vh", background: "#060d18", color: "#5b7894",
+        minHeight: "100vh", background: "var(--page)", color: "var(--muted)",
         display: "flex", alignItems: "center", justifyContent: "center",
         fontFamily: "monospace", fontSize: 13,
       }}>loading learning library…</div>
@@ -842,6 +842,7 @@ function LearningApp() {
         }}>
           {status === "live" ? "● learning.json loaded" : "● sample data (learning.json not found)"}
         </span>
+        <ThemeToggle />
       </div>
 
       {/* ---- Learning subnav: Radar (library) / Conferences (schedule table) ---- */}
@@ -867,17 +868,17 @@ function LearningApp() {
 
       <div style={{
         fontFamily: "Georgia, 'Times New Roman', serif",
-        background: "#f4f0e6", color: "#1a1a1a", minHeight: "100%", padding: "30px 34px 60px",
+        background: "var(--page)", color: "var(--ink)", minHeight: "100%", padding: "30px 34px 60px",
       }}>
         {/* masthead */}
-        <div style={{ borderBottom: "3px solid #1a1a1a", paddingBottom: 12 }}>
+        <div style={{ borderBottom: "3px solid var(--ink)", paddingBottom: 12 }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", flexWrap: "wrap", gap: 10 }}>
             <h1 style={{ margin: 0, fontSize: 44, fontWeight: 800, letterSpacing: -1, lineHeight: 1 }}>
               The Learning Library
             </h1>
             <span style={{
               fontFamily: "'IBM Plex Mono', monospace", fontSize: 10.5,
-              color: "#6b6456", letterSpacing: 1, textAlign: "right",
+              color: "var(--muted)", letterSpacing: 1, textAlign: "right",
             }}>
               BOOKS · ARTICLES · VIDEOS · CERTIFICATIONS · CONFERENCES — ATLAS VIEW<br />
               {data.generated}
@@ -899,12 +900,12 @@ function LearningApp() {
             placeholder="Search — try a typo, a partial word, a topic, an author, or a source…"
             style={{
               width: "100%", boxSizing: "border-box", fontFamily: "Georgia, serif", fontSize: 15,
-              padding: "10px 14px", border: "1.5px solid #1a1a1a", background: "#fffdf7",
-              color: "#1a1a1a",
+              padding: "10px 14px", border: "1.5px solid var(--frame)", background: "var(--surface-1)",
+              color: "var(--ink)",
             }}
           />
           <div style={{
-            fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5, color: "#9a9384",
+            fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5, color: "var(--faint)",
             letterSpacing: 0.5, marginTop: 4,
           }}>
             Fuzzy match across title, author, source, blurb and topics — finds partial or misspelled terms too.
@@ -914,7 +915,7 @@ function LearningApp() {
         {/* summary stat strip */}
         <div style={{
           display: "flex", gap: 28, margin: "12px 0 16px",
-          fontFamily: "'IBM Plex Mono', monospace", fontSize: 11, color: "#6b6456", letterSpacing: 1,
+          fontFamily: "'IBM Plex Mono', monospace", fontSize: 11, color: "var(--muted)", letterSpacing: 1,
           flexWrap: "wrap",
         }}>
           <Stat label="TOTAL ITEMS" value={allItems.length} />
@@ -955,10 +956,10 @@ function LearningApp() {
             ))}
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: 8, marginTop: 8 }}>
-            <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 10.5, color: "#6b6456", letterSpacing: 1.5 }}>SORT</span>
+            <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 10.5, color: "var(--muted)", letterSpacing: 1.5 }}>SORT</span>
             <select value={sortBy} onChange={(e) => setSortBy(e.target.value)} style={{
               fontFamily: "'IBM Plex Mono', monospace", fontSize: 11,
-              background: "#fffdf7", border: "1.5px solid #1a1a1a", color: "#1a1a1a",
+              background: "var(--surface-1)", border: "1.5px solid var(--frame)", color: "var(--ink)",
               padding: "5px 28px 5px 10px", cursor: "pointer", appearance: "none", borderRadius: 0,
             }}>
               <option value="default">Active first (discovered, queued, reading), then recent</option>
@@ -973,22 +974,22 @@ function LearningApp() {
         {/* main split — radar (sticky, snapshot of everything) + scrollable list */}
         <div style={{ display: "flex", gap: 22, alignItems: "flex-start", flexWrap: "wrap" }}>
           <div style={{
-            background: "#fffdf7", border: "1px solid #1a1a1a",
-            boxShadow: "5px 5px 0 #1a1a1a", padding: 12,
+            background: "var(--surface-1)", border: "1px solid var(--frame)",
+            boxShadow: "5px 5px 0 var(--frame)", padding: 12,
             flex: "0 0 auto", position: "sticky", top: 12, alignSelf: "flex-start",
           }}>
             <RadarPlot items={searched} statusFilter={statusFilter} setStatusFilter={setStatusFilter}
               topicFilter={topicFilter} setTopicFilter={setTopicFilter}
               hoverId={hoverId} setHoverId={setHoverId} onSelect={setActive} />
             <div style={{
-              fontSize: 10, color: "#6b6456", letterSpacing: 0.5, textAlign: "center",
+              fontSize: 10, color: "var(--muted)", letterSpacing: 0.5, textAlign: "center",
               marginTop: 8, maxWidth: 470, fontFamily: "'IBM Plex Mono', monospace",
             }}>click a ring or topic label to filter · hover a dot to spotlight its card</div>
           </div>
 
           <div style={{ flex: "1 1 460px", minWidth: 300 }}>
             {sorted.length === 0 ? (
-              <div style={{ fontFamily: "Georgia, serif", fontSize: 14, fontStyle: "italic", color: "#6b6456", padding: 20 }}>
+              <div style={{ fontFamily: "Georgia, serif", fontSize: 14, fontStyle: "italic", color: "var(--muted)", padding: 20 }}>
                 No items match the current filters.
               </div>
             ) : (
@@ -1003,7 +1004,7 @@ function LearningApp() {
 
         <footer style={{
           marginTop: 32, fontFamily: "'IBM Plex Mono', monospace", fontSize: 10,
-          color: "#6b6456", letterSpacing: 0.5, textAlign: "center",
+          color: "var(--muted)", letterSpacing: 0.5, textAlign: "center",
         }}>click any item — dot or card — to open its full entry</footer>
         </>)}
       </div>

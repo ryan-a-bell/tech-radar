@@ -7,20 +7,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet" />
   <style>
-    /* ---- validated dark-mode viz tokens (shared with similarity.html / projects.html) ---- */
-    :root {
-      --surface-1: #1a1a19;
-      --page: #0d0d0d;
-      --ink: #ffffff;
-      --ink-2: #c3c2b7;
-      --muted: #898781;
-      --grid: #2c2c2a;
-      --border: rgba(255,255,255,0.10);
-      --q-tools:      #3987e5;  /* blue   → Technology       */
-      --q-languages:  #199e70;  /* aqua   → Similar projects */
-      --q-techniques: #c98500;  /* yellow → People           */
-      --q-platforms:  #9085e9;  /* violet → Learning         */
-    }
     * { box-sizing: border-box; }
     html, body { margin: 0; height: 100%; }
     body {
@@ -35,14 +21,17 @@
     button { font-family: inherit; font-size: inherit; }
     .loading { display:flex; height:100vh; align-items:center; justify-content:center; color:var(--muted); }
     textarea { font-family: inherit; }
-    textarea::placeholder { color: #5c5b56; }
+    textarea::placeholder { color: var(--faint); }
     ::-webkit-scrollbar { width: 10px; height: 10px; }
-    ::-webkit-scrollbar-thumb { background: #2c2c2a; border-radius: 6px; }
+    ::-webkit-scrollbar-thumb { background: var(--track); border-radius: 6px; }
   </style>
   <!-- React + Babel from CDN — no build step, fully static. Same setup as the other radar pages. -->
   <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
   <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.2/babel.min.js"></script>
+  <!-- shared light/dark theme: tokens + <html data-theme> stamp + ThemeToggle -->
+  <link rel="stylesheet" href="theme.css" />
+  <script src="theme.js"></script>
 </head>
 <body>
   <div id="root"><div class="loading">loading discover…</div></div>
@@ -362,6 +351,7 @@ function TopBar({ live, total, view }) {
       <span style={{ marginLeft: "auto", fontSize: 10, letterSpacing: 1, color: live ? "#4ade80" : "#fbbf24" }}>
         {live ? "● live corpora" : "○ sample corpora"} · {total} items · {view} view
       </span>
+      <ThemeToggle />
     </div>
   );
 }
@@ -401,8 +391,8 @@ function Seg({ options, value, onChange }) {
           <button key={k} onClick={() => !disabled && onChange(k)} aria-pressed={on} title={o[3] || ""}
             style={{ padding: "6px 13px", fontSize: 12, cursor: disabled ? "not-allowed" : "pointer", border: 0,
               borderRight: i < options.length - 1 ? "1px solid var(--border)" : 0,
-              background: on ? "rgba(57,135,229,0.16)" : "transparent",
-              color: disabled ? "#5c5b56" : on ? "#fff" : "var(--ink-2)",
+              background: on ? "var(--sel)" : "transparent",
+              color: disabled ? "var(--faint)" : on ? "var(--ink)" : "var(--ink-2)",
               boxShadow: on ? "inset 0 -2px 0 var(--q-tools)" : "none" }}>{lbl}</button>
         );
       })}
@@ -493,7 +483,7 @@ function HeroCard({ cat, r, globalMax }) {
   const p = pct(r.score, globalMax);
   return (
     <div style={{ border: "1px solid var(--border)", borderRadius: 12, padding: 14,
-      background: "linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0))",
+      background: "linear-gradient(180deg, var(--wash), transparent)",
       boxShadow: `inset 0 0 0 1px ${cat.accent}22` }}>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 10 }}>
         <div style={{ minWidth: 0 }}>
@@ -580,6 +570,7 @@ function RadarView({ blips, top, sel, setSel }) {
 }
 
 function Scope({ blips, sel, setSel, selBlip }) {
+  const theme = useTheme(); // repaint the canvas when light/dark flips
   const canvasRef = useRef(null);
   const layoutRef = useRef({ blips: [], cx: 0, cy: 0, r: 0 });
   const [hover, setHover] = useState(null);
@@ -613,9 +604,9 @@ function Scope({ blips, sel, setSel, selBlip }) {
       const r = Math.min(w, h) / 2 - 46;
       ctx.clearRect(0, 0, w, h);
 
-      ctx.strokeStyle = "rgba(255,255,255,0.08)"; ctx.lineWidth = 1;
+      ctx.strokeStyle = `rgba(${TRTheme.color("--cv-wash")},0.08)`; ctx.lineWidth = 1;
       for (let k = 1; k <= 4; k++) { ctx.beginPath(); ctx.arc(cx, cy, r * k / 4, 0, Math.PI * 2); ctx.stroke(); }
-      ctx.strokeStyle = "rgba(255,255,255,0.06)";
+      ctx.strokeStyle = `rgba(${TRTheme.color("--cv-wash")},0.06)`;
       for (const ang of CATS.map((c) => c.a0 + SECTOR / 2)) {
         ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(ang) * r, cy + Math.sin(ang) * r); ctx.stroke();
       }
@@ -638,10 +629,10 @@ function Scope({ blips, sel, setSel, selBlip }) {
       ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(Math.cos(sweep) * r, Math.sin(sweep) * r); ctx.stroke();
       ctx.restore();
 
-      ctx.beginPath(); ctx.arc(cx, cy, 9, 0, Math.PI * 2); ctx.fillStyle = "#fff"; ctx.fill();
-      ctx.strokeStyle = "rgba(255,255,255,0.25)"; ctx.lineWidth = 8;
+      ctx.beginPath(); ctx.arc(cx, cy, 9, 0, Math.PI * 2); ctx.fillStyle = TRTheme.color("--cv-hi"); ctx.fill();
+      ctx.strokeStyle = `rgba(${TRTheme.color("--cv-wash")},0.25)`; ctx.lineWidth = 8;
       ctx.beginPath(); ctx.arc(cx, cy, 9, 0, Math.PI * 2); ctx.stroke();
-      ctx.fillStyle = "#c3c2b7"; ctx.font = "10px 'IBM Plex Mono', monospace"; ctx.textAlign = "center";
+      ctx.fillStyle = TRTheme.color("--ink-2"); ctx.font = "10px 'IBM Plex Mono', monospace"; ctx.textAlign = "center";
       ctx.fillText("YOUR IDEA", cx, cy + 26);
 
       const laid = [];
@@ -657,9 +648,9 @@ function Scope({ blips, sel, setSel, selBlip }) {
         if (b.rank === 0) { ctx.beginPath(); ctx.arc(bx, by, size + 5, 0, Math.PI * 2); ctx.fillStyle = b.accent + "22"; ctx.fill(); }
         ctx.beginPath(); ctx.arc(bx, by, size, 0, Math.PI * 2);
         ctx.fillStyle = b.accent; ctx.globalAlpha = isHi ? 1 : 0.9; ctx.fill(); ctx.globalAlpha = 1;
-        if (isHi) { ctx.strokeStyle = "#fff"; ctx.lineWidth = 1.5; ctx.stroke(); }
+        if (isHi) { ctx.strokeStyle = TRTheme.color("--cv-hi"); ctx.lineWidth = 1.5; ctx.stroke(); }
         if (b.rank === 0 || isHi) {
-          ctx.fillStyle = "#e8e8e2"; ctx.textAlign = "left";
+          ctx.fillStyle = TRTheme.color("--cv-label"); ctx.textAlign = "left";
           ctx.font = (isHi ? "600 " : "") + "10px 'IBM Plex Mono', monospace";
           const nm = nameOf(b.key, b.item);
           ctx.fillText(nm.length > 22 ? nm.slice(0, 21) + "…" : nm, bx + size + 5, by + 3);
@@ -670,7 +661,7 @@ function Scope({ blips, sel, setSel, selBlip }) {
     };
     draw();
     return () => { running = false; cancelAnimationFrame(raf); window.removeEventListener("resize", resize); };
-  }, [placed, hover, sel]);
+  }, [placed, hover, sel, theme]);
 
   const pick = (ev) => {
     const canvas = canvasRef.current, rect = canvas.getBoundingClientRect();
@@ -699,7 +690,7 @@ function Scope({ blips, sel, setSel, selBlip }) {
 function BlipCard({ b, pinned, onClose }) {
   return (
     <div style={{ position: "absolute", left: 14, bottom: 14, maxWidth: 380,
-      background: "rgba(20,20,19,0.96)", border: "1px solid var(--border)", borderRadius: 10, padding: "11px 13px" }}>
+      background: "var(--overlay)", border: "1px solid var(--border)", borderRadius: 10, padding: "11px 13px" }}>
       <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
         <span style={{ width: 10, height: 10, borderRadius: 2, background: b.accent }} />
         <span style={{ fontSize: 10, letterSpacing: 1, color: b.accent, textTransform: "uppercase" }}>{LABEL[b.key]}</span>
@@ -734,7 +725,7 @@ function BuildKit({ top, sel, setSel }) {
         return (
           <div key={cat.key} onClick={() => setSel(on ? null : id)}
             style={{ padding: "12px 0", borderTop: "1px solid var(--border)", cursor: "pointer",
-              background: on ? "rgba(255,255,255,0.03)" : "transparent" }}>
+              background: on ? "var(--wash)" : "transparent" }}>
             <SectionLead accent={cat.accent} label={cat.label} pct={Math.round(r.rel * 100)} />
             <div style={{ fontSize: 14, fontWeight: 600, marginTop: 6 }}>{nameOf(cat.key, r.item)}</div>
             <div style={{ color: "var(--muted)", fontSize: 11.5, marginTop: 2 }}>{metaSub(cat.key, r.item)}</div>
@@ -942,7 +933,7 @@ function MapView({ engine, ranked, ms, upd }) {
           {graph.nodes.length} nodes · {graph.edges.length} edges
         </span>
         <button onClick={copyLink} title="copy a link that reopens this exact map"
-          style={{ ...ghostBtn, padding: "3px 10px", fontSize: 11, color: copied ? "#4ade80" : "var(--ink-2)" }}>
+          style={{ ...ghostBtn, padding: "3px 10px", fontSize: 11, color: copied ? "var(--good)" : "var(--ink-2)" }}>
           {copied ? "✓ link copied" : "⧉ copy link"}</button>
       </div>
       <div style={{ display: "flex", gap: 6, alignItems: "center", padding: "6px 20px", flexWrap: "wrap",
@@ -989,7 +980,7 @@ function tierOf(key, v) {
 const nodeTier = (n) => tierOf(n.key, n.key === "tools" ? n.item.ring : n.key === "learning" ? n.item.status : null);
 function TierGlyph({ tier, accent }) {
   const base = { display: "inline-block", width: 9, height: 9, borderRadius: 9, boxSizing: "border-box" };
-  if (tier === "core") return <span style={{ ...base, background: accent, boxShadow: "0 0 0 1.5px var(--page), 0 0 0 2.6px #fff" }} />;
+  if (tier === "core") return <span style={{ ...base, background: accent, boxShadow: "0 0 0 1.5px var(--page), 0 0 0 2.6px var(--ink)" }} />;
   if (tier === "active") return <span style={{ ...base, background: accent, boxShadow: "0 0 0 1.5px var(--page), 0 0 0 2.6px " + accent + "aa" }} />;
   if (tier === "candidate") return <span style={{ ...base, border: "1.5px solid " + accent, background: accent + "33" }} />;
   return <span style={{ ...base, background: accent }} />;
@@ -1042,6 +1033,7 @@ function layoutTick(P, graph, rel, showQuery, alpha, pinned) {
 }
 
 function GraphCanvas({ graph, rel, showQuery, sel, setSel, camTarget }) {
+  const theme = useTheme(); // repaint the canvas when light/dark flips
   const canvasRef = useRef(null);
   const st = useRef({ pos: new Map(), cam: { x: 0, y: 0, z: 1 }, alpha: 1, laid: [] });
   const [hover, setHover] = useState(null);
@@ -1149,7 +1141,7 @@ function GraphCanvas({ graph, rel, showQuery, sel, setSel, camTarget }) {
         nodes.forEach((n, i) => {
           const r = rel.get(n.uid); if (!r || !P[i]) return;
           const on = qFocus || fi === i;
-          ctx.strokeStyle = on ? "rgba(255,255,255,0.55)" : `rgba(255,255,255,${anyFocus ? 0.03 : 0.04 + r * 0.1})`;
+          ctx.strokeStyle = on ? `rgba(${TRTheme.color("--cv-wash")},0.55)` : `rgba(${TRTheme.color("--cv-wash")},${anyFocus ? 0.03 : 0.04 + r * 0.1})`;
           ctx.lineWidth = 0.8 / cam.z + (on ? 0.6 : 0);
           ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(P[i].x, P[i].y); ctx.stroke();
         });
@@ -1162,7 +1154,7 @@ function GraphCanvas({ graph, rel, showQuery, sel, setSel, camTarget }) {
         const ka = nodes[e.a].key, kb = nodes[e.b].key;
         let stroke;
         if (!on) stroke = "rgba(120,125,135,0.05)";
-        else if (e === he) stroke = "#ffffff";
+        else if (e === he) stroke = TRTheme.color("--cv-hi");
         else if (ka === kb) stroke = ACCENT[ka] + Math.round((0.25 + e.s * 0.6) * 255).toString(16).padStart(2, "0");
         else {
           const g = ctx.createLinearGradient(pa.x, pa.y, pb.x, pb.y);
@@ -1176,9 +1168,9 @@ function GraphCanvas({ graph, rel, showQuery, sel, setSel, camTarget }) {
       // query node
       const laid = [];
       if (showQuery) {
-        ctx.beginPath(); ctx.arc(0, 0, 10, 0, Math.PI * 2); ctx.fillStyle = "#fff"; ctx.fill();
-        ctx.strokeStyle = "rgba(255,255,255,0.22)"; ctx.lineWidth = 8; ctx.stroke();
-        ctx.fillStyle = "#c3c2b7"; ctx.font = "600 10px 'IBM Plex Mono', monospace"; ctx.textAlign = "center";
+        ctx.beginPath(); ctx.arc(0, 0, 10, 0, Math.PI * 2); ctx.fillStyle = TRTheme.color("--cv-hi"); ctx.fill();
+        ctx.strokeStyle = `rgba(${TRTheme.color("--cv-wash")},0.22)`; ctx.lineWidth = 8; ctx.stroke();
+        ctx.fillStyle = TRTheme.color("--ink-2"); ctx.font = "600 10px 'IBM Plex Mono', monospace"; ctx.textAlign = "center";
         ctx.fillText("YOUR IDEA", 0, 26); ctx.textAlign = "left";
         laid.push({ uid: QUERY_UID, x: 0, y: 0, r: 12 });
       }
@@ -1199,17 +1191,17 @@ function GraphCanvas({ graph, rel, showQuery, sel, setSel, camTarget }) {
           ctx.fillStyle = acc; ctx.fill();
           if (tier === "core" || tier === "active") {   // halo: white = Adopted/Read, accent = Trial/Reading
             ctx.beginPath(); ctx.arc(p.x, p.y, r + 2.6 / Math.sqrt(cam.z), 0, Math.PI * 2);
-            ctx.strokeStyle = tier === "core" ? "rgba(255,255,255,0.9)" : acc + "aa";
+            ctx.strokeStyle = tier === "core" ? `rgba(${TRTheme.color("--cv-wash")},0.9)` : acc + "aa";
             ctx.lineWidth = 1.2 / Math.sqrt(cam.z); ctx.stroke();
           }
         }
         if (n.uid === selRef.current || i === fi) {
           ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
-          ctx.strokeStyle = "#fff"; ctx.lineWidth = 1.8 / cam.z; ctx.stroke();
+          ctx.strokeStyle = TRTheme.color("--cv-hi"); ctx.lineWidth = 1.8 / cam.z; ctx.stroke();
         }
         if ((labelAll && !dim) || lit.has(i)) {
           const nm = nameOf(n.key, n.item);
-          ctx.fillStyle = i === fi || (he && lit.has(i)) ? "#fff" : "#d6d5cf";
+          ctx.fillStyle = i === fi || (he && lit.has(i)) ? TRTheme.color("--cv-hi") : TRTheme.color("--ink-2");
           ctx.font = (i === fi ? "600 " : "") + (10 / Math.sqrt(cam.z)).toFixed(1) + "px 'IBM Plex Mono', monospace";
           ctx.fillText(nm.length > 26 ? nm.slice(0, 25) + "…" : nm, p.x + r + 3, p.y + 3);
         }
@@ -1222,7 +1214,7 @@ function GraphCanvas({ graph, rel, showQuery, sel, setSel, camTarget }) {
     };
     frame();
     return () => { running = false; cancelAnimationFrame(raf); window.removeEventListener("resize", resize); };
-  }, [graph, rel, showQuery]);
+  }, [graph, rel, showQuery, theme]);
 
   const toWorld = (ev) => {
     const r = canvasRef.current.getBoundingClientRect(), cam = st.current.cam;
@@ -1315,12 +1307,12 @@ function EdgeTip({ graph, e, at }) {
   return (
     <div style={{ position: "absolute", left: at.sx + 330 > at.w ? at.sx - 314 : at.sx + 14,
       top: at.sy + 150 > at.h ? at.sy - 140 : at.sy + 12, width: 300, pointerEvents: "none",
-      background: "rgba(20,20,19,0.97)", border: "1px solid var(--border)", borderRadius: 10, padding: "9px 11px", fontSize: 12 }}>
+      background: "var(--overlay)", border: "1px solid var(--border)", borderRadius: 10, padding: "9px 11px", fontSize: 12 }}>
       {row(A)}
       <div style={{ display: "flex", alignItems: "center", gap: 8, margin: "5px 0 5px 3px", color: "var(--muted)", fontSize: 11 }}>
         <span>↕ similarity</span>
         <span style={{ flex: 1, height: 3, background: "var(--grid)", borderRadius: 2 }}>
-          <span style={{ display: "block", width: Math.round(Math.min(1, e.s / 0.5) * 100) + "%", height: 3, background: "#fff", borderRadius: 2 }} />
+          <span style={{ display: "block", width: Math.round(Math.min(1, e.s / 0.5) * 100) + "%", height: 3, background: "var(--ink)", borderRadius: 2 }} />
         </span>
         <span style={{ color: "var(--ink)", fontVariantNumeric: "tabular-nums" }}>{e.s.toFixed(2)}</span>
       </div>
