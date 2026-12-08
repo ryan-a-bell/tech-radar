@@ -7,7 +7,7 @@ build_site.py — assemble a static, deployable dashboard into ./site/
 Produces a self-contained folder you can drop on GitHub Pages, Netlify,
 or open locally with a static server. Steps:
   1. rebuild data/radar.json from the per-tech files
-  2. copy web/{index.html, config.js, dashboard.jsx} into site/
+  2. copy web/{index.html, config.js, theme.css, theme.js, dashboard.jsx} into site/
   3. copy data/radar.json into site/data/
   4. strip the `export default` keyword so the CDN/Babel setup can run it
 
@@ -66,6 +66,9 @@ def main():
                 os.path.join(SITE, "index.html"))
     shutil.copy(os.path.join(WEB, "config.js"),
                 os.path.join(SITE, "config.js"))
+    # shared light/dark theme (tokens + toggle) — every page links both files
+    for name in ("theme.css", "theme.js"):
+        shutil.copy(os.path.join(WEB, name), os.path.join(SITE, name))
 
     # 4. copy dashboard.jsx, stripping `export default` so the
     #    in-browser Babel setup (which expects a global `App`) works.

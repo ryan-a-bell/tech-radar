@@ -7,20 +7,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet" />
   <style>
-    /* ---- validated dark-mode viz tokens (shared with projects.html) ---- */
-    :root {
-      --surface-1: #1a1a19;
-      --page: #0d0d0d;
-      --ink: #ffffff;
-      --ink-2: #c3c2b7;
-      --muted: #898781;
-      --grid: #2c2c2a;
-      --border: rgba(255,255,255,0.10);
-      --q-tools:      #3987e5;  /* blue   */
-      --q-languages:  #199e70;  /* aqua   */
-      --q-techniques: #c98500;  /* yellow */
-      --q-platforms:  #9085e9;  /* violet */
-    }
     * { box-sizing: border-box; }
     html, body { margin: 0; height: 100%; }
     body {
@@ -39,6 +25,9 @@
   <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
   <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.2/babel.min.js"></script>
+  <!-- shared light/dark theme: tokens + <html data-theme> stamp + ThemeToggle -->
+  <link rel="stylesheet" href="theme.css" />
+  <script src="theme.js"></script>
 </head>
 <body>
   <div id="root"><div class="loading">loading people…</div></div>
@@ -282,7 +271,7 @@ const roleKey = (p) => isOrg(p) ? "Organization" : (p.role || "—");
 function IconLink({ href, title, name }) {
   return (
     <a href={href} target={href.startsWith("http") ? "_blank" : undefined} title={title}
-      style={{ width: 32, height: 32, borderRadius: 9, border: "1px solid var(--border)", background: "rgba(255,255,255,0.02)",
+      style={{ width: 32, height: 32, borderRadius: 9, border: "1px solid var(--border)", background: "var(--wash)",
         color: "var(--ink-2)", display: "flex", alignItems: "center", justifyContent: "center", textDecoration: "none" }}>
       <Icon name={name} />
     </a>
@@ -657,6 +646,7 @@ function TopBar({ count, orgs = 0, semantic, label = "TF-IDF · in-browser" }) {
       <span style={{ marginLeft: "auto", fontSize: 10, letterSpacing: 1, color: semantic ? "#4ade80" : "#fbbf24" }}>
         {count} {count === 1 ? "person" : "people"}{orgs ? " · " + orgs + " org" + (orgs === 1 ? "" : "s") : ""} · {semantic ? "● " : "○ "}{label}
       </span>
+      <ThemeToggle />
     </div>
   );
 }
@@ -671,8 +661,8 @@ function Seg({ options, value, onChange, disabled }) {
           <button key={k} onClick={() => onChange(k)} aria-pressed={on}
             style={{ padding: "6px 12px", fontSize: 12, cursor: "pointer", border: 0,
               borderRight: i < options.length - 1 ? "1px solid var(--border)" : 0,
-              background: on ? "rgba(57,135,229,0.16)" : "transparent",
-              color: on ? "#fff" : "var(--ink-2)",
+              background: on ? "var(--sel)" : "transparent",
+              color: on ? "var(--ink)" : "var(--ink-2)",
               boxShadow: on ? "inset 0 -2px 0 var(--q-tools)" : "none" }}>{lbl}</button>
         );
       })}
@@ -861,8 +851,8 @@ function PeopleList({ people, visibleIdx, sortBy, roleColor, selId, setSelId, qu
         return (
           <div key={p.id} onClick={() => setSelId(p.id)}
             style={{ padding: "10px 12px", cursor: "pointer", display: "flex", gap: 10, alignItems: "center",
-              background: on ? "rgba(57,135,229,0.15)" : "transparent",
-              borderBottom: "1px solid rgba(255,255,255,0.04)" }}>
+              background: on ? "var(--sel)" : "transparent",
+              borderBottom: "1px solid var(--hair)" }}>
             <Avatar name={p.name} color={roleColor.get(roleKey(p))} org={isOrg(p)} />
             <div style={{ minWidth: 0 }}>
               <div style={{ whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{highlightMatch(p.name, query)}</div>
@@ -967,9 +957,9 @@ function PeopleTable({ people, visibleIdx, roleColor, query, searchScore, openPe
             const tags = [...(p.topics || []), ...(p.interests || [])];
             return (
               <tr key={p.id} onClick={() => openPerson(p.id)}
-                onMouseEnter={(e) => e.currentTarget.style.background = "rgba(255,255,255,0.03)"}
+                onMouseEnter={(e) => e.currentTarget.style.background = "var(--wash)"}
                 onMouseLeave={(e) => e.currentTarget.style.background = "transparent"}
-                style={{ cursor: "pointer", borderBottom: "1px solid rgba(255,255,255,0.05)" }}>
+                style={{ cursor: "pointer", borderBottom: "1px solid var(--hair)" }}>
                 <td style={{ ...cell, whiteSpace: "nowrap" }}>
                   <span style={{ display: "inline-flex", alignItems: "center", gap: 9 }}>
                     <Avatar name={p.name} color={rc} org={org} size={26} radius={7} />
@@ -986,7 +976,7 @@ function PeopleTable({ people, visibleIdx, roleColor, query, searchScore, openPe
                 <td style={cell}>{c.location ? highlightMatch(c.location, query) : <span style={{ color: "var(--grid)" }}>—</span>}</td>
                 <td style={{ ...cell, whiteSpace: "normal", maxWidth: 260 }}>
                   {tags.length ? tags.map((t) => (
-                    <span key={t} style={{ fontSize: 9.5, color: "var(--ink-2)", background: "rgba(255,255,255,0.04)",
+                    <span key={t} style={{ fontSize: 9.5, color: "var(--ink-2)", background: "var(--wash)",
                       border: "1px solid var(--border)", borderRadius: 20, padding: "2px 8px", marginRight: 4,
                       marginBottom: 3, display: "inline-block" }}>{t}</span>
                   )) : <span style={{ color: "var(--grid)" }}>—</span>}
@@ -1142,7 +1132,7 @@ function PeopleHere({ org, people, roleColor, setSelId }) {
         {members.map((p) => (
           <button key={p.id} onClick={() => setSelId(p.id)}
             style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "6px 11px", borderRadius: 8,
-              cursor: "pointer", color: "var(--ink)", border: "1px solid var(--border)", background: "rgba(255,255,255,0.02)" }}>
+              cursor: "pointer", color: "var(--ink)", border: "1px solid var(--border)", background: "var(--wash)" }}>
             <Avatar name={p.name} color={roleColor.get(roleKey(p))} size={22} radius={6} fontSize={10} />
             <span>{p.name}</span>
             <span style={{ color: "var(--muted)", fontSize: 11 }}>{p.role || "—"}</span>
@@ -1176,7 +1166,7 @@ function OrgDetail({ org, people, roleColor, setSelId }) {
             {skills.map((s) => (
               <a key={s.id} href={s.url || "#"} target={s.url ? "_blank" : undefined}
                 style={{ display: "inline-flex", alignItems: "center", gap: 7, padding: "6px 11px", borderRadius: 8,
-                  textDecoration: "none", color: "var(--ink)", border: "1px solid " + quadColor(s.quadrant), background: "rgba(255,255,255,0.02)" }}>
+                  textDecoration: "none", color: "var(--ink)", border: "1px solid " + quadColor(s.quadrant), background: "var(--wash)" }}>
                 <span style={{ width: 9, height: 9, borderRadius: 2, background: quadColor(s.quadrant) }} />
                 <span>{s.name}</span>
               </a>
@@ -1202,7 +1192,7 @@ function PersonDetail({ person, people, roleColor, orgByName, mode, rankBy, hasP
         ))}
         {(person.interests || []).map((t) => (
           <span key={"i" + t} title="growth interest"
-            style={{ fontSize: 11, color: "#4ade80", border: "1px dashed rgba(74,222,128,0.5)", borderRadius: 20, padding: "2px 9px" }}>↗ {t}</span>
+            style={{ fontSize: 11, color: "var(--good)", border: "1px dashed rgba(74,222,128,0.5)", borderRadius: 20, padding: "2px 9px" }}>↗ {t}</span>
         ))}
       </div>
       <div style={{ color: "var(--ink-2)", margin: "10px 0 4px" }}>{person.blurb}</div>
@@ -1214,7 +1204,7 @@ function PersonDetail({ person, people, roleColor, orgByName, mode, rankBy, hasP
         {(person.skills || []).map((s) => (
           <a key={s.id} href={s.url || "#"} target={s.url ? "_blank" : undefined}
             style={{ display: "inline-flex", alignItems: "center", gap: 7, padding: "6px 11px", borderRadius: 8,
-              textDecoration: "none", color: "var(--ink)", border: "1px solid " + quadColor(s.quadrant), background: "rgba(255,255,255,0.02)" }}>
+              textDecoration: "none", color: "var(--ink)", border: "1px solid " + quadColor(s.quadrant), background: "var(--wash)" }}>
             <span style={{ width: 9, height: 9, borderRadius: 2, background: quadColor(s.quadrant) }} />
             <span>{s.name}</span>
             <span style={{ color: "var(--muted)", fontSize: 11 }}>{s.ring}</span>
@@ -1269,15 +1259,15 @@ function TechRow({ r, person }) {
         <span style={{ width: 9, height: 9, borderRadius: 2, background: quadColor(it.quadrant) }} />
         {it.url ? <a href={it.url} target="_blank"><strong>{it.name}</strong></a> : <strong>{it.name}</strong>}
         <span style={{ color: "var(--muted)", fontSize: 12 }}>{it.quadrant} · {it.ring}</span>
-        {growth && <span style={{ fontSize: 10, color: "#4ade80", border: "1px solid rgba(74,222,128,0.4)", borderRadius: 10, padding: "1px 6px" }}>↗ growth</span>}
-        {!growth && topicMatch && <span style={{ fontSize: 10, color: "#6da7ec", border: "1px solid rgba(109,167,236,0.4)", borderRadius: 10, padding: "1px 6px" }}>topic match</span>}
+        {growth && <span style={{ fontSize: 10, color: "var(--good)", border: "1px solid rgba(74,222,128,0.4)", borderRadius: 10, padding: "1px 6px" }}>↗ growth</span>}
+        {!growth && topicMatch && <span style={{ fontSize: 10, color: "var(--link)", border: "1px solid rgba(109,167,236,0.4)", borderRadius: 10, padding: "1px 6px" }}>topic match</span>}
         <span style={{ flex: 1 }} />
         <span style={{ fontVariantNumeric: "tabular-nums", color: "var(--ink-2)" }}>{r.score.toFixed(3)}</span>
       </div>
       <ScoreBar score={r.score} color={quadColor(it.quadrant)} />
       <div style={{ color: "var(--muted)", fontSize: 12 }}>
         {it.description}
-        {r.why && r.why.length ? <span style={{ color: "#6da7ec" }}>  · shared: {r.why.join(", ")}</span> : null}
+        {r.why && r.why.length ? <span style={{ color: "var(--link)" }}>  · shared: {r.why.join(", ")}</span> : null}
       </div>
     </div>
   );
@@ -1342,7 +1332,7 @@ function ProjectRecs({ recs, rankBy, hasProjects }) {
             <ScoreBar score={score} />
             <div style={{ color: "var(--muted)", fontSize: 12 }}>
               {(proj.blurb || "").slice(0, 120)}{(proj.blurb || "").length > 120 ? "…" : ""}
-              {why && why.length ? <span style={{ color: skills ? "#4ade80" : "#6da7ec" }}>  · {skills ? "shared skills" : "shared"}: {why.join(", ")}</span> : null}
+              {why && why.length ? <span style={{ color: skills ? "var(--good)" : "var(--link)" }}>  · {skills ? "shared skills" : "shared"}: {why.join(", ")}</span> : null}
             </div>
           </div>
         ))}
@@ -1370,7 +1360,7 @@ function PeopleRecs({ recs, rankBy, roleColor, setSelId }) {
             <ScoreBar score={score} />
             <div style={{ color: "var(--muted)", fontSize: 12 }}>
               {(q.blurb || "").slice(0, 110)}{(q.blurb || "").length > 110 ? "…" : ""}
-              {why && why.length ? <span style={{ color: skills ? "#4ade80" : "#6da7ec" }}>  · {skills ? "shared skills" : "shared"}: {why.join(", ")}</span> : null}
+              {why && why.length ? <span style={{ color: skills ? "var(--good)" : "var(--link)" }}>  · {skills ? "shared skills" : "shared"}: {why.join(", ")}</span> : null}
             </div>
           </div>
         ))}
@@ -1395,7 +1385,7 @@ function SkillsView({ skillIndex, skillSort, roleColor, openPerson }) {
   return (
     <div style={{ flex: 1, overflow: "auto", padding: 22 }}>
       <div style={{ color: "var(--muted)", maxWidth: 720, marginBottom: 12 }}>
-        Every skill and who holds it. A skill only <strong style={{ color: "#fbbf24" }}>one</strong> person has is a
+        Every skill and who holds it. A skill only <strong style={{ color: "var(--warn)" }}>one</strong> person has is a
         single point of failure — the bus factor. Radar-backed skills link to the tool.
       </div>
       {rows.map((e) => {
@@ -1409,7 +1399,7 @@ function SkillsView({ skillIndex, skillSort, roleColor, openPerson }) {
               {e.ref && <span style={{ color: "var(--muted)", fontSize: 12 }}>{e.ref.quadrant} · {e.ref.ring}</span>}
               {!e.ref && <span style={{ color: "var(--muted)", fontSize: 11 }}>free-form</span>}
               <span style={{ flex: 1 }} />
-              <span style={{ fontSize: 11, color: solo ? "#fbbf24" : "var(--ink-2)",
+              <span style={{ fontSize: 11, color: solo ? "var(--warn)" : "var(--ink-2)",
                 border: "1px solid " + (solo ? "rgba(251,191,36,0.5)" : "var(--border)"), borderRadius: 20, padding: "1px 9px" }}>
                 {e.holders.length} {e.holders.length === 1 ? "holder" : "holders"}{solo ? " · bus factor 1" : ""}
               </span>
@@ -1433,6 +1423,7 @@ function SkillsView({ skillIndex, skillSort, roleColor, openPerson }) {
 
 // ---- constellation map -----------------------------------------------------
 function MapView({ people, personSem, visibleIdx, roleColor, threshold, topK, selId, setSelId, openBoard }) {
+  const theme = useTheme(); // repaint the canvas when light/dark flips
   const canvasRef = useRef(null);
   const stateRef = useRef({ nodes: [], edges: [], cam: { x: 0, y: 0, z: 1 } });
   const [hover, setHover] = useState(null);
@@ -1527,7 +1518,7 @@ function MapView({ people, personSem, visibleIdx, roleColor, threshold, topK, se
       for (const e of edges) {
         const na = nodes[e.a], nb = nodes[e.b];
         const on = hi < 0 || e.a === hi || e.b === hi;
-        ctx.strokeStyle = on ? `rgba(180,190,205,${0.14 + e.s * 0.6})` : "rgba(120,125,135,0.06)";
+        ctx.strokeStyle = on ? `rgba(${TRTheme.color("--cv-edge")},${0.14 + e.s * 0.6})` : "rgba(120,125,135,0.06)";
         ctx.lineWidth = on ? 0.5 + e.s * 2.5 : 0.4;
         ctx.beginPath(); ctx.moveTo(na.x, na.y); ctx.lineTo(nb.x, nb.y); ctx.stroke();
       }
@@ -1539,9 +1530,9 @@ function MapView({ people, personSem, visibleIdx, roleColor, threshold, topK, se
         ctx.globalAlpha = dim ? 0.25 : 1;
         ctx.fillStyle = roleColor.get(p.role || "—") || "#898781";
         ctx.beginPath(); ctx.arc(nd.x, nd.y, r, 0, Math.PI * 2); ctx.fill();
-        if (k === hi) { ctx.strokeStyle = "#fff"; ctx.lineWidth = 1.5; ctx.stroke(); }
+        if (k === hi) { ctx.strokeStyle = TRTheme.color("--cv-hi"); ctx.lineWidth = 1.5; ctx.stroke(); }
         ctx.globalAlpha = dim ? 0.35 : 1;
-        ctx.fillStyle = "#e8e8e2";
+        ctx.fillStyle = TRTheme.color("--cv-label");
         ctx.font = (k === hi ? "600 " : "") + "11px 'IBM Plex Mono', monospace";
         ctx.fillText(p.name, nd.x + r + 4, nd.y + 3);
       }
@@ -1551,7 +1542,7 @@ function MapView({ people, personSem, visibleIdx, roleColor, threshold, topK, se
     }
     step();
     return () => { running = false; cancelAnimationFrame(raf); window.removeEventListener("resize", resize); };
-  }, [graph, hover, selId, people, roleColor]);
+  }, [graph, hover, selId, people, roleColor, theme]);
 
   const toWorld = (ev) => {
     const canvas = canvasRef.current;
@@ -1610,7 +1601,7 @@ function MapView({ people, personSem, visibleIdx, roleColor, threshold, topK, se
         style={{ display: "block", width: "100%", height: "100%", touchAction: "none", cursor: "grab" }} />
       {hoverIdx != null && (
         <div style={{ position: "absolute", left: 12, bottom: 12, maxWidth: 380, pointerEvents: "none",
-          background: "rgba(20,20,19,0.95)", border: "1px solid var(--border)", borderRadius: 8, padding: "8px 10px" }}>
+          background: "var(--overlay)", border: "1px solid var(--border)", borderRadius: 8, padding: "8px 10px" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
             <span style={{ width: 9, height: 9, borderRadius: "50%", background: roleColor.get(people[hoverIdx].role || "—") }} />
             <strong>{people[hoverIdx].name}</strong>
@@ -1624,7 +1615,7 @@ function MapView({ people, personSem, visibleIdx, roleColor, threshold, topK, se
       {selId != null && (
         <div style={{ position: "absolute", right: 12, top: 12 }}>
           <button onClick={openBoard} style={{ padding: "5px 11px", borderRadius: 6, cursor: "pointer",
-            border: "1px solid var(--border)", background: "rgba(20,20,19,0.9)", color: "var(--ink-2)" }}>
+            border: "1px solid var(--border)", background: "var(--overlay)", color: "var(--ink-2)" }}>
             open selected →
           </button>
         </div>

@@ -7,20 +7,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet" />
   <style>
-    /* ---- validated dark-mode viz tokens (shared with similarity.html) ---- */
-    :root {
-      --surface-1: #1a1a19;
-      --page: #0d0d0d;
-      --ink: #ffffff;
-      --ink-2: #c3c2b7;
-      --muted: #898781;
-      --grid: #2c2c2a;
-      --border: rgba(255,255,255,0.10);
-      --q-tools:      #3987e5;  /* blue   */
-      --q-languages:  #199e70;  /* aqua   */
-      --q-techniques: #c98500;  /* yellow */
-      --q-platforms:  #9085e9;  /* violet */
-    }
     * { box-sizing: border-box; }
     html, body { margin: 0; height: 100%; }
     body {
@@ -39,6 +25,9 @@
   <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
   <script crossorigin src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.2/babel.min.js"></script>
+  <!-- shared light/dark theme: tokens + <html data-theme> stamp + ThemeToggle -->
+  <link rel="stylesheet" href="theme.css" />
+  <script src="theme.js"></script>
 </head>
 <body>
   <div id="root"><div class="loading">loading projects…</div></div>
@@ -479,6 +468,7 @@ function TopBar({ count, semantic, label }) {
       <span style={{ marginLeft: "auto", fontSize: 10, letterSpacing: 1, color: semantic ? "#4ade80" : "#fbbf24" }}>
         {count} project{count === 1 ? "" : "s"} · {semantic ? "● " : "○ "}{label}
       </span>
+      <ThemeToggle />
     </div>
   );
 }
@@ -493,8 +483,8 @@ function Seg({ options, value, onChange, disabled }) {
           <button key={k} onClick={() => onChange(k)} aria-pressed={on}
             style={{ padding: "6px 12px", fontSize: 12, cursor: "pointer", border: 0,
               borderRight: i < options.length - 1 ? "1px solid var(--border)" : 0,
-              background: on ? "rgba(57,135,229,0.16)" : "transparent",
-              color: on ? "#fff" : "var(--ink-2)",
+              background: on ? "var(--sel)" : "transparent",
+              color: on ? "var(--ink)" : "var(--ink-2)",
               boxShadow: on ? "inset 0 -2px 0 var(--q-tools)" : "none" }}>{lbl}</button>
         );
       })}
@@ -644,8 +634,8 @@ function ProjectList({ projects, visibleIdx, sortBy, selId, setSelId }) {
         return (
           <div key={p.id} onClick={() => setSelId(p.id)}
             style={{ padding: "10px 12px", cursor: "pointer",
-              background: on ? "rgba(57,135,229,0.15)" : "transparent",
-              borderBottom: "1px solid rgba(255,255,255,0.04)" }}>
+              background: on ? "var(--sel)" : "transparent",
+              borderBottom: "1px solid var(--hair)" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 7 }}>
               <StatusDot status={p.status} />
               <span style={{ whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{p.name}</span>
@@ -696,7 +686,7 @@ function ProjectDetail({ proj, tools, toolUsage, mode, rankBy, toolRecs, peerRec
           {proj.stack.map((s) => (
             <a key={s.id} href={s.url || "#"} target={s.url ? "_blank" : undefined}
               style={{ display: "inline-flex", alignItems: "center", gap: 7, padding: "6px 11px", borderRadius: 8,
-                textDecoration: "none", color: "var(--ink)", border: "1px solid " + quadColor(s.quadrant), background: "rgba(255,255,255,0.02)" }}>
+                textDecoration: "none", color: "var(--ink)", border: "1px solid " + quadColor(s.quadrant), background: "var(--wash)" }}>
               <span style={{ width: 9, height: 9, borderRadius: 2, background: quadColor(s.quadrant) }} />
               <span>{s.name}</span>
               <span style={{ color: "var(--muted)", fontSize: 11 }}>{s.ring}</span>
@@ -709,7 +699,7 @@ function ProjectDetail({ proj, tools, toolUsage, mode, rankBy, toolRecs, peerRec
         </div>
       )}
       {proj.stack_unresolved && proj.stack_unresolved.length > 0 && (
-        <div style={{ color: "#fbbf24", fontSize: 12, marginTop: 8 }}>
+        <div style={{ color: "var(--warn)", fontSize: 12, marginTop: 8 }}>
           Not on the radar yet: {proj.stack_unresolved.join(", ")}
         </div>
       )}
@@ -754,7 +744,7 @@ function ToolRecs({ proj, tools, recs, toolUsage, setSelId }) {
                 <span style={{ width: 9, height: 9, borderRadius: 2, background: quadColor(it.quadrant) }} />
                 <strong>{it.name}</strong>
                 <span style={{ color: "var(--muted)", fontSize: 12 }}>{it.quadrant} · {it.ring}</span>
-                {topicMatch && <span style={{ fontSize: 10, color: "#4ade80", border: "1px solid rgba(74,222,128,0.4)", borderRadius: 10, padding: "1px 6px" }}>topic match</span>}
+                {topicMatch && <span style={{ fontSize: 10, color: "var(--good)", border: "1px solid rgba(74,222,128,0.4)", borderRadius: 10, padding: "1px 6px" }}>topic match</span>}
                 <span style={{ flex: 1 }} />
                 <span style={{ fontVariantNumeric: "tabular-nums", color: "var(--ink-2)" }}>{score.toFixed(3)}</span>
               </div>
@@ -763,7 +753,7 @@ function ToolRecs({ proj, tools, recs, toolUsage, setSelId }) {
               </div>
               <div style={{ color: "var(--muted)", fontSize: 12 }}>
                 {it.description}
-                {why && why.length ? <span style={{ color: "#6da7ec" }}>  · shared: {why.join(", ")}</span> : null}
+                {why && why.length ? <span style={{ color: "var(--link)" }}>  · shared: {why.join(", ")}</span> : null}
                 <UsageNote usage={toolUsage.get(it.id)} exclude={proj.id} setSelId={setSelId} />
                 {it.url ? <span>  · <a href={it.url} target="_blank" style={{ fontSize: 12 }}>{it.canonical_url || it.url}</a></span> : null}
               </div>
@@ -830,7 +820,7 @@ function ProjectRecs({ proj, recs, rankBy, setSelId }) {
             </div>
             <div style={{ color: "var(--muted)", fontSize: 12 }}>
               {(p.blurb || "").slice(0, 110)}{(p.blurb || "").length > 110 ? "…" : ""}
-              {why && why.length ? <span style={{ color: "#6da7ec" }}>  · {topic ? "shared topics" : "shared"}: {why.join(", ")}</span> : null}
+              {why && why.length ? <span style={{ color: "var(--link)" }}>  · {topic ? "shared topics" : "shared"}: {why.join(", ")}</span> : null}
             </div>
           </div>
         ))}
@@ -1027,7 +1017,7 @@ const CELL_PX = 34;
 function MatrixCell({ n, color, on, title, onClick }) {
   return (
     <button onClick={onClick} title={title}
-      style={{ width: CELL_PX, height: CELL_PX, margin: 1, borderRadius: 3, border: on ? "1.5px solid #fff" : 0,
+      style={{ width: CELL_PX, height: CELL_PX, margin: 1, borderRadius: 3, border: on ? "1.5px solid var(--ink)" : 0,
         cursor: n ? "pointer" : "default", color: "#fff", fontWeight: 600, fontSize: 12,
         background: color, opacity: n ? 1 : 0.22 }}>
       {n || ""}
@@ -1117,7 +1107,7 @@ function SharedRio({ matches, setSelId }) {
               </div>
               <div style={{ display: "flex", gap: 8, alignItems: "center", marginTop: 4, marginLeft: 14, fontSize: 11 }}>
                 <span style={{ ...pillTag(relColor), fontSize: 10 }}>{rel}</span>
-                {why.length > 0 && <span style={{ color: "#6da7ec" }}>shared: {why.join(", ")}</span>}
+                {why.length > 0 && <span style={{ color: "var(--link)" }}>shared: {why.join(", ")}</span>}
               </div>
             </div>
           );
@@ -1173,6 +1163,7 @@ function ToolsView({ toolUsage, tools, toolSort, openProject }) {
 
 // ---- constellation map (feature #4) ----------------------------------------
 function MapView({ projects, projSem, visibleIdx, threshold, topK, selId, setSelId, openBoard }) {
+  const theme = useTheme(); // repaint the canvas when light/dark flips
   const canvasRef = useRef(null);
   const stateRef = useRef({ nodes: [], edges: [], cam: { x: 0, y: 0, z: 1 } });
   const [hover, setHover] = useState(null);
@@ -1267,7 +1258,7 @@ function MapView({ projects, projSem, visibleIdx, threshold, topK, selId, setSel
       for (const e of edges) {
         const na = nodes[e.a], nb = nodes[e.b];
         const on = hi < 0 || e.a === hi || e.b === hi;
-        ctx.strokeStyle = on ? `rgba(180,190,205,${0.14 + e.s * 0.6})` : "rgba(120,125,135,0.06)";
+        ctx.strokeStyle = on ? `rgba(${TRTheme.color("--cv-edge")},${0.14 + e.s * 0.6})` : "rgba(120,125,135,0.06)";
         ctx.lineWidth = on ? 0.5 + e.s * 2.5 : 0.4;
         ctx.beginPath(); ctx.moveTo(na.x, na.y); ctx.lineTo(nb.x, nb.y); ctx.stroke();
       }
@@ -1279,9 +1270,9 @@ function MapView({ projects, projSem, visibleIdx, threshold, topK, selId, setSel
         ctx.globalAlpha = dim ? 0.25 : 1;
         ctx.fillStyle = STATUS_COLOR[p.status] || "#898781";
         ctx.beginPath(); ctx.arc(nd.x, nd.y, r, 0, Math.PI * 2); ctx.fill();
-        if (k === hi) { ctx.strokeStyle = "#fff"; ctx.lineWidth = 1.5; ctx.stroke(); }
+        if (k === hi) { ctx.strokeStyle = TRTheme.color("--cv-hi"); ctx.lineWidth = 1.5; ctx.stroke(); }
         ctx.globalAlpha = dim ? 0.35 : 1;
-        ctx.fillStyle = "#e8e8e2";
+        ctx.fillStyle = TRTheme.color("--cv-label");
         ctx.font = (k === hi ? "600 " : "") + "11px 'IBM Plex Mono', monospace";
         ctx.fillText(p.name, nd.x + r + 4, nd.y + 3);
       }
@@ -1291,7 +1282,7 @@ function MapView({ projects, projSem, visibleIdx, threshold, topK, selId, setSel
     }
     step();
     return () => { running = false; cancelAnimationFrame(raf); window.removeEventListener("resize", resize); };
-  }, [graph, hover, selId, projects]);
+  }, [graph, hover, selId, projects, theme]);
 
   const toWorld = (ev) => {
     const canvas = canvasRef.current;
@@ -1350,7 +1341,7 @@ function MapView({ projects, projSem, visibleIdx, threshold, topK, selId, setSel
         style={{ display: "block", width: "100%", height: "100%", touchAction: "none", cursor: "grab" }} />
       {hoverIdx != null && (
         <div style={{ position: "absolute", left: 12, bottom: 12, maxWidth: 380, pointerEvents: "none",
-          background: "rgba(20,20,19,0.95)", border: "1px solid var(--border)", borderRadius: 8, padding: "8px 10px" }}>
+          background: "var(--overlay)", border: "1px solid var(--border)", borderRadius: 8, padding: "8px 10px" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
             <StatusDot status={projects[hoverIdx].status} />
             <strong>{projects[hoverIdx].name}</strong>
@@ -1362,7 +1353,7 @@ function MapView({ projects, projSem, visibleIdx, threshold, topK, selId, setSel
       {selId != null && (
         <div style={{ position: "absolute", right: 12, top: 12 }}>
           <button onClick={openBoard} style={{ padding: "5px 11px", borderRadius: 6, cursor: "pointer",
-            border: "1px solid var(--border)", background: "rgba(20,20,19,0.9)", color: "var(--ink-2)" }}>
+            border: "1px solid var(--border)", background: "var(--overlay)", color: "var(--ink-2)" }}>
             open selected →
           </button>
         </div>
