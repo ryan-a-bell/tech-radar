@@ -28,8 +28,8 @@ const RINGS = ["Adopted", "Trial", "Assess", "Discovered", "Archived"];
 const TOPICS = ["AI", "ML", "Agents", "Skills", "Prompts", "Trading", "Quant", "RAG", "Sales", "Music", "CNC", "3D Printing", "Lego"];
 
 const RING_INK = {
-  Adopted: "#1a7f4b", Trial: "#1d6fb8", Assess: "#b8841d",
-  Discovered: "#6d4fc4", Archived: "#64748b",
+  Adopted: "var(--ring-adopted)", Trial: "var(--ring-trial)", Assess: "var(--ring-assess)",
+  Discovered: "var(--ring-discovered)", Archived: "var(--ring-archived)",
 };
 
 /* Fallback sample — used if radar.json can't be fetched. */
@@ -97,7 +97,7 @@ function highlightMatch(text, query) {
   if (idx === -1) return text;
   return [
     text.slice(0, idx),
-    <mark key="hl" style={{ background: "#ffe27a", padding: "0 1px" }}>{text.slice(idx, idx + query.length)}</mark>,
+    <mark key="hl" style={{ background: "var(--mark)", color: "#1a1a1a", padding: "0 1px" }}>{text.slice(idx, idx + query.length)}</mark>,
     text.slice(idx + query.length),
   ];
 }
@@ -116,15 +116,15 @@ function topicCounts(items) {
 const NO_TOPIC = " none";
 function hasNoTopics(d) { return !(d.topics && d.topics.length); }
 // Muted ink so the bucket reads as "absence of topic", not a real topic.
-const NO_TOPIC_INK = "#8a8172";
+const NO_TOPIC_INK = "var(--faint)";
 
 /* ===================== PROVENANCE =====================
    How a technology entered the radar. Older items predate the field, so
    anything missing is treated as a scraper find (that's where they came from). */
 const PROVENANCE = {
-  scraper: { label: "AUTO",   tip: "found by an automated scraper", color: "#6b6456" },
+  scraper: { label: "AUTO",   tip: "found by an automated scraper", color: "var(--muted)" },
   llm:     { label: "AI",     tip: "found by the LLM discovery routine", color: "#7c5cd6" },
-  manual:  { label: "MANUAL", tip: "added by hand", color: "#1a7f4b" },
+  manual:  { label: "MANUAL", tip: "added by hand", color: "var(--ring-adopted)" },
 };
 const SRC_ORDER = Object.keys(PROVENANCE); // ["scraper", "llm", "manual"]
 function provKeyOf(d) { return PROVENANCE[d.discovered_by] ? d.discovered_by : "scraper"; }
@@ -147,7 +147,7 @@ function ProvBar({ counts, active, onPick }) {
   const total = SRC_ORDER.reduce((n, k) => n + counts[k], 0) || 1;
   return (
     <div style={{ marginTop: 8 }}>
-      <div style={{ display: "flex", width: 170, height: 6, border: "1px solid #1a1a1a", overflow: "hidden" }}>
+      <div style={{ display: "flex", width: 170, height: 6, border: "1px solid var(--frame)", overflow: "hidden" }}>
         {SRC_ORDER.map((k) => (
           <span key={k} style={{ display: "block", height: "100%",
             width: `${(counts[k] / total) * 100}%`, background: PROVENANCE[k].color }} />
@@ -161,10 +161,10 @@ function ProvBar({ counts, active, onPick }) {
             <span key={k} onClick={() => onPick(on ? "All" : k)} style={{
               display: "flex", alignItems: "center", gap: 4, cursor: "pointer",
               fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5, letterSpacing: 0.5,
-              color: "#6b6456", opacity: dim ? 0.4 : 1,
+              color: "var(--muted)", opacity: dim ? 0.4 : 1,
             }}>
               <span style={{ width: 7, height: 7, borderRadius: "50%", background: PROVENANCE[k].color }} />
-              {PROVENANCE[k].label} <b style={{ color: "#1a1a1a" }}>{counts[k]}</b>
+              {PROVENANCE[k].label} <b style={{ color: "var(--ink)" }}>{counts[k]}</b>
             </span>
           );
         })}
@@ -191,7 +191,7 @@ function ProvBadge({ item }) {
   return (
     <span title={p.tip} style={{
       fontFamily: "'IBM Plex Mono', monospace", fontSize: 8.5, letterSpacing: 1,
-      color: "#fff", background: p.color, padding: "1px 5px", borderRadius: 2,
+      color: "var(--on-fill)", background: p.color, padding: "1px 5px", borderRadius: 2,
       verticalAlign: "middle",
     }}>{p.label}</span>
   );
@@ -243,9 +243,9 @@ function useRadarData(refreshKey = 0) {
 function Pill({ label, active, onClick, color }) {
   return (
     <button onClick={onClick} style={{
-      border: "1.5px solid " + (active ? (color || "#1a1a1a") : "#d8d2c4"),
-      background: active ? (color || "#1a1a1a") : "transparent",
-      color: active ? "#fff" : "#6b6456",
+      border: "1.5px solid " + (active ? (color || "var(--frame)") : "var(--rule)"),
+      background: active ? (color || "var(--ink)") : "transparent",
+      color: active ? "var(--on-fill)" : "var(--muted)",
       fontFamily: "'IBM Plex Mono', monospace", fontSize: 10.5, letterSpacing: 1,
       padding: "5px 11px", borderRadius: 20, cursor: "pointer",
       marginRight: 6, marginBottom: 6,
@@ -264,8 +264,8 @@ function TopicChips({ topics, onTopicClick }) {
           onClick={onTopicClick ? () => onTopicClick(t) : undefined}
           style={{
             fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5, letterSpacing: 1,
-            color: "#1a1a1a", background: "#efe9da",
-            border: "1px solid #d8d2c4", padding: "3px 8px", borderRadius: 20,
+            color: "var(--ink)", background: "var(--chip)",
+            border: "1px solid var(--rule)", padding: "3px 8px", borderRadius: 20,
             cursor: onTopicClick ? "pointer" : "default",
           }}>{t.toUpperCase()}</span>
       ))}
@@ -285,7 +285,7 @@ function RingEditor({ item, onSetRing, saveStatus }) {
     <div style={{ marginBottom: 14 }}>
       <div style={{
         fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5,
-        color: "#6b6456", letterSpacing: 1.5, marginBottom: 6,
+        color: "var(--muted)", letterSpacing: 1.5, marginBottom: 6,
       }}>MOVE TO RING</div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
         {RINGS.map((r) => {
@@ -298,7 +298,7 @@ function RingEditor({ item, onSetRing, saveStatus }) {
                 padding: "6px 12px", cursor: saving ? "wait" : "pointer", borderRadius: 4,
                 border: "1.5px solid " + RING_INK[r],
                 background: on ? RING_INK[r] : "transparent",
-                color: on ? "#fff" : RING_INK[r], fontWeight: on ? 700 : 400,
+                color: on ? "var(--on-fill)" : RING_INK[r], fontWeight: on ? 700 : 400,
                 opacity: saving ? 0.6 : 1,
               }}>{r}</button>
           );
@@ -306,7 +306,7 @@ function RingEditor({ item, onSetRing, saveStatus }) {
       </div>
       <div style={{
         marginTop: 7, fontFamily: "'IBM Plex Mono', monospace",
-        fontSize: 10, color: "#9a9384", lineHeight: 1.5,
+        fontSize: 10, color: "var(--faint)", lineHeight: 1.5,
       }}>
         Click a ring to save immediately to disk.
       </div>
@@ -343,7 +343,7 @@ async function saveNote(id, text) {
 function Stat({ label, value, color }) {
   return (
     <div>
-      <div style={{ fontSize: 22, fontWeight: 800, color: color || "#1a1a1a",
+      <div style={{ fontSize: 22, fontWeight: 800, color: color || "var(--ink)",
         fontFamily: "Georgia, serif", lineHeight: 1 }}>
         {value}
       </div>
@@ -511,17 +511,17 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
   return (
     <div style={{
       fontFamily: "Georgia, 'Times New Roman', serif",
-      background: "#f4f0e6", color: "#1a1a1a", minHeight: "100%", padding: "30px 34px",
+      background: "var(--page)", color: "var(--ink)", minHeight: "100%", padding: "30px 34px",
     }}>
       {/* masthead */}
-      <div style={{ borderBottom: "3px solid #1a1a1a", paddingBottom: 12 }}>
+      <div style={{ borderBottom: "3px solid var(--ink)", paddingBottom: 12 }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end" }}>
           <h1 style={{ margin: 0, fontSize: 44, fontWeight: 800, letterSpacing: -1, lineHeight: 1 }}>
             The Atlas
           </h1>
           <span style={{
             fontFamily: "'IBM Plex Mono', monospace", fontSize: 10.5,
-            color: "#6b6456", letterSpacing: 1, textAlign: "right",
+            color: "var(--muted)", letterSpacing: 1, textAlign: "right",
           }}>
             TECHNOLOGY RADAR<br />
             {status === "live" ? "LIVE FEED" : "SAMPLE DATA"} — {data.generated}
@@ -533,7 +533,7 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
       {EDIT_MODE && (
         <div style={{
           fontFamily: "'IBM Plex Mono', monospace", fontSize: 10.5,
-          color: "#6b6456", letterSpacing: 0.5, margin: "10px 0 0",
+          color: "var(--muted)", letterSpacing: 0.5, margin: "10px 0 0",
         }}>
           Click any card to open the detail panel and move it between rings.
           Changes save to disk immediately.
@@ -549,12 +549,12 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
           placeholder="Search — try a typo, a partial word, or a topic…"
           style={{
             width: "100%", boxSizing: "border-box", fontFamily: "Georgia, serif", fontSize: 15,
-            padding: "10px 14px", border: "1.5px solid #1a1a1a", background: "#fffdf7",
-            color: "#1a1a1a",
+            padding: "10px 14px", border: "1.5px solid var(--frame)", background: "var(--surface-1)",
+            color: "var(--ink)",
           }}
         />
         <div style={{
-          fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5, color: "#9a9384",
+          fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5, color: "var(--faint)",
           letterSpacing: 0.5, marginTop: 4,
         }}>
           Fuzzy match across name, description and topics — finds partial or misspelled terms too.
@@ -564,7 +564,7 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
       {/* summary strip */}
       <div style={{
         display: "flex", gap: 28, margin: "12px 0 16px",
-        fontFamily: "'IBM Plex Mono', monospace", fontSize: 11, color: "#6b6456",
+        fontFamily: "'IBM Plex Mono', monospace", fontSize: 11, color: "var(--muted)",
         letterSpacing: 1,
       }}>
         <Stat label="SIGNALS" value={total} />
@@ -621,11 +621,11 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
         <div style={{ display: "flex", alignItems: "center", gap: 8, marginTop: 8 }}>
           <span style={{
             fontFamily: "'IBM Plex Mono', monospace", fontSize: 10.5,
-            color: "#6b6456", letterSpacing: 1.5,
+            color: "var(--muted)", letterSpacing: 1.5,
           }}>SORT</span>
           <select value={sortBy} onChange={(e) => setSortBy(e.target.value)} style={{
             fontFamily: "'IBM Plex Mono', monospace", fontSize: 11,
-            background: "#fffdf7", border: "1.5px solid #1a1a1a", color: "#1a1a1a",
+            background: "var(--surface-1)", border: "1.5px solid var(--frame)", color: "var(--ink)",
             padding: "5px 28px 5px 10px", cursor: "pointer",
             appearance: "none", borderRadius: 0,
           }}>
@@ -644,15 +644,15 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
       <div style={{ display: "flex", gap: 22, alignItems: "flex-start", flexWrap: "wrap" }}>
         {/* radar plate */}
         <div style={{
-          background: "#fffdf7", border: "1px solid #1a1a1a",
-          boxShadow: "5px 5px 0 #1a1a1a", padding: 12,
+          background: "var(--surface-1)", border: "1px solid var(--frame)",
+          boxShadow: "5px 5px 0 var(--frame)", padding: 12,
           flex: "0 0 auto", position: "sticky", top: 12, alignSelf: "flex-start",
         }}>
           <svg width={size} height={size} style={{ display: "block" }}>
             {RINGS.map((r) => (
               <g key={r}>
                 <circle cx={cx} cy={cy} r={ringRadii[r]} fill="none"
-                  stroke={r === "Discovered" ? RING_INK.Discovered : "#1a1a1a"}
+                  stroke={r === "Discovered" ? RING_INK.Discovered : "var(--ink)"}
                   strokeOpacity={r === "Discovered" ? 0.45 : 0.18}
                   strokeWidth="1"
                   strokeDasharray={r === "Discovered" ? "3 4" : "0"} />
@@ -665,8 +665,8 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
                 </text>
               </g>
             ))}
-            <line x1={cx} y1={cy - 252} x2={cx} y2={cy + 252} stroke="#1a1a1a" strokeOpacity="0.18" />
-            <line x1={cx - 252} y1={cy} x2={cx + 252} y2={cy} stroke="#1a1a1a" strokeOpacity="0.18" />
+            <line x1={cx} y1={cy - 252} x2={cx} y2={cy + 252} stroke="var(--ink)" strokeOpacity="0.18" />
+            <line x1={cx - 252} y1={cy} x2={cx + 252} y2={cy} stroke="var(--ink)" strokeOpacity="0.18" />
             {QUADRANTS.map((q, i) => {
               const pos = [
                 { x: cx + 130, y: cy - 240 }, { x: cx - 130, y: cy - 240 },
@@ -675,7 +675,7 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
               const on = quadFilter === q;
               return (
                 <text key={q} x={pos.x} y={pos.y} textAnchor="middle"
-                  fill={on ? "#1a1a1a" : "#6b6456"}
+                  fill={on ? "var(--ink)" : "var(--muted)"}
                   style={{
                     fontFamily: "'IBM Plex Mono', monospace",
                     fontSize: 12, letterSpacing: 2, fontWeight: on ? 800 : 600,
@@ -705,7 +705,7 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
                     <line
                       x1={cx + Math.cos(a0) * ringInner.Discovered} y1={cy - Math.sin(a0) * ringInner.Discovered}
                       x2={cx + Math.cos(a0) * ringRadii.Discovered} y2={cy - Math.sin(a0) * ringRadii.Discovered}
-                      stroke="#1a1a1a" strokeOpacity="0.2" strokeWidth="1" />
+                      stroke="var(--ink)" strokeOpacity="0.2" strokeWidth="1" />
                   )}
                   <text x={cx + Math.cos(mid) * midR} y={cy - Math.sin(mid) * midR + 3} textAnchor="middle"
                     fill={PROVENANCE[src].color} fillOpacity={dim ? 0.3 : 1}
@@ -732,14 +732,14 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
                   )}
                   <circle cx={d.x} cy={d.y} r={isHover ? 7 : 5}
                     fill={dotColor}
-                    stroke={isHover ? "#1a1a1a" : "#fffdf7"}
+                    stroke={isHover ? "var(--ink)" : "var(--surface-1)"}
                     strokeWidth={isHover ? 2 : 1.5} />
                 </g>
               );
             })}
           </svg>
           <div style={{
-            fontFamily: "'IBM Plex Mono', monospace", fontSize: 9, color: "#9a9384",
+            fontFamily: "'IBM Plex Mono', monospace", fontSize: 9, color: "var(--faint)",
             letterSpacing: 0.3, marginTop: 8, maxWidth: size, lineHeight: 1.5,
           }}>
             The Discovered band is split into 12 tiles — 4 quadrants x scraped/AI/manual,
@@ -753,7 +753,7 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
           {sorted.length === 0 ? (
             <div style={{
               fontFamily: "Georgia, serif", fontSize: 14, fontStyle: "italic",
-              color: "#6b6456", padding: 20,
+              color: "var(--muted)", padding: 20,
             }}>No signals match the current filters.</div>
           ) : (
             <div style={{
@@ -770,23 +770,23 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
                     onMouseLeave={() => setHoverId(null)}
                     onClick={() => setActive(d)}
                     style={{
-                      background: isDisc ? "#f6f1ff" : "#fffdf7",
-                      border: "1px solid #1a1a1a",
+                      background: isDisc ? "var(--card-disc)" : "var(--surface-1)",
+                      border: "1px solid var(--frame)",
                       boxShadow: isHover
-                        ? "7px 7px 0 " + (isDisc ? RING_INK.Discovered : "#1a1a1a")
-                        : "4px 4px 0 " + (isDisc ? RING_INK.Discovered : "#1a1a1a"),
+                        ? "7px 7px 0 " + (isDisc ? RING_INK.Discovered : "var(--frame)")
+                        : "4px 4px 0 " + (isDisc ? RING_INK.Discovered : "var(--frame)"),
                       padding: "14px 14px 12px", position: "relative",
                       cursor: "pointer", transition: "box-shadow .12s",
                     }}>
                     <div style={{
                       position: "absolute", top: -1, right: -1,
-                      background: RING_INK[d.ring], color: "#fff",
+                      background: RING_INK[d.ring], color: "var(--on-fill)",
                       fontFamily: "'IBM Plex Mono', monospace", fontSize: 9, letterSpacing: 1.5,
                       padding: "3px 8px",
                     }}>{d.ring.toUpperCase()}</div>
                     <div style={{
                       fontFamily: "'IBM Plex Mono', monospace", fontSize: 9,
-                      color: "#6b6456", letterSpacing: 1.5, marginBottom: 5,
+                      color: "var(--muted)", letterSpacing: 1.5, marginBottom: 5,
                     }}>
                       № {String(i + 1).padStart(2, "0")} — {d.quadrant.toUpperCase()}
                       {isNew && <span style={{ color: RING_INK.Trial }}> · NEW</span>}
@@ -797,14 +797,14 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
                       letterSpacing: -0.4, lineHeight: 1.15,
                     }}>{highlightMatch(d.name, query)}</h2>
                     <p style={{ margin: "0 0 10px", fontSize: 12.5, lineHeight: 1.5,
-                      color: "#33312b", display: "-webkit-box",
+                      color: "var(--ink-2)", display: "-webkit-box",
                       WebkitLineClamp: 3, WebkitBoxOrient: "vertical", overflow: "hidden",
                     }}>{highlightMatch(d.description, query)}</p>
                     <TopicChips topics={d.topics} onTopicClick={toggleTopic} />
                     <div style={{
-                      borderTop: "1px solid #d8d2c4", paddingTop: 7,
+                      borderTop: "1px solid var(--rule)", paddingTop: 7,
                       display: "flex", justifyContent: "space-between", alignItems: "center",
-                      fontFamily: "'IBM Plex Mono', monospace", fontSize: 9, color: "#6b6456",
+                      fontFamily: "'IBM Plex Mono', monospace", fontSize: 9, color: "var(--muted)",
                     }}>
                       <span style={{ display: "flex", alignItems: "center", gap: 5 }}>
                         {d.source}{d.company ? " · " + d.company : ""}
@@ -812,7 +812,7 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
                       </span>
                       <span style={{ display: "flex", alignItems: "center", gap: 4 }}>
                         m{d.momentum}
-                        <span style={{ display: "inline-block", width: 32, height: 4, background: "#e3ddcd" }}>
+                        <span style={{ display: "inline-block", width: 32, height: 4, background: "var(--track)" }}>
                           <span style={{
                             display: "block", height: "100%", width: d.momentum + "%",
                             background: RING_INK[d.ring],
@@ -831,14 +831,14 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
       {/* modal — detail + ring editor + notes */}
       {activeLive && (
         <div onClick={() => setActive(null)} style={{
-          position: "fixed", inset: 0, background: "rgba(20,18,12,0.55)",
+          position: "fixed", inset: 0, background: "var(--scrim)",
           display: "flex", alignItems: "center", justifyContent: "center",
           padding: 20, zIndex: 50,
         }}>
           <article onClick={(e) => e.stopPropagation()} style={{
-            background: activeLive.ring === "Discovered" ? "#f6f1ff" : "#fffdf7",
-            border: "1px solid #1a1a1a",
-            boxShadow: "8px 8px 0 " + (activeLive.ring === "Discovered" ? RING_INK.Discovered : "#1a1a1a"),
+            background: activeLive.ring === "Discovered" ? "var(--card-disc)" : "var(--surface-1)",
+            border: "1px solid var(--frame)",
+            boxShadow: "8px 8px 0 " + (activeLive.ring === "Discovered" ? RING_INK.Discovered : "var(--frame)"),
             padding: "20px 22px", position: "relative",
             width: "100%", maxWidth: 540, maxHeight: "90vh", overflowY: "auto",
             fontFamily: "Georgia, serif",
@@ -846,13 +846,13 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
             <button onClick={() => setActive(null)} aria-label="Close" style={{
               position: "absolute", top: 8, right: 8,
               background: "transparent", border: "none", cursor: "pointer",
-              fontFamily: "'IBM Plex Mono', monospace", fontSize: 18, color: "#6b6456",
+              fontFamily: "'IBM Plex Mono', monospace", fontSize: 18, color: "var(--muted)",
               padding: "2px 8px", lineHeight: 1,
             }}>×</button>
 
             <div style={{
               position: "absolute", top: -1, left: 22,
-              background: RING_INK[activeLive.ring], color: "#fff",
+              background: RING_INK[activeLive.ring], color: "var(--on-fill)",
               fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5, letterSpacing: 1.5,
               padding: "4px 9px",
             }}>{activeLive.ring.toUpperCase()}</div>
@@ -861,7 +861,7 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
 
             <div style={{
               fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5,
-              color: "#6b6456", letterSpacing: 1.5, marginBottom: 6,
+              color: "var(--muted)", letterSpacing: 1.5, marginBottom: 6,
             }}>
               {activeLive.quadrant.toUpperCase()} · {activeLive.source.toUpperCase()}
               {activeLive.company ? " · " + activeLive.company.toUpperCase() : ""}
@@ -874,15 +874,15 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
               letterSpacing: -0.5, lineHeight: 1.1,
             }}>{highlightMatch(activeLive.name, query)}</h2>
 
-            <p style={{ margin: "0 0 14px", fontSize: 14.5, lineHeight: 1.55, color: "#33312b" }}>
+            <p style={{ margin: "0 0 14px", fontSize: 14.5, lineHeight: 1.55, color: "var(--ink-2)" }}>
               {highlightMatch(activeLive.description, query)}
             </p>
 
             {activeLive.url && activeLive.url !== "#" && (
               <a href={activeLive.url} target="_blank" rel="noreferrer" style={{
                 display: "inline-block", fontFamily: "'IBM Plex Mono', monospace",
-                fontSize: 10.5, color: "#1a1a1a", letterSpacing: 1,
-                borderBottom: "1px solid #1a1a1a", textDecoration: "none",
+                fontSize: 10.5, color: "var(--ink)", letterSpacing: 1,
+                borderBottom: "1px solid var(--frame)", textDecoration: "none",
                 marginBottom: 12,
               }}>OPEN SOURCE ↗</a>
             )}
@@ -898,9 +898,9 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
 
             <div style={{
               display: "flex", justifyContent: "space-between", alignItems: "center",
-              borderTop: "1px solid #d8d2c4", borderBottom: "1px solid #d8d2c4",
+              borderTop: "1px solid var(--rule)", borderBottom: "1px solid var(--rule)",
               padding: "8px 0", marginBottom: 14,
-              fontFamily: "'IBM Plex Mono', monospace", fontSize: 10, color: "#6b6456",
+              fontFamily: "'IBM Plex Mono', monospace", fontSize: 10, color: "var(--muted)",
             }}>
               <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
                 first seen {activeLive.first_seen}
@@ -909,7 +909,7 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
               </span>
               <span style={{ display: "flex", alignItems: "center", gap: 5 }}>
                 m{activeLive.momentum}
-                <span style={{ display: "inline-block", width: 56, height: 5, background: "#e3ddcd" }}>
+                <span style={{ display: "inline-block", width: 56, height: 5, background: "var(--track)" }}>
                   <span style={{
                     display: "block", height: "100%", width: activeLive.momentum + "%",
                     background: RING_INK[activeLive.ring],
@@ -925,7 +925,7 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
 
             <div style={{
               fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5,
-              color: "#6b6456", letterSpacing: 1.5, marginBottom: 5,
+              color: "var(--muted)", letterSpacing: 1.5, marginBottom: 5,
             }}>NOTES</div>
             <textarea
               value={note}
@@ -934,8 +934,8 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
               style={{
                 width: "100%", boxSizing: "border-box", minHeight: 110,
                 fontFamily: "Georgia, serif", fontSize: 13.5, lineHeight: 1.5,
-                color: "#1a1a1a", background: "#fffaf0",
-                border: "1px solid #c9c0a8", padding: "9px 11px", resize: "vertical",
+                color: "var(--ink)", background: "var(--input-bg)",
+                border: "1px solid var(--input-border)", padding: "9px 11px", resize: "vertical",
               }}
             />
             <div style={{ display: "flex", justifyContent: "space-between",
@@ -943,7 +943,7 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
               <span style={{
                 fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5,
                 color: noteStatus === "saved" ? RING_INK.Adopted
-                     : noteStatus === "dirty" ? "#b8841d" : "#6b6456",
+                     : noteStatus === "dirty" ? "var(--star)" : "var(--muted)",
                 letterSpacing: 1,
               }}>
                 {noteStatus === "saved" ? "✓ SAVED"
@@ -951,7 +951,7 @@ function Atlas({ data, status, onSetRing, saveStatus }) {
                   : "STORED PER USER"}
               </span>
               <button onClick={onSave} style={{
-                background: "#1a1a1a", color: "#fff", border: "none",
+                background: "var(--ink)", color: "var(--on-fill)", border: "none",
                 padding: "6px 14px", cursor: "pointer",
                 fontFamily: "'IBM Plex Mono', monospace", fontSize: 10.5, letterSpacing: 1.5,
               }}>SAVE NOTE</button>
@@ -1079,17 +1079,17 @@ function Index({ data, status, onSetRing, saveStatus }) {
   return (
     <div style={{
       fontFamily: "Georgia, 'Times New Roman', serif",
-      background: "#f4f0e6", color: "#1a1a1a", minHeight: "100%", padding: "30px 34px",
+      background: "var(--page)", color: "var(--ink)", minHeight: "100%", padding: "30px 34px",
     }}>
       {/* masthead */}
-      <div style={{ borderBottom: "3px solid #1a1a1a", paddingBottom: 12 }}>
+      <div style={{ borderBottom: "3px solid var(--ink)", paddingBottom: 12 }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end" }}>
           <h1 style={{ margin: 0, fontSize: 44, fontWeight: 800, letterSpacing: -1, lineHeight: 1 }}>
             The Index
           </h1>
           <span style={{
             fontFamily: "'IBM Plex Mono', monospace", fontSize: 10.5,
-            color: "#6b6456", letterSpacing: 1, textAlign: "right",
+            color: "var(--muted)", letterSpacing: 1, textAlign: "right",
           }}>
             TOPIC INDEX · SORTABLE VIEW<br />
             {status === "live" ? "LIVE FEED" : "SAMPLE DATA"} — {data.generated}
@@ -1106,12 +1106,12 @@ function Index({ data, status, onSetRing, saveStatus }) {
           placeholder="Search — try a typo, a partial word, or a topic…"
           style={{
             width: "100%", boxSizing: "border-box", fontFamily: "Georgia, serif", fontSize: 15,
-            padding: "10px 14px", border: "1.5px solid #1a1a1a", background: "#fffdf7",
-            color: "#1a1a1a",
+            padding: "10px 14px", border: "1.5px solid var(--frame)", background: "var(--surface-1)",
+            color: "var(--ink)",
           }}
         />
         <div style={{
-          fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5, color: "#9a9384",
+          fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5, color: "var(--faint)",
           letterSpacing: 0.5, marginTop: 4,
         }}>
           Fuzzy match across name, description and topics — finds partial or misspelled terms too.
@@ -1121,7 +1121,7 @@ function Index({ data, status, onSetRing, saveStatus }) {
       {/* summary strip */}
       <div style={{
         display: "flex", gap: 28, margin: "12px 0 16px",
-        fontFamily: "'IBM Plex Mono', monospace", fontSize: 11, color: "#6b6456",
+        fontFamily: "'IBM Plex Mono', monospace", fontSize: 11, color: "var(--muted)",
         letterSpacing: 1,
       }}>
         <Stat label="SIGNALS" value={total} />
@@ -1134,13 +1134,13 @@ function Index({ data, status, onSetRing, saveStatus }) {
       <div style={{ display: "flex", gap: 22, alignItems: "flex-start", flexWrap: "wrap" }}>
         {/* sidebar — ring/quadrant facets + topic frequency list, doubles as filters */}
         <div style={{
-          background: "#fffdf7", border: "1px solid #1a1a1a",
-          boxShadow: "5px 5px 0 #1a1a1a", padding: "16px 16px 18px",
+          background: "var(--surface-1)", border: "1px solid var(--frame)",
+          boxShadow: "5px 5px 0 var(--frame)", padding: "16px 16px 18px",
           flex: "0 0 240px", position: "sticky", top: 12, alignSelf: "flex-start",
         }}>
           <div style={{
             fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5,
-            color: "#6b6456", letterSpacing: 1.5, marginBottom: 6,
+            color: "var(--muted)", letterSpacing: 1.5, marginBottom: 6,
           }}>RING</div>
           <div style={{ marginBottom: 10 }}>
             <Pill label="ALL" active={ringFilter === "All"} onClick={() => setRingFilter("All")} />
@@ -1152,7 +1152,7 @@ function Index({ data, status, onSetRing, saveStatus }) {
 
           <div style={{
             fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5,
-            color: "#6b6456", letterSpacing: 1.5, marginBottom: 6,
+            color: "var(--muted)", letterSpacing: 1.5, marginBottom: 6,
           }}>QUADRANT</div>
           <div style={{ marginBottom: 14 }}>
             <Pill label="ALL" active={quadFilter === "All"} onClick={() => setQuadFilter("All")} />
@@ -1164,7 +1164,7 @@ function Index({ data, status, onSetRing, saveStatus }) {
 
           <div style={{
             fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5,
-            color: "#6b6456", letterSpacing: 1.5, marginBottom: 8,
+            color: "var(--muted)", letterSpacing: 1.5, marginBottom: 8,
             display: "flex", justifyContent: "space-between", alignItems: "baseline",
           }}>
             <span>TOPICS {topicFilters.size ? `· ${topicFilters.size} SELECTED` : ""}</span>
@@ -1182,37 +1182,37 @@ function Index({ data, status, onSetRing, saveStatus }) {
                 <div key={t} onClick={() => toggleTopic(t)} style={{
                   display: "flex", alignItems: "center", gap: 8, cursor: "pointer",
                   padding: "4px 6px", borderRadius: 3,
-                  background: on ? "#efe9da" : "transparent",
-                  border: "1px solid " + (on ? "#1a1a1a" : "transparent"),
+                  background: on ? "var(--chip)" : "transparent",
+                  border: "1px solid " + (on ? "var(--frame)" : "transparent"),
                   fontFamily: "'IBM Plex Mono', monospace", fontSize: 11,
                 }}>
                   <span style={{ flex: "1 1 auto", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{t}</span>
-                  <span style={{ flex: "0 0 46px", height: 5, background: "#e3ddcd", display: "inline-block" }}>
-                    <span style={{ display: "block", height: "100%", width: `${Math.min(100, (count / maxTopicFreq) * 100)}%`, background: on ? "#1a1a1a" : "#a89f8a" }} />
+                  <span style={{ flex: "0 0 46px", height: 5, background: "var(--track)", display: "inline-block" }}>
+                    <span style={{ display: "block", height: "100%", width: `${Math.min(100, (count / maxTopicFreq) * 100)}%`, background: on ? "var(--ink)" : "var(--faint)" }} />
                   </span>
-                  <span style={{ flex: "0 0 auto", color: "#9a9384", fontSize: 9.5 }}>{count}</span>
+                  <span style={{ flex: "0 0 auto", color: "var(--faint)", fontSize: 9.5 }}>{count}</span>
                 </div>
               );
             })}
             {/* untriaged pool — items with no curated topic, otherwise invisible
                 to every topic filter. Bar is clamped since it dwarfs the rest. */}
-            <div style={{ borderTop: "1px solid #d8d2c4", margin: "5px 6px 0" }} />
+            <div style={{ borderTop: "1px solid var(--rule)", margin: "5px 6px 0" }} />
             {(() => {
               const on = topicFilters.has(NO_TOPIC);
               return (
                 <div onClick={() => toggleTopic(NO_TOPIC)} style={{
                   display: "flex", alignItems: "center", gap: 8, cursor: "pointer",
                   padding: "4px 6px", borderRadius: 3,
-                  background: on ? "#efe9da" : "transparent",
-                  border: "1px solid " + (on ? "#1a1a1a" : "transparent"),
+                  background: on ? "var(--chip)" : "transparent",
+                  border: "1px solid " + (on ? "var(--frame)" : "transparent"),
                   fontFamily: "'IBM Plex Mono', monospace", fontSize: 11,
                   fontStyle: "italic", color: NO_TOPIC_INK,
                 }}>
                   <span style={{ flex: "1 1 auto", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>no topic</span>
-                  <span style={{ flex: "0 0 46px", height: 5, background: "#e3ddcd", display: "inline-block" }}>
+                  <span style={{ flex: "0 0 46px", height: 5, background: "var(--track)", display: "inline-block" }}>
                     <span style={{ display: "block", height: "100%", width: `${Math.min(100, (noTopicCount / maxTopicFreq) * 100)}%`, background: NO_TOPIC_INK }} />
                   </span>
-                  <span style={{ flex: "0 0 auto", color: "#9a9384", fontSize: 9.5 }}>{noTopicCount}</span>
+                  <span style={{ flex: "0 0 auto", color: "var(--faint)", fontSize: 9.5 }}>{noTopicCount}</span>
                 </div>
               );
             })()}
@@ -1221,12 +1221,12 @@ function Index({ data, status, onSetRing, saveStatus }) {
 
         {/* sortable table */}
         <div style={{
-          flex: "1 1 520px", minWidth: 320, background: "#fffdf7",
-          border: "1px solid #1a1a1a", boxShadow: "5px 5px 0 #1a1a1a",
+          flex: "1 1 520px", minWidth: 320, background: "var(--surface-1)",
+          border: "1px solid var(--frame)", boxShadow: "5px 5px 0 var(--frame)",
           padding: 4, overflowX: "auto",
         }}>
           {sorted.length === 0 ? (
-            <div style={{ fontFamily: "Georgia, serif", fontSize: 14, fontStyle: "italic", color: "#6b6456", padding: 20 }}>
+            <div style={{ fontFamily: "Georgia, serif", fontSize: 14, fontStyle: "italic", color: "var(--muted)", padding: 20 }}>
               No signals match the current filters.
             </div>
           ) : (
@@ -1235,53 +1235,53 @@ function Index({ data, status, onSetRing, saveStatus }) {
                 <tr>
                   {COLUMNS.map((c) => (
                     <th key={c.key} onClick={() => onSort(c.key)} style={{
-                      textAlign: "left", fontSize: 9.5, letterSpacing: 1, color: sortKey === c.key ? "#1a1a1a" : "#6b6456",
+                      textAlign: "left", fontSize: 9.5, letterSpacing: 1, color: sortKey === c.key ? "var(--ink)" : "var(--muted)",
                       fontWeight: sortKey === c.key ? 800 : 600, padding: "8px 10px",
-                      borderBottom: "1.5px solid #1a1a1a", cursor: "pointer", whiteSpace: "nowrap",
+                      borderBottom: "1.5px solid var(--frame)", cursor: "pointer", whiteSpace: "nowrap",
                     }}>
                       {c.label}{sortKey === c.key ? (sortDir === 1 ? " ▲" : " ▼") : ""}
                     </th>
                   ))}
-                  <th style={{ textAlign: "left", fontSize: 9.5, letterSpacing: 1, color: "#6b6456", padding: "8px 10px", borderBottom: "1.5px solid #1a1a1a" }}>
+                  <th style={{ textAlign: "left", fontSize: 9.5, letterSpacing: 1, color: "var(--muted)", padding: "8px 10px", borderBottom: "1.5px solid var(--frame)" }}>
                     DESCRIPTION
                   </th>
                 </tr>
               </thead>
               <tbody>
                 {sorted.map((d) => (
-                  <tr key={d.id} onClick={() => setActive(d)} style={{ cursor: "pointer", borderBottom: "1px solid #e3ddcd" }}
-                    onMouseEnter={(e) => e.currentTarget.style.background = "#f6f1ea"}
+                  <tr key={d.id} onClick={() => setActive(d)} style={{ cursor: "pointer", borderBottom: "1px solid var(--track)" }}
+                    onMouseEnter={(e) => e.currentTarget.style.background = "var(--row-hover)"}
                     onMouseLeave={(e) => e.currentTarget.style.background = "transparent"}>
-                    <td style={{ padding: "8px 10px", fontFamily: "Georgia, serif", fontSize: 13, fontWeight: 700, color: "#1a1a1a" }}>
+                    <td style={{ padding: "8px 10px", fontFamily: "Georgia, serif", fontSize: 13, fontWeight: 700, color: "var(--ink)" }}>
                       {highlightMatch(d.name, query)}
                     </td>
                     <td style={{ padding: "8px 10px" }}>
                       <span style={{
-                        fontSize: 9, letterSpacing: 1, color: "#fff", background: RING_INK[d.ring],
+                        fontSize: 9, letterSpacing: 1, color: "var(--on-fill)", background: RING_INK[d.ring],
                         padding: "2px 7px", borderRadius: 3,
                       }}>{d.ring.toUpperCase()}</span>
                     </td>
-                    <td style={{ padding: "8px 10px", color: "#6b6456" }}>{d.quadrant}</td>
+                    <td style={{ padding: "8px 10px", color: "var(--muted)" }}>{d.quadrant}</td>
                     <td style={{ padding: "8px 10px" }}>
                       {(d.topics || []).length
                         ? d.topics.map((t) => (
                           <span key={t} onClick={(e) => { e.stopPropagation(); toggleTopic(t); }} style={{
-                            fontSize: 9.5, color: "#1a1a1a", background: "#efe9da", border: "1px solid #d8d2c4",
+                            fontSize: 9.5, color: "var(--ink)", background: "var(--chip)", border: "1px solid var(--rule)",
                             padding: "2px 7px", borderRadius: 20, marginRight: 3, display: "inline-block", cursor: "pointer",
                           }}>{t.toUpperCase()}</span>
                         ))
-                        : <span style={{ color: "#c2bba8" }}>—</span>}
+                        : <span style={{ color: "var(--faint)" }}>—</span>}
                     </td>
-                    <td style={{ padding: "8px 10px", color: "#6b6456" }}>
+                    <td style={{ padding: "8px 10px", color: "var(--muted)" }}>
                       {d.momentum}
-                      <span style={{ display: "inline-block", width: 32, height: 4, background: "#e3ddcd", marginLeft: 6, verticalAlign: "middle" }}>
+                      <span style={{ display: "inline-block", width: 32, height: 4, background: "var(--track)", marginLeft: 6, verticalAlign: "middle" }}>
                         <span style={{ display: "block", height: "100%", width: d.momentum + "%", background: RING_INK[d.ring] }} />
                       </span>
                     </td>
-                    <td style={{ padding: "8px 10px", color: "#6b6456" }}>{d.stars ? (d.stars / 1000).toFixed(1) + "k" : "—"}</td>
-                    <td style={{ padding: "8px 10px", color: "#6b6456" }}>{d.first_seen || "—"}</td>
+                    <td style={{ padding: "8px 10px", color: "var(--muted)" }}>{d.stars ? (d.stars / 1000).toFixed(1) + "k" : "—"}</td>
+                    <td style={{ padding: "8px 10px", color: "var(--muted)" }}>{d.first_seen || "—"}</td>
                     <td style={{
-                      padding: "8px 10px", color: "#33312b", fontFamily: "Georgia, serif", fontSize: 12.5,
+                      padding: "8px 10px", color: "var(--ink-2)", fontFamily: "Georgia, serif", fontSize: 12.5,
                       maxWidth: 320, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap",
                     }}>{highlightMatch(d.description, query)}</td>
                   </tr>
@@ -1295,14 +1295,14 @@ function Index({ data, status, onSetRing, saveStatus }) {
       {/* modal — same detail/ring-editor/notes idiom as Atlas */}
       {activeLive && (
         <div onClick={() => setActive(null)} style={{
-          position: "fixed", inset: 0, background: "rgba(20,18,12,0.55)",
+          position: "fixed", inset: 0, background: "var(--scrim)",
           display: "flex", alignItems: "center", justifyContent: "center",
           padding: 20, zIndex: 50,
         }}>
           <article onClick={(e) => e.stopPropagation()} style={{
-            background: activeLive.ring === "Discovered" ? "#f6f1ff" : "#fffdf7",
-            border: "1px solid #1a1a1a",
-            boxShadow: "8px 8px 0 " + (activeLive.ring === "Discovered" ? RING_INK.Discovered : "#1a1a1a"),
+            background: activeLive.ring === "Discovered" ? "var(--card-disc)" : "var(--surface-1)",
+            border: "1px solid var(--frame)",
+            boxShadow: "8px 8px 0 " + (activeLive.ring === "Discovered" ? RING_INK.Discovered : "var(--frame)"),
             padding: "20px 22px", position: "relative",
             width: "100%", maxWidth: 540, maxHeight: "90vh", overflowY: "auto",
             fontFamily: "Georgia, serif",
@@ -1310,13 +1310,13 @@ function Index({ data, status, onSetRing, saveStatus }) {
             <button onClick={() => setActive(null)} aria-label="Close" style={{
               position: "absolute", top: 8, right: 8,
               background: "transparent", border: "none", cursor: "pointer",
-              fontFamily: "'IBM Plex Mono', monospace", fontSize: 18, color: "#6b6456",
+              fontFamily: "'IBM Plex Mono', monospace", fontSize: 18, color: "var(--muted)",
               padding: "2px 8px", lineHeight: 1,
             }}>×</button>
 
             <div style={{
               position: "absolute", top: -1, left: 22,
-              background: RING_INK[activeLive.ring], color: "#fff",
+              background: RING_INK[activeLive.ring], color: "var(--on-fill)",
               fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5, letterSpacing: 1.5,
               padding: "4px 9px",
             }}>{activeLive.ring.toUpperCase()}</div>
@@ -1325,7 +1325,7 @@ function Index({ data, status, onSetRing, saveStatus }) {
 
             <div style={{
               fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5,
-              color: "#6b6456", letterSpacing: 1.5, marginBottom: 6,
+              color: "var(--muted)", letterSpacing: 1.5, marginBottom: 6,
             }}>
               {activeLive.quadrant.toUpperCase()} · {activeLive.source.toUpperCase()}
               {activeLive.company ? " · " + activeLive.company.toUpperCase() : ""}
@@ -1338,15 +1338,15 @@ function Index({ data, status, onSetRing, saveStatus }) {
               letterSpacing: -0.5, lineHeight: 1.1,
             }}>{highlightMatch(activeLive.name, query)}</h2>
 
-            <p style={{ margin: "0 0 14px", fontSize: 14.5, lineHeight: 1.55, color: "#33312b" }}>
+            <p style={{ margin: "0 0 14px", fontSize: 14.5, lineHeight: 1.55, color: "var(--ink-2)" }}>
               {highlightMatch(activeLive.description, query)}
             </p>
 
             {activeLive.url && activeLive.url !== "#" && (
               <a href={activeLive.url} target="_blank" rel="noreferrer" style={{
                 display: "inline-block", fontFamily: "'IBM Plex Mono', monospace",
-                fontSize: 10.5, color: "#1a1a1a", letterSpacing: 1,
-                borderBottom: "1px solid #1a1a1a", textDecoration: "none",
+                fontSize: 10.5, color: "var(--ink)", letterSpacing: 1,
+                borderBottom: "1px solid var(--frame)", textDecoration: "none",
                 marginBottom: 12,
               }}>OPEN SOURCE ↗</a>
             )}
@@ -1362,9 +1362,9 @@ function Index({ data, status, onSetRing, saveStatus }) {
 
             <div style={{
               display: "flex", justifyContent: "space-between", alignItems: "center",
-              borderTop: "1px solid #d8d2c4", borderBottom: "1px solid #d8d2c4",
+              borderTop: "1px solid var(--rule)", borderBottom: "1px solid var(--rule)",
               padding: "8px 0", marginBottom: 14,
-              fontFamily: "'IBM Plex Mono', monospace", fontSize: 10, color: "#6b6456",
+              fontFamily: "'IBM Plex Mono', monospace", fontSize: 10, color: "var(--muted)",
             }}>
               <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
                 first seen {activeLive.first_seen}
@@ -1373,7 +1373,7 @@ function Index({ data, status, onSetRing, saveStatus }) {
               </span>
               <span style={{ display: "flex", alignItems: "center", gap: 5 }}>
                 m{activeLive.momentum}
-                <span style={{ display: "inline-block", width: 56, height: 5, background: "#e3ddcd" }}>
+                <span style={{ display: "inline-block", width: 56, height: 5, background: "var(--track)" }}>
                   <span style={{
                     display: "block", height: "100%", width: activeLive.momentum + "%",
                     background: RING_INK[activeLive.ring],
@@ -1388,7 +1388,7 @@ function Index({ data, status, onSetRing, saveStatus }) {
 
             <div style={{
               fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5,
-              color: "#6b6456", letterSpacing: 1.5, marginBottom: 5,
+              color: "var(--muted)", letterSpacing: 1.5, marginBottom: 5,
             }}>NOTES</div>
             <textarea
               value={note}
@@ -1397,8 +1397,8 @@ function Index({ data, status, onSetRing, saveStatus }) {
               style={{
                 width: "100%", boxSizing: "border-box", minHeight: 110,
                 fontFamily: "Georgia, serif", fontSize: 13.5, lineHeight: 1.5,
-                color: "#1a1a1a", background: "#fffaf0",
-                border: "1px solid #c9c0a8", padding: "9px 11px", resize: "vertical",
+                color: "var(--ink)", background: "var(--input-bg)",
+                border: "1px solid var(--input-border)", padding: "9px 11px", resize: "vertical",
               }}
             />
             <div style={{ display: "flex", justifyContent: "space-between",
@@ -1406,7 +1406,7 @@ function Index({ data, status, onSetRing, saveStatus }) {
               <span style={{
                 fontFamily: "'IBM Plex Mono', monospace", fontSize: 9.5,
                 color: noteStatus === "saved" ? RING_INK.Adopted
-                     : noteStatus === "dirty" ? "#b8841d" : "#6b6456",
+                     : noteStatus === "dirty" ? "var(--star)" : "var(--muted)",
                 letterSpacing: 1,
               }}>
                 {noteStatus === "saved" ? "✓ SAVED"
@@ -1414,7 +1414,7 @@ function Index({ data, status, onSetRing, saveStatus }) {
                   : "STORED PER USER"}
               </span>
               <button onClick={onSave} style={{
-                background: "#1a1a1a", color: "#fff", border: "none",
+                background: "var(--ink)", color: "var(--on-fill)", border: "none",
                 padding: "6px 14px", cursor: "pointer",
                 fontFamily: "'IBM Plex Mono', monospace", fontSize: 10.5, letterSpacing: 1.5,
               }}>SAVE NOTE</button>
@@ -1470,7 +1470,7 @@ export default function App() {
   if (!data) {
     return (
       <div style={{
-        minHeight: "100vh", background: "#060d18", color: "#5b7894",
+        minHeight: "100vh", background: "var(--page)", color: "var(--muted)",
         display: "flex", alignItems: "center", justifyContent: "center",
         fontFamily: "monospace", fontSize: 13,
       }}>loading radar…</div>
@@ -1528,6 +1528,7 @@ export default function App() {
         }}>
           {status === "live" ? "● radar.json loaded" : "● sample data (radar.json not found)"}
         </span>
+        <ThemeToggle />
       </div>
 
       {/* ---- Technology subnav: Radar / Table (in-page) + Similarity (page) ---- */}
