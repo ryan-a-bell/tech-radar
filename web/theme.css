@@ -1,0 +1,154 @@
+/* ============================================================================
+ * theme.css — the one light/dark token set every page shares.
+ *
+ * theme.js stamps <html data-theme="light|dark"> before first paint (saved
+ * choice, else the OS preference). Pages colour themselves ONLY through these
+ * variables, so the toggle in the top bar flips every tab the same way.
+ *
+ * Light = the cream "paper" look the Atlas / Learning Library started with.
+ * Dark  = the near-black viz surface Similarity / Projects / People / Discover
+ *         started with. Categorical hues (--q-*) pass the dataviz validator on
+ *         both surfaces, so they don't change between modes.
+ *
+ * The top bar (TECH RADAR + tabs) is deliberately the same black chrome in
+ * both modes — it's the shared frame, not page content.
+ * ==========================================================================*/
+
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  /* surfaces */
+  --page: #f4f0e6;          /* page background                     */
+  --surface-1: #fffdf7;     /* cards, panels, inputs               */
+  --chip: #efe9da;          /* filled chip / selected row          */
+  --row-hover: #f6f1ea;
+  --card-disc: #f6f1ff;     /* card tint for Discovered items      */
+  --input-bg: #fffaf0;
+  --overlay: rgba(255, 253, 247, 0.97);  /* floating tooltips/popovers */
+  --scrim: rgba(20, 18, 12, 0.55);       /* modal backdrop            */
+
+  /* ink */
+  --ink: #1a1a1a;           /* headings, primary text              */
+  --ink-2: #33312b;         /* body copy                           */
+  --muted: #6b6456;         /* labels, metadata                    */
+  --faint: #9a9384;         /* hints, footnotes                    */
+  --on-fill: #ffffff;       /* text on an ink- or status-filled chip */
+
+  /* lines */
+  --frame: #1a1a1a;         /* hard card borders + offset shadows  */
+  --rule: #d8d2c4;          /* soft dividers, idle chip borders    */
+  --track: #e3ddcd;         /* empty bar tracks                    */
+  --input-border: #c9c0a8;
+  --grid: #e3ddcd;
+  --axis: #c9c0a8;
+  --border: rgba(26, 26, 26, 0.14);
+  --hair: rgba(26, 26, 26, 0.07);        /* list-row separators       */
+  --wash: rgba(26, 26, 26, 0.035);       /* hover / ghost-button fill */
+  --sel: rgba(29, 111, 184, 0.12);       /* selected item fill        */
+
+  /* semantic text accents */
+  --link: #1d6fb8;
+  --good: #1a7f4b;
+  --warn: #9a5b1d;
+  --star: #b8841d;
+  --mark: #ffe27a;          /* search-hit highlight                */
+
+  /* ring / status identity (radar + learning) */
+  --ring-adopted: #1a7f4b;
+  --ring-trial: #1d6fb8;
+  --ring-assess: #b8841d;
+  --ring-discovered: #6d4fc4;
+  --ring-archived: #64748b;
+  --st-queued: #c17a1a;
+  --st-shelved: #7a7364;
+  --st-skipped: #a05252;
+  --bg-discovered: #f6f1ff;
+  --bg-queued: #fdf3e6;
+  --bg-reading: #eef6ff;
+  --bg-read: #eefbf3;
+  --bg-shelved: #efece2;
+
+  /* categorical: quadrant identity — fixed order, validated on both surfaces */
+  --q-tools: #3987e5;
+  --q-languages: #199e70;
+  --q-techniques: #c98500;
+  --q-platforms: #9085e9;
+
+  /* canvas-drawn views (read through TRTheme.color) */
+  --cv-label: #33312b;      /* node labels                         */
+  --cv-hi: #1a1a1a;         /* hovered/selected node ring          */
+  --cv-edge: 70, 75, 85;    /* rgb triplet for similarity edges    */
+  --cv-wash: 0, 0, 0;       /* rgb triplet for grid rings / glows  */
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --page: #0d0d0d;
+  --surface-1: #1a1a19;
+  --chip: #262624;
+  --row-hover: #20201f;
+  --card-disc: #1e1b2b;
+  --input-bg: #141413;
+  --overlay: rgba(20, 20, 19, 0.96);
+  --scrim: rgba(0, 0, 0, 0.65);
+
+  --ink: #ffffff;
+  --ink-2: #c3c2b7;
+  --muted: #898781;
+  --faint: #6b6a65;
+  --on-fill: #0d0d0d;
+
+  --frame: #4a4944;
+  --rule: #383835;
+  --track: #2c2c2a;
+  --input-border: #383835;
+  --grid: #2c2c2a;
+  --axis: #383835;
+  --border: rgba(255, 255, 255, 0.10);
+  --hair: rgba(255, 255, 255, 0.05);
+  --wash: rgba(255, 255, 255, 0.03);
+  --sel: rgba(57, 135, 229, 0.15);
+
+  --link: #6da7ec;
+  --good: #4ade80;
+  --warn: #fbbf24;
+  --star: #e0a63a;
+  --mark: #ffe27a;
+
+  --ring-adopted: #22a06b;
+  --ring-trial: #3987e5;
+  --ring-assess: #c98500;
+  --ring-discovered: #9085e9;
+  --ring-archived: #8b97a8;
+  --st-queued: #d98a2b;
+  --st-shelved: #8f887a;
+  --st-skipped: #c86b6b;
+  --bg-discovered: #1e1b2b;
+  --bg-queued: #261d12;
+  --bg-reading: #121d2a;
+  --bg-read: #11221a;
+  --bg-shelved: #22211d;
+
+  --cv-label: #e8e8e2;
+  --cv-hi: #ffffff;
+  --cv-edge: 180, 190, 205;
+  --cv-wash: 255, 255, 255;
+}
+
+/* ---- the toggle button that sits in every top bar ---- */
+.tr-theme-toggle {
+  margin-left: 10px;
+  background: transparent;
+  color: #999;
+  border: 1px solid #444;
+  padding: 6px 12px;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.tr-theme-toggle:hover { color: #fff; border-color: #777; }
+.tr-theme-toggle:focus-visible { outline: 2px solid #3987e5; outline-offset: 2px; }
