@@ -226,3 +226,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Hosted service (service/) — local SQLite fallback DB
+radar-service.db

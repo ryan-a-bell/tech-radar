@@ -269,5 +269,51 @@ class FrontmatterCodecTests(unittest.TestCase):
         self.assertIsNone(back["archived_at"])
 
 
+
+class StoreSeamTests(unittest.TestCase):
+    """radar_core's read/write helpers go through the pluggable store, so the
+    hosted service can back them with a database. A dict-backed store stands
+    in here — no disk touched."""
+
+    class DictStore:
+        def __init__(self):
+            self.d = {}
+
+        def exists(self, item_id):
+            return item_id in self.d
+
+        def get(self, item_id):
+            return dict(self.d[item_id]) if item_id in self.d else None
+
+        def put(self, item):
+            self.d[item["id"]] = dict(item)
+
+        def all(self):
+            return [dict(v) for v in self.d.values()]
+
+    def setUp(self):
+        self.store = self.DictStore()
+        self.prev = core.set_store(self.store)
+
+    def tearDown(self):
+        core.set_store(self.prev)
+
+    def test_default_store_is_file_store(self):
+        self.assertIsInstance(self.prev, core.FileStore)
+
+    def test_helpers_route_through_active_store(self):
+        it = core.new_item("github", "acme/w", "W", "d", "https://github.com/acme/w")
+        self.assertTrue(core.save_new(it))
+        self.assertFalse(core.save_new(it))
+        self.assertTrue(core.exists(it["id"]))
+        self.assertTrue(core.touch_last_seen(it["id"], "2026-01-02", stars=7))
+        self.assertTrue(core.record_also_seen(it["id"], "Reddit", "https://r/x", "2026-01-03"))
+        got = self.store.get(it["id"])
+        self.assertEqual((got["stars"], got["last_seen"]), (7, "2026-01-03"))
+        self.assertEqual(len(core.load_all_items()), 1)
+        self.assertEqual(core.canonical_index(), {"github.com/acme/w": it["id"]})
+        self.assertFalse(core.touch_last_seen("github:missing/x"))
+
+
 if __name__ == "__main__":
     unittest.main()

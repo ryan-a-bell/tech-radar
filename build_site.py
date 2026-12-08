@@ -32,6 +32,21 @@ WEB = os.path.join(HERE, "web")     # source frontend (index.html, config.js, da
 SITE = os.path.join(HERE, "site")   # generated, deployable output
 
 
+# hooks the dashboards use, re-exposed from the global (CDN) React
+JSX_HOOKS = "const { useState, useMemo, useEffect } = React;\n"
+
+
+def browserize_jsx(src, component):
+    """Make a module-style .jsx runnable by in-browser Babel: drop the
+    `export default` on `component`, drop the `import React` line, and
+    re-expose the hooks from the global React. Shared with the hosted
+    service (service/), which serves the same bundle."""
+    src = re.sub(rf"export\s+default\s+function\s+{component}",
+                 f"function {component}", src)
+    src = re.sub(r'^import\s+React.*?;\s*$', "", src, flags=re.M)
+    return JSX_HOOKS + src
+
+
 def main():
     # 1. refresh radar.json
     sys.path.insert(0, HERE)
@@ -59,14 +74,8 @@ def main():
     #    in-browser Babel setup (which expects a global `App`) works.
     with open(os.path.join(WEB, "dashboard.jsx"), encoding="utf-8") as f:
         src = f.read()
-    src = re.sub(r"export\s+default\s+function\s+App",
-                 "function App", src)
-    # the CDN build pulls React via <script>, so drop the import line
-    src = re.sub(r'^import\s+React.*?;\s*$', "", src, flags=re.M)
-    # re-expose the hooks the dashboard uses from the global React
-    hooks = "const { useState, useMemo, useEffect } = React;\n"
     with open(os.path.join(SITE, "dashboard.jsx"), "w", encoding="utf-8") as f:
-        f.write(hooks + src)
+        f.write(browserize_jsx(src, "App"))
 
     # 5. copy the data the dashboard fetches
     shutil.copy(os.path.join(HERE, "data", "radar.json"),
@@ -83,11 +92,8 @@ def main():
                 os.path.join(SITE, "learning.html"))
     with open(os.path.join(WEB, "learning.jsx"), encoding="utf-8") as f:
         learning_src = f.read()
-    learning_src = re.sub(r"export\s+default\s+function\s+LearningApp",
-                          "function LearningApp", learning_src)
-    learning_src = re.sub(r'^import\s+React.*?;\s*$', "", learning_src, flags=re.M)
     with open(os.path.join(SITE, "learning.jsx"), "w", encoding="utf-8") as f:
-        f.write(hooks + learning_src)
+        f.write(browserize_jsx(learning_src, "LearningApp"))
     learning_json = os.path.join(HERE, "data", "learning.json")
     if os.path.exists(learning_json):
         shutil.copy(learning_json, os.path.join(SITE, "data", "learning.json"))

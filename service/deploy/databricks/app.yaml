@@ -1,0 +1,14 @@
+# Databricks Apps manifest. Staged (with the code it needs) into
+# build/app/ by stage.py — see service/deploy/databricks/README section in
+# service/README.md. Databricks sets DATABRICKS_APP_PORT, the forwarded
+# identity headers, and (via the `radar-db` database resource) the PG* vars.
+command: ["python", "-m", "service.api"]
+env:
+  - name: IDENTITY_PROVIDER
+    value: databricks
+  - name: DEFAULT_WORKSPACE
+    value: default
+  - name: SUPERADMINS
+    value: ""                 # comma-separated e-mails; set before first deploy
+  - name: PGDATABASE
+    value: databricks_postgres

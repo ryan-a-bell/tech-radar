@@ -1,0 +1,6 @@
+# Hosted service only — the repo root stays stdlib-only.
+fastapi>=0.110
+uvicorn>=0.29
+sqlalchemy>=2.0
+psycopg[binary]>=3.1     # Postgres: Cloud SQL / Lakebase / docker-compose
+PyJWT[crypto]>=2.8       # OIDC ID-token verification (GCP identity provider)
