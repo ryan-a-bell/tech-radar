@@ -66,6 +66,9 @@ static site and `edit_server.py` never load it.
 - **Account bar** (bottom right): the workspace, who you are and your role,
   plus links to **Admin** (admins only) and to sign in or out (OIDC).
 - **Wording:** edit-mode hints say "to the team workspace" instead of "to disk".
+- **Light/dark theme:** `web/theme.css` and `web/theme.js` are served as-is, so
+  the toggle works on every page. The admin page uses the same tokens and
+  toggle, and the choice (`localStorage` key `tr-theme`) carries across pages.
 
 `/w/<ws>/admin.html` (admins only; source in `service/web/admin.html`):
 

@@ -229,6 +229,14 @@ class NotesAdminPagesTest(_Fixture):
         older = self.c.get(f"/api/v1/w/priv/audit?limit=2&collection=tech&before={first[-1]['id']}", headers=root).json()
         self.assertEqual(older[0]["changes"]["ring"][1], "Assess")
 
+    def test_shared_theme_assets_are_served(self):
+        css = self.c.get("/w/priv/theme.css")        # public page code, no sign-in
+        self.assertEqual(css.status_code, 200)
+        self.assertIn("text/css", css.headers["content-type"])
+        self.assertIn("data-theme", css.text)
+        self.assertEqual(self.c.get("/w/pub/theme.js").status_code, 200)
+        self.assertIn('href="theme.css"', self.c.get("/w/priv/admin.html", headers=self.as_("root@x.io")).text)
+
     def test_extra_pages_and_empty_collections(self):
         for page in ("projects.html", "people.html", "discover.html", "similarity.html"):
             self.assertEqual(self.c.get(f"/w/pub/{page}").status_code, 200, page)

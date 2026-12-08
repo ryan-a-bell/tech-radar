@@ -53,6 +53,9 @@ PAGES = {"index.html", "learning.html", "projects.html", "people.html",
 # service-only pages and scripts, from service/web/
 SERVICE_WEB = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "web")
 MAX_NOTE_CHARS = 20000
+# shared, public page assets from web/ (the light/dark theme every page links)
+STATIC_ASSETS = {"theme.css": "text/css; charset=utf-8",
+                 "theme.js": "application/javascript; charset=utf-8"}
 JSX = {"dashboard.jsx": "App", "learning.jsx": "LearningApp"}
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,62}$")
 
@@ -279,6 +282,10 @@ def create_app(settings: Optional[Settings] = None, engine=None, provider=None) 
     def ws_asset(request: Request, slug: str, asset: str):
         if asset in PAGES:
             return page(request, slug, asset)
+        if asset in STATIC_ASSETS:
+            with open(os.path.join(settings.web_dir, asset), encoding="utf-8") as f:
+                return Response(f.read(), media_type=STATIC_ASSETS[asset],
+                                headers={"Cache-Control": "no-cache"})
         if asset == "admin.html":
             return page(request, slug, asset, need=Role.ADMIN, web_dir=SERVICE_WEB)
         if asset in JSX:
