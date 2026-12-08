@@ -116,6 +116,40 @@ With Postgres: `docker compose -f service/deploy/local/docker-compose.yml up --b
 (the setup commands are in that file's header).
 
 Tests: `pip install httpx && python -m unittest discover -s service/tests -t .`
+(set `SERVICE_TEST_DATABASE_URL=postgresql+psycopg://…` to run them on Postgres).
+
+## CI: `.github/workflows/service-ci.yml`
+
+This workflow is separate from `deploy.yml`, never deploys anything, and has
+read-only permissions. It runs on pull requests that touch the service, the
+shared Python modules, `build_*.py`, `scrapers/` or `web/`:
+
+| Job | Checks |
+|---|---|
+| Tests (sqlite / postgres) | Repo tests, plus the service suite on in-memory SQLite and on a Postgres 16 service container |
+| Container builds and serves | Builds the Cloud Run image, starts it, imports `content/`, and checks that `radar.json` serves items and that an anonymous write gets 401 |
+| GitHub Pages unchanged | `service/ci/pages_guard.py` (see below) |
+
+**Pages guard.** It builds the static site from the PR's merge-base and from
+the PR, both over the PR's `content/` and `data/`, so content changes and the
+daily discovery commit don't count.
+
+- **Byte-identical** → pass.
+- **Bytes differ** → it loads every page of both builds in headless Chromium,
+  as a visitor would (read-only), and compares the visible text.
+  - Text matches → pass: the change is code-only or edit-mode-only.
+  - Text differs → fail, with a text diff in the job summary.
+- **A page renders blank or throws errors** → fail as inconclusive, so a CDN
+  outage can't produce a false pass.
+
+For an intentional change to the public site, add the **`pages-change`**
+label to the PR.
+
+Limitation: the guard compares each page as it first loads. Text that only
+appears after clicking into a panel or modal isn't compared.
+
+Run it locally (needs node with `playwright`):
+`python service/ci/pages_guard.py --base origin/main`.
 
 ## Deploy: Google Cloud
 

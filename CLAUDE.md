@@ -85,3 +85,7 @@ Its deps live in `service/requirements.txt`; the repo root stays stdlib-only.
 disk. `radar_core` and `learning_core` are pure and covered there.
 Service tests (need `service/requirements.txt` + `httpx`):
 `python -m unittest discover -s service/tests -t .`
+PRs touching `web/`, `build_*.py`, the shared modules or `service/` also run
+`.github/workflows/service-ci.yml`, including a guard that fails if GitHub
+Pages visitors would see any change. An intentional public-site change needs the
+`pages-change` label on the PR.

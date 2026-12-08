@@ -13,8 +13,8 @@ from sqlalchemy import select
 
 import radar_core
 from service.core.app import create_app
-from service.core.db import (AuditEvent, Collection, Membership, Workspace,
-                             init_db, make_engine, make_sessionmaker)
+from service.core.db import (AuditEvent, Base, Collection, Membership,
+                             Workspace, init_db, make_engine, make_sessionmaker)
 from service.core.repo_sync import export_repo
 from service.core.settings import Settings
 from service.core.store import SqlStore, put_learning
@@ -41,9 +41,14 @@ class _Fixture(unittest.TestCase):
     """Two workspaces (pub: public, priv: private) and three members."""
 
     def setUp(self):
-        self.settings = Settings(database_url="sqlite://", identity_provider="none",
+        # CI runs this suite twice: in-memory SQLite, and real Postgres via
+        # SERVICE_TEST_DATABASE_URL (each test starts from empty tables).
+        url = os.environ.get("SERVICE_TEST_DATABASE_URL") or "sqlite://"
+        self.settings = Settings(database_url=url, identity_provider="none",
                                  superadmins=["root@x.io"])
         self.engine = make_engine(self.settings)
+        if not url.startswith("sqlite"):
+            Base.metadata.drop_all(self.engine)
         init_db(self.engine)
         self.Session = make_sessionmaker(self.engine)
         with self.Session() as s:
