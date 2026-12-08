@@ -1,7 +1,169 @@
 {
-  "generated": "2026-12-07",
-  "count": 1010,
+  "generated": "2026-12-08",
+  "count": 1016,
   "items": [
+    {
+      "id": "github:rancher/rancher",
+      "name": "rancher",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/rancher/rancher",
+      "canonical_url": "github.com/rancher/rancher",
+      "company": null,
+      "stars": 58,
+      "momentum": 5,
+      "tags": [
+        "go"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-08": 58
+      },
+      "description": "Complete container management platform",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:prettier/prettier",
+      "name": "prettier",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/prettier/prettier",
+      "canonical_url": "github.com/prettier/prettier",
+      "company": null,
+      "stars": 17,
+      "momentum": 1,
+      "tags": [
+        "javascript"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-08": 17
+      },
+      "description": "Prettier is an opinionated code formatter.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:grafana/loki",
+      "name": "loki",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/grafana/loki",
+      "canonical_url": "github.com/grafana/loki",
+      "company": "Grafana",
+      "stars": 28,
+      "momentum": 2,
+      "tags": [
+        "go"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-08": 28
+      },
+      "description": "Like Prometheus, but for logs.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:helm/helm",
+      "name": "helm",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/helm/helm",
+      "canonical_url": "github.com/helm/helm",
+      "company": null,
+      "stars": 60,
+      "momentum": 6,
+      "tags": [
+        "go"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-08": 60
+      },
+      "description": "The Kubernetes Package Manager",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:goharbor/harbor",
+      "name": "harbor",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/goharbor/harbor",
+      "canonical_url": "github.com/goharbor/harbor",
+      "company": null,
+      "stars": 22,
+      "momentum": 2,
+      "tags": [
+        "go"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-08": 22
+      },
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:fluxcd/flux2",
+      "name": "flux2",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/fluxcd/flux2",
+      "canonical_url": "github.com/fluxcd/flux2",
+      "company": null,
+      "stars": 58,
+      "momentum": 5,
+      "tags": [
+        "go"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-08": 58
+      },
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:flectar/mail",
       "name": "mail",
@@ -39,7 +201,7 @@
       "url": "https://github.com/jesdga95/basalt",
       "canonical_url": "github.com/jesdga95/basalt",
       "company": null,
-      "stars": 304,
+      "stars": 616,
       "momentum": 30,
       "tags": [
         "c++"
@@ -47,14 +209,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "also_seen": [],
       "stars_history": {
-        "2026-12-07": 304
+        "2026-12-07": 304,
+        "2026-12-08": 616
       },
       "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 312
     },
     {
       "id": "github:lukasz-madon/awesome-remote-job",
@@ -118,7 +281,7 @@
       "url": "https://github.com/jackwener/OpenCLI",
       "canonical_url": "github.com/jackwener/opencli",
       "company": null,
-      "stars": 138,
+      "stars": 576,
       "momentum": 13,
       "tags": [
         "javascript"
@@ -126,14 +289,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "also_seen": [],
       "stars_history": {
-        "2026-12-07": 138
+        "2026-12-07": 138,
+        "2026-12-08": 576
       },
       "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 438
     },
     {
       "id": "github:andrewyng/openworker",
@@ -145,7 +309,7 @@
       "url": "https://github.com/andrewyng/openworker",
       "canonical_url": "github.com/andrewyng/openworker",
       "company": null,
-      "stars": 423,
+      "stars": 241,
       "momentum": 42,
       "tags": [
         "python"
@@ -153,14 +317,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "also_seen": [],
       "stars_history": {
-        "2026-12-06": 423
+        "2026-12-06": 423,
+        "2026-12-08": 241
       },
       "description": "A python project trending on GitHub.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "down",
+      "trend_delta": -182
     },
     {
       "id": "github:RinDig/icm-architect",
@@ -172,7 +337,7 @@
       "url": "https://github.com/RinDig/icm-architect",
       "canonical_url": "github.com/rindig/icm-architect",
       "company": null,
-      "stars": 1292,
+      "stars": 1704,
       "momentum": 100,
       "tags": [
         "python"
@@ -180,15 +345,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "also_seen": [],
       "stars_history": {
         "2026-12-06": 2810,
-        "2026-12-07": 1292
+        "2026-12-07": 1292,
+        "2026-12-08": 1704
       },
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "trend": "down",
-      "trend_delta": -1518
+      "trend_delta": -1106
     },
     {
       "id": "github:BitterSecurity/Decepticon",
@@ -200,7 +366,7 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "canonical_url": "github.com/bittersecurity/decepticon",
       "company": null,
-      "stars": 751,
+      "stars": 713,
       "momentum": 7,
       "tags": [
         "python"
@@ -208,15 +374,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "also_seen": [],
       "stars_history": {
         "2026-12-06": 73,
-        "2026-12-07": 751
+        "2026-12-07": 751,
+        "2026-12-08": 713
       },
       "description": "Autonomous Hacking Agent for Red Team",
       "trend": "up",
-      "trend_delta": 678
+      "trend_delta": 640
     },
     {
       "id": "github:ArnasDon/wacrm",
@@ -256,7 +423,7 @@
       "url": "https://github.com/thesysdev/openui",
       "canonical_url": "github.com/thesysdev/openui",
       "company": null,
-      "stars": 1306,
+      "stars": 1182,
       "momentum": 96,
       "tags": [
         "typescript"
@@ -264,16 +431,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "also_seen": [],
       "stars_history": {
         "2026-12-05": 969,
         "2026-12-06": 1055,
-        "2026-12-07": 1306
+        "2026-12-07": 1306,
+        "2026-12-08": 1182
       },
       "description": "The Open Standard for Generative UI",
       "trend": "up",
-      "trend_delta": 337
+      "trend_delta": 213
     },
     {
       "id": "github:figma/mcp-server-guide",
@@ -2644,7 +2812,7 @@
       "url": "https://github.com/prometheus/prometheus",
       "canonical_url": "github.com/prometheus/prometheus",
       "company": null,
-      "stars": 325,
+      "stars": 42,
       "momentum": 14,
       "tags": [
         "go"
@@ -2652,15 +2820,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-12-08",
       "also_seen": [],
       "stars_history": {
         "2026-11-06": 140,
-        "2026-11-07": 325
+        "2026-11-07": 325,
+        "2026-12-08": 42
       },
       "description": "The Prometheus monitoring system and time series database.",
-      "trend": "up",
-      "trend_delta": 185
+      "trend": "down",
+      "trend_delta": -283
     },
     {
       "id": "github:openssl/openssl",
@@ -9093,7 +9262,7 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "canonical_url": "github.com/magnitudedev/magnitude",
       "company": null,
-      "stars": 1026,
+      "stars": 1416,
       "momentum": 16,
       "tags": [
         "typescript"
@@ -9101,18 +9270,19 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-09-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "also_seen": [],
       "stars_history": {
         "2026-09-04": 161,
         "2026-09-05": 391,
         "2026-09-06": 674,
         "2026-09-07": 604,
-        "2026-12-07": 1026
+        "2026-12-07": 1026,
+        "2026-12-08": 1416
       },
       "description": "Open source inference server that runs the best local models for your hardware, plugged into the agent you already use. Works with Pi, OpenCode, Hermes, OpenClaw, Codex, Claude Code, Oh My Pi, and Cline.",
       "trend": "up",
-      "trend_delta": 422
+      "trend_delta": 812
     },
     {
       "id": "github:superlinked/sie",
@@ -11780,7 +11950,7 @@
       "url": "https://github.com/unslothai/unsloth",
       "canonical_url": "github.com/unslothai/unsloth",
       "company": null,
-      "stars": 483,
+      "stars": 464,
       "momentum": 32,
       "tags": [
         "python"
@@ -11788,7 +11958,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "also_seen": [],
       "stars_history": {
         "2026-08-14": 328,
@@ -11797,11 +11967,12 @@
         "2026-08-17": 572,
         "2026-12-05": 175,
         "2026-12-06": 476,
-        "2026-12-07": 483
+        "2026-12-07": 483,
+        "2026-12-08": 464
       },
       "description": "Local UI to run and train LLMs and diffusion models, including Qwen3.8, Kimi K3, MiniMax-H3, Gemma 4, DeepSeek-V4, FLUX and more.",
       "trend": "down",
-      "trend_delta": -89
+      "trend_delta": -108
     },
     {
       "id": "github:lightningpixel/modly",
@@ -14289,7 +14460,7 @@
       "url": "https://github.com/nodejs/node",
       "canonical_url": "github.com/nodejs/node",
       "company": null,
-      "stars": 133,
+      "stars": 79,
       "momentum": 3,
       "tags": [
         "javascript"
@@ -14297,16 +14468,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-27",
-      "last_seen": "2026-11-12",
+      "last_seen": "2026-12-08",
       "also_seen": [],
       "stars_history": {
         "2026-07-27": 36,
         "2026-10-24": 66,
-        "2026-11-12": 133
+        "2026-11-12": 133,
+        "2026-12-08": 79
       },
       "description": "Node.js JavaScript runtime \u2728\ud83d\udc22\ud83d\ude80\u2728",
-      "trend": "up",
-      "trend_delta": 67
+      "trend": "down",
+      "trend_delta": -54
     },
     {
       "id": "github:jenkinsci/jenkins",
@@ -18452,7 +18624,7 @@
       "url": "https://github.com/zeux/meshoptimizer",
       "canonical_url": "github.com/zeux/meshoptimizer",
       "company": null,
-      "stars": 110,
+      "stars": 54,
       "momentum": 9,
       "tags": [
         "c++"
@@ -18460,15 +18632,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-11",
-      "last_seen": "2026-07-12",
+      "last_seen": "2026-12-08",
       "also_seen": [],
       "stars_history": {
         "2026-07-11": 91,
-        "2026-07-12": 110
+        "2026-07-12": 110,
+        "2026-12-08": 54
       },
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
-      "trend": "up",
-      "trend_delta": 19
+      "trend": "down",
+      "trend_delta": -56
     },
     {
       "id": "github:grpc/grpc",
@@ -19659,7 +19832,7 @@
       "url": "https://github.com/elastic/elasticsearch",
       "canonical_url": "github.com/elastic/elasticsearch",
       "company": "Elastic",
-      "stars": 91,
+      "stars": 40,
       "momentum": 9,
       "tags": [
         "java"
@@ -19667,14 +19840,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-04",
-      "last_seen": "2026-07-04",
+      "last_seen": "2026-12-08",
       "also_seen": [],
       "stars_history": {
-        "2026-07-04": 91
+        "2026-07-04": 91,
+        "2026-12-08": 40
       },
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "down",
+      "trend_delta": -51
     },
     {
       "id": "github:ansible/ansible",
@@ -20112,7 +20286,7 @@
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "canonical_url": "github.com/chromedevtools/chrome-devtools-mcp",
       "company": null,
-      "stars": 432,
+      "stars": 400,
       "momentum": 10,
       "tags": [
         "typescript"
@@ -20120,7 +20294,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-03",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "also_seen": [],
       "stars_history": {
         "2026-07-03": 104,
@@ -20136,11 +20310,12 @@
         "2026-11-16": 837,
         "2026-12-05": 346,
         "2026-12-06": 405,
-        "2026-12-07": 432
+        "2026-12-07": 432,
+        "2026-12-08": 400
       },
       "description": "Chrome DevTools for coding agents",
       "trend": "down",
-      "trend_delta": -405
+      "trend_delta": -437
     },
     {
       "id": "github:actions/checkout",
@@ -21511,13 +21686,13 @@
       "url": "https://github.com/ruvnet/ruflo",
       "canonical_url": "github.com/ruvnet/ruflo",
       "company": null,
-      "stars": 684,
+      "stars": 222,
       "momentum": 0,
       "tags": [],
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-30",
-      "last_seen": "2026-10-21",
+      "last_seen": "2026-12-08",
       "also_seen": [],
       "stars_history": {
         "2026-08-22": 140,
@@ -21530,11 +21705,12 @@
         "2026-10-18": 420,
         "2026-10-19": 564,
         "2026-10-20": 564,
-        "2026-10-21": 684
+        "2026-10-21": 684,
+        "2026-12-08": 222
       },
       "description": "Agent meta-harness for multi-agent swarms and workflows",
-      "trend": "up",
-      "trend_delta": 290
+      "trend": "down",
+      "trend_delta": -462
     },
     {
       "id": "github:yamadashy/repomix",
@@ -25692,7 +25868,7 @@
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "canonical_url": "github.com/rohitg00/ai-engineering-from-scratch",
       "company": null,
-      "stars": 1287,
+      "stars": 219,
       "momentum": 53,
       "tags": [
         "python"
@@ -25700,7 +25876,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-15",
-      "last_seen": "2026-09-29",
+      "last_seen": "2026-12-08",
       "also_seen": [],
       "stars_history": {
         "2026-06-15": 538,
@@ -25718,11 +25894,12 @@
         "2026-09-25": 347,
         "2026-09-26": 1177,
         "2026-09-27": 827,
-        "2026-09-29": 1287
+        "2026-09-29": 1287,
+        "2026-12-08": 219
       },
       "description": "Learn it. Build it. Ship it for others.",
-      "trend": "up",
-      "trend_delta": 944
+      "trend": "down",
+      "trend_delta": -1068
     },
     {
       "id": "github:Raphire/Win11Debloat",
