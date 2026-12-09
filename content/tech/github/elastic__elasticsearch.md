@@ -8,15 +8,15 @@ discovered_by: scraper
 url: https://github.com/elastic/elasticsearch
 canonical_url: github.com/elastic/elasticsearch
 company: Elastic
-stars: 40
+stars: 196
 momentum: 9
 tags: ["java"]
 topics: []
 archived_at: null
 first_seen: 2026-07-04
-last_seen: 2026-12-08
+last_seen: 2026-12-09
 also_seen: []
-stars_history: {"2026-07-04": 91, "2026-12-08": 40}
+stars_history: {"2026-07-04": 91, "2026-12-08": 40, "2026-12-09": 196}
 ---
 
 Free and Open Source, Distributed, RESTful Search Engine
