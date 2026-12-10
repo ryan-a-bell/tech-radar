@@ -8,15 +8,15 @@ discovered_by: scraper
 url: https://github.com/hindsightai/hindsight
 canonical_url: github.com/hindsightai/hindsight
 company: null
-stars: 1563
+stars: 2236
 momentum: 100
 tags: ["python"]
 topics: []
 archived_at: null
 first_seen: 2026-12-09
-last_seen: 2026-12-09
+last_seen: 2026-12-10
 also_seen: []
-stars_history: {"2026-12-09": 1563}
+stars_history: {"2026-12-09": 1563, "2026-12-10": 2236}
 ---
 
 Hindsight: Agent Memory That Learns
