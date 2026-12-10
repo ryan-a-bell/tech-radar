@@ -1,7 +1,88 @@
 {
-  "generated": "2026-12-09",
-  "count": 1021,
+  "generated": "2026-12-10",
+  "count": 1024,
   "items": [
+    {
+      "id": "github:forcedotcom/sf-skills",
+      "name": "sf-skills",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "canonical_url": "github.com/forcedotcom/sf-skills",
+      "company": null,
+      "stars": 4,
+      "momentum": 0,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-10": 4
+      },
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:MiniMax-AI/minimax-code",
+      "name": "minimax-code",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "canonical_url": "github.com/minimax-ai/minimax-code",
+      "company": null,
+      "stars": 200,
+      "momentum": 20,
+      "tags": [
+        "typescript"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-10": 200
+      },
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:zed-industries/gpui",
+      "name": "gpui",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/zed-industries/gpui",
+      "canonical_url": "github.com/zed-industries/gpui",
+      "company": "Zed Industries",
+      "stars": 918,
+      "momentum": 91,
+      "tags": [
+        "rust"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-10": 918
+      },
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. \ud83d\ude80",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:ethanplusai/sellbird",
       "name": "sellbird",
@@ -39,7 +120,7 @@
       "url": "https://github.com/PurpleDoubleD/locally-uncensored",
       "canonical_url": "github.com/purpledoubled/locally-uncensored",
       "company": null,
-      "stars": 463,
+      "stars": 1094,
       "momentum": 46,
       "tags": [
         "typescript"
@@ -47,14 +128,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "also_seen": [],
       "stars_history": {
-        "2026-12-09": 463
+        "2026-12-09": 463,
+        "2026-12-10": 1094
       },
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 631
     },
     {
       "id": "github:hindsightai/hindsight",
@@ -66,7 +148,7 @@
       "url": "https://github.com/hindsightai/hindsight",
       "canonical_url": "github.com/hindsightai/hindsight",
       "company": null,
-      "stars": 1563,
+      "stars": 2236,
       "momentum": 100,
       "tags": [
         "python"
@@ -74,14 +156,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "also_seen": [],
       "stars_history": {
-        "2026-12-09": 1563
+        "2026-12-09": 1563,
+        "2026-12-10": 2236
       },
       "description": "Hindsight: Agent Memory That Learns",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 673
     },
     {
       "id": "github:XiaomingX/ai-money-maker-handbook",
@@ -93,7 +176,7 @@
       "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
       "canonical_url": "github.com/xiaomingx/ai-money-maker-handbook",
       "company": null,
-      "stars": 217,
+      "stars": 1193,
       "momentum": 21,
       "tags": [
         "css"
@@ -101,14 +184,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "also_seen": [],
       "stars_history": {
-        "2026-12-09": 217
+        "2026-12-09": 217,
+        "2026-12-10": 1193
       },
       "description": "ai\u526f\u4e1a\u8d5a\u94b1\u5927\u96c6\u5408\uff0c\u6559\u4f60\u5982\u4f55\u5229\u7528ai\u505a\u4e00\u4e9b\u526f\u4e1a\u9879\u76ee\uff0c\u8d5a\u53d6\u66f4\u591a\u989d\u5916\u6536\u76ca\u3002The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 976
     },
     {
       "id": "github:langbot-app/LangBot",
@@ -120,7 +204,7 @@
       "url": "https://github.com/langbot-app/LangBot",
       "canonical_url": "github.com/langbot-app/langbot",
       "company": null,
-      "stars": 387,
+      "stars": 845,
       "momentum": 38,
       "tags": [
         "python"
@@ -128,14 +212,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "also_seen": [],
       "stars_history": {
-        "2026-12-09": 387
+        "2026-12-09": 387,
+        "2026-12-10": 845
       },
       "description": "Production-grade platform for building agentic IM bots - \u751f\u4ea7\u7ea7\u591a\u5e73\u53f0\u667a\u80fd\u673a\u5668\u4eba\u5f00\u53d1\u5e73\u53f0/ Agent\u3001\u77e5\u8bc6\u5e93\u7f16\u6392\u3001\u63d2\u4ef6\u7cfb\u7edf / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 458
     },
     {
       "id": "github:rancher/rancher",
@@ -8968,7 +9053,7 @@
       "url": "https://github.com/mksglu/context-mode",
       "canonical_url": "github.com/mksglu/context-mode",
       "company": null,
-      "stars": 175,
+      "stars": 438,
       "momentum": 9,
       "tags": [
         "typescript"
@@ -8976,7 +9061,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-09-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "also_seen": [],
       "stars_history": {
         "2026-09-08": 96,
@@ -8993,11 +9078,12 @@
         "2026-10-15": 947,
         "2026-10-16": 904,
         "2026-10-17": 449,
-        "2026-12-09": 175
+        "2026-12-09": 175,
+        "2026-12-10": 438
       },
       "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
       "trend": "down",
-      "trend_delta": -274
+      "trend_delta": -11
     },
     {
       "id": "github:jo-inc/camofox-browser",
@@ -9400,7 +9486,7 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "canonical_url": "github.com/magnitudedev/magnitude",
       "company": null,
-      "stars": 1585,
+      "stars": 1750,
       "momentum": 16,
       "tags": [
         "typescript"
@@ -9408,7 +9494,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-09-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "also_seen": [],
       "stars_history": {
         "2026-09-04": 161,
@@ -9417,11 +9503,12 @@
         "2026-09-07": 604,
         "2026-12-07": 1026,
         "2026-12-08": 1416,
-        "2026-12-09": 1585
+        "2026-12-09": 1585,
+        "2026-12-10": 1750
       },
       "description": "Open source inference server that runs the best local models for your hardware, plugged into the agent you already use. Works with Pi, OpenCode, Hermes, OpenClaw, Codex, Claude Code, Oh My Pi, and Cline.",
       "trend": "up",
-      "trend_delta": 981
+      "trend_delta": 1146
     },
     {
       "id": "github:superlinked/sie",
@@ -19972,7 +20059,7 @@
       "url": "https://github.com/elastic/elasticsearch",
       "canonical_url": "github.com/elastic/elasticsearch",
       "company": "Elastic",
-      "stars": 196,
+      "stars": 233,
       "momentum": 9,
       "tags": [
         "java"
@@ -19980,16 +20067,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "also_seen": [],
       "stars_history": {
         "2026-07-04": 91,
         "2026-12-08": 40,
-        "2026-12-09": 196
+        "2026-12-09": 196,
+        "2026-12-10": 233
       },
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "trend": "up",
-      "trend_delta": 105
+      "trend_delta": 142
     },
     {
       "id": "github:ansible/ansible",
@@ -24915,7 +25003,7 @@
       "url": "https://github.com/koala73/worldmonitor",
       "canonical_url": "github.com/koala73/worldmonitor",
       "company": null,
-      "stars": 2184,
+      "stars": 357,
       "momentum": 15,
       "tags": [
         "typescript"
@@ -24923,7 +25011,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-07-25",
+      "last_seen": "2026-12-10",
       "also_seen": [],
       "stars_history": {
         "2026-06-20": 156,
@@ -24932,11 +25020,12 @@
         "2026-07-22": 1295,
         "2026-07-23": 4139,
         "2026-07-24": 3175,
-        "2026-07-25": 2184
+        "2026-07-25": 2184,
+        "2026-12-10": 357
       },
       "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
-      "trend": "up",
-      "trend_delta": 1890
+      "trend": "down",
+      "trend_delta": -1827
     },
     {
       "id": "github:palmier-io/palmier-pro",
@@ -28595,7 +28684,7 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "canonical_url": "github.com/nousresearch/hermes-agent",
       "company": null,
-      "stars": 520,
+      "stars": 376,
       "momentum": 100,
       "tags": [
         "python"
@@ -28603,7 +28692,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-03",
-      "last_seen": "2026-09-07",
+      "last_seen": "2026-12-10",
       "also_seen": [],
       "stars_history": {
         "2026-06-03": 1735,
@@ -28620,11 +28709,12 @@
         "2026-09-04": 774,
         "2026-09-05": 720,
         "2026-09-06": 575,
-        "2026-09-07": 520
+        "2026-09-07": 520,
+        "2026-12-10": 376
       },
       "description": "The agent that grows with you",
       "trend": "down",
-      "trend_delta": -376
+      "trend_delta": -144
     },
     {
       "id": "github:chopratejas/headroom",
