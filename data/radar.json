@@ -1,7 +1,88 @@
 {
-  "generated": "2026-12-12",
-  "count": 1030,
+  "generated": "2026-12-13",
+  "count": 1033,
   "items": [
+    {
+      "id": "github:KeygraphHQ/shannon",
+      "name": "shannon",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "canonical_url": "github.com/keygraphhq/shannon",
+      "company": null,
+      "stars": 78,
+      "momentum": 7,
+      "tags": [
+        "typescript"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-13": 78
+      },
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:abhinavxd/libredesk",
+      "name": "libredesk",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "canonical_url": "github.com/abhinavxd/libredesk",
+      "company": null,
+      "stars": 247,
+      "momentum": 24,
+      "tags": [
+        "go"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-13": 247
+      },
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:antoniaci/blackbird",
+      "name": "blackbird",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/antoniaci/blackbird",
+      "canonical_url": "github.com/antoniaci/blackbird",
+      "company": null,
+      "stars": 61,
+      "momentum": 6,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-13": 61
+      },
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:twobirdsfly/Hentai-Park",
       "name": "Hentai-Park",
@@ -12,7 +93,7 @@
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "canonical_url": "github.com/twobirdsfly/hentai-park",
       "company": null,
-      "stars": 1638,
+      "stars": 1651,
       "momentum": 100,
       "tags": [
         "typescript"
@@ -20,14 +101,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "also_seen": [],
       "stars_history": {
-        "2026-12-12": 1638
+        "2026-12-12": 1638,
+        "2026-12-13": 1651
       },
       "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 13
     },
     {
       "id": "github:BaaRai/ARTEX",
@@ -121,7 +203,7 @@
       "url": "https://github.com/MervinPraison/PraisonAI",
       "canonical_url": "github.com/mervinpraison/praisonai",
       "company": null,
-      "stars": 24,
+      "stars": 27,
       "momentum": 2,
       "tags": [
         "python"
@@ -129,14 +211,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-13",
       "also_seen": [],
       "stars_history": {
-        "2026-12-11": 24
+        "2026-12-11": 24,
+        "2026-12-13": 27
       },
       "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 3
     },
     {
       "id": "github:PathOfBuildingCommunity/PathOfBuilding-PoE2",
@@ -8184,7 +8267,7 @@
       "url": "https://github.com/cloudflare/security-audit-skill",
       "canonical_url": "github.com/cloudflare/security-audit-skill",
       "company": "Cloudflare",
-      "stars": 1418,
+      "stars": 835,
       "momentum": 92,
       "tags": [
         "javascript"
@@ -8192,7 +8275,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "also_seen": [],
       "stars_history": {
         "2026-09-17": 927,
@@ -8208,11 +8291,12 @@
         "2026-11-06": 2524,
         "2026-11-07": 2088,
         "2026-12-11": 453,
-        "2026-12-12": 1418
+        "2026-12-12": 1418,
+        "2026-12-13": 835
       },
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "trend": "down",
-      "trend_delta": -670
+      "trend_delta": -1253
     },
     {
       "id": "github:anthropics/knowledge-work-plugins",
@@ -9229,7 +9313,7 @@
       "url": "https://github.com/mksglu/context-mode",
       "canonical_url": "github.com/mksglu/context-mode",
       "company": null,
-      "stars": 1273,
+      "stars": 1067,
       "momentum": 9,
       "tags": [
         "typescript"
@@ -9237,7 +9321,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-09-08",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "also_seen": [],
       "stars_history": {
         "2026-09-08": 96,
@@ -9257,11 +9341,12 @@
         "2026-12-09": 175,
         "2026-12-10": 438,
         "2026-12-11": 469,
-        "2026-12-12": 1273
+        "2026-12-12": 1273,
+        "2026-12-13": 1067
       },
       "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
       "trend": "up",
-      "trend_delta": 824
+      "trend_delta": 618
     },
     {
       "id": "github:jo-inc/camofox-browser",
@@ -10843,7 +10928,7 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "canonical_url": "github.com/dietrichgebert/ponytail",
       "company": null,
-      "stars": 1110,
+      "stars": 1323,
       "momentum": 98,
       "tags": [
         "javascript"
@@ -10851,7 +10936,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-26",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "also_seen": [],
       "stars_history": {
         "2026-08-26": 982,
@@ -10872,11 +10957,12 @@
         "2026-10-22": 2079,
         "2026-10-23": 1948,
         "2026-12-11": 645,
-        "2026-12-12": 1110
+        "2026-12-12": 1110,
+        "2026-12-13": 1323
       },
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "trend": "down",
-      "trend_delta": -838
+      "trend_delta": -625
     },
     {
       "id": "github:marin-community/marin",
@@ -15538,7 +15624,7 @@
       "url": "https://github.com/AlexsJones/llmfit",
       "canonical_url": "github.com/alexsjones/llmfit",
       "company": null,
-      "stars": 258,
+      "stars": 193,
       "momentum": 12,
       "tags": [
         "rust"
@@ -15546,16 +15632,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-09-11",
+      "last_seen": "2026-12-13",
       "also_seen": [],
       "stars_history": {
         "2026-07-22": 129,
         "2026-08-18": 198,
-        "2026-09-11": 258
+        "2026-09-11": 258,
+        "2026-12-13": 193
       },
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "trend": "up",
-      "trend_delta": 60
+      "trend": "down",
+      "trend_delta": -65
     },
     {
       "id": "github:ayghri/i-have-adhd",
@@ -22025,33 +22112,6 @@
       "trend_delta": 0
     },
     {
-      "id": "github:openai/skills",
-      "name": "skills",
-      "quadrant": "Tools",
-      "ring": "Assess",
-      "source": "GitHub",
-      "discovered_by": "manual",
-      "url": "https://github.com/openai/skills",
-      "canonical_url": "github.com/openai/skills",
-      "company": "OpenAI",
-      "stars": 490,
-      "momentum": 0,
-      "tags": [],
-      "topics": [],
-      "archived_at": null,
-      "first_seen": "2026-06-30",
-      "last_seen": "2026-09-09",
-      "also_seen": [],
-      "stars_history": {
-        "2026-09-07": 46,
-        "2026-09-08": 351,
-        "2026-09-09": 490
-      },
-      "description": "Skills Catalog for Codex",
-      "trend": "up",
-      "trend_delta": 444
-    },
-    {
       "id": "github:anthropics/skills",
       "name": "skills",
       "quadrant": "Tools",
@@ -22084,6 +22144,33 @@
       "description": "Public repository for Agent Skills",
       "trend": "up",
       "trend_delta": 1389
+    },
+    {
+      "id": "github:openai/skills",
+      "name": "skills",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "source": "GitHub",
+      "discovered_by": "manual",
+      "url": "https://github.com/openai/skills",
+      "canonical_url": "github.com/openai/skills",
+      "company": "OpenAI",
+      "stars": 490,
+      "momentum": 0,
+      "tags": [],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-06-30",
+      "last_seen": "2026-09-09",
+      "also_seen": [],
+      "stars_history": {
+        "2026-09-07": 46,
+        "2026-09-08": 351,
+        "2026-09-09": 490
+      },
+      "description": "Skills Catalog for Codex",
+      "trend": "up",
+      "trend_delta": 444
     },
     {
       "id": "github:ruvnet/ruflo",
@@ -25183,7 +25270,7 @@
       "url": "https://github.com/koala73/worldmonitor",
       "canonical_url": "github.com/koala73/worldmonitor",
       "company": null,
-      "stars": 608,
+      "stars": 606,
       "momentum": 15,
       "tags": [
         "typescript"
@@ -25191,7 +25278,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "also_seen": [],
       "stars_history": {
         "2026-06-20": 156,
@@ -25203,11 +25290,12 @@
         "2026-07-25": 2184,
         "2026-12-10": 357,
         "2026-12-11": 673,
-        "2026-12-12": 608
+        "2026-12-12": 608,
+        "2026-12-13": 606
       },
       "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
       "trend": "down",
-      "trend_delta": -1576
+      "trend_delta": -1578
     },
     {
       "id": "github:palmier-io/palmier-pro",
@@ -26382,7 +26470,7 @@
       "url": "https://github.com/shiyu-coder/Kronos",
       "canonical_url": "github.com/shiyu-coder/kronos",
       "company": null,
-      "stars": 503,
+      "stars": 65,
       "momentum": 24,
       "tags": [
         "python"
@@ -26390,7 +26478,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-15",
-      "last_seen": "2026-11-03",
+      "last_seen": "2026-12-13",
       "also_seen": [],
       "stars_history": {
         "2026-06-15": 244,
@@ -26408,11 +26496,12 @@
         "2026-10-21": 733,
         "2026-11-01": 611,
         "2026-11-02": 855,
-        "2026-11-03": 503
+        "2026-11-03": 503,
+        "2026-12-13": 65
       },
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "trend": "down",
-      "trend_delta": -230
+      "trend_delta": -438
     },
     {
       "id": "github:Introduction-to-Autonomous-Robots/Introduction-to-Autonomous-Robots",
@@ -28866,7 +28955,7 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "canonical_url": "github.com/nousresearch/hermes-agent",
       "company": null,
-      "stars": 336,
+      "stars": 579,
       "momentum": 100,
       "tags": [
         "python"
@@ -28874,7 +28963,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-03",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "also_seen": [],
       "stars_history": {
         "2026-06-03": 1735,
@@ -28893,11 +28982,12 @@
         "2026-09-06": 575,
         "2026-09-07": 520,
         "2026-12-10": 376,
-        "2026-12-12": 336
+        "2026-12-12": 336,
+        "2026-12-13": 579
       },
       "description": "The agent that grows with you",
-      "trend": "down",
-      "trend_delta": -184
+      "trend": "up",
+      "trend_delta": 59
     },
     {
       "id": "github:chopratejas/headroom",
