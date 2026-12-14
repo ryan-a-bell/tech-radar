@@ -8,15 +8,15 @@ discovered_by: scraper
 url: https://github.com/KeygraphHQ/shannon
 canonical_url: github.com/keygraphhq/shannon
 company: null
-stars: 78
+stars: 672
 momentum: 7
 tags: ["typescript"]
 topics: []
 archived_at: null
 first_seen: 2026-12-13
-last_seen: 2026-12-13
+last_seen: 2026-12-14
 also_seen: []
-stars_history: {"2026-12-13": 78}
+stars_history: {"2026-12-13": 78, "2026-12-14": 672}
 ---
 
 Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
