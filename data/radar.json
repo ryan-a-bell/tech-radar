@@ -1,7 +1,115 @@
 {
-  "generated": "2026-12-13",
-  "count": 1033,
+  "generated": "2026-12-14",
+  "count": 1037,
   "items": [
+    {
+      "id": "github:Genymobile/scrcpy",
+      "name": "scrcpy",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "canonical_url": "github.com/genymobile/scrcpy",
+      "company": null,
+      "stars": 310,
+      "momentum": 31,
+      "tags": [
+        "c"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-14": 310
+      },
+      "description": "Display and control your Android device",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:qbittorrent/qBittorrent",
+      "name": "qBittorrent",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "canonical_url": "github.com/qbittorrent/qbittorrent",
+      "company": null,
+      "stars": 110,
+      "momentum": 11,
+      "tags": [
+        "c++"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-14": 110
+      },
+      "description": "qBittorrent BitTorrent client",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:openai/openai-cookbook",
+      "name": "openai-cookbook",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/openai/openai-cookbook",
+      "canonical_url": "github.com/openai/openai-cookbook",
+      "company": "OpenAI",
+      "stars": 70,
+      "momentum": 7,
+      "tags": [
+        "jupyter notebook"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-14": 70
+      },
+      "description": "Examples and guides for using the OpenAI API",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:horizon-rust/horizon",
+      "name": "horizon",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/horizon-rust/horizon",
+      "canonical_url": "github.com/horizon-rust/horizon",
+      "company": null,
+      "stars": 131,
+      "momentum": 13,
+      "tags": [
+        "rust"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-14": 131
+      },
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:KeygraphHQ/shannon",
       "name": "shannon",
@@ -12,7 +120,7 @@
       "url": "https://github.com/KeygraphHQ/shannon",
       "canonical_url": "github.com/keygraphhq/shannon",
       "company": null,
-      "stars": 78,
+      "stars": 672,
       "momentum": 7,
       "tags": [
         "typescript"
@@ -20,14 +128,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "also_seen": [],
       "stars_history": {
-        "2026-12-13": 78
+        "2026-12-13": 78,
+        "2026-12-14": 672
       },
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 594
     },
     {
       "id": "github:abhinavxd/libredesk",
@@ -39,7 +148,7 @@
       "url": "https://github.com/abhinavxd/libredesk",
       "canonical_url": "github.com/abhinavxd/libredesk",
       "company": null,
-      "stars": 247,
+      "stars": 773,
       "momentum": 24,
       "tags": [
         "go"
@@ -47,14 +156,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "also_seen": [],
       "stars_history": {
-        "2026-12-13": 247
+        "2026-12-13": 247,
+        "2026-12-14": 773
       },
       "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 526
     },
     {
       "id": "github:antoniaci/blackbird",
@@ -93,7 +203,7 @@
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "canonical_url": "github.com/twobirdsfly/hentai-park",
       "company": null,
-      "stars": 1651,
+      "stars": 3388,
       "momentum": 100,
       "tags": [
         "typescript"
@@ -101,15 +211,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "also_seen": [],
       "stars_history": {
         "2026-12-12": 1638,
-        "2026-12-13": 1651
+        "2026-12-13": 1651,
+        "2026-12-14": 3388
       },
       "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "trend": "up",
-      "trend_delta": 13
+      "trend_delta": 1750
     },
     {
       "id": "github:BaaRai/ARTEX",
@@ -9313,7 +9424,7 @@
       "url": "https://github.com/mksglu/context-mode",
       "canonical_url": "github.com/mksglu/context-mode",
       "company": null,
-      "stars": 1067,
+      "stars": 1524,
       "momentum": 9,
       "tags": [
         "typescript"
@@ -9321,7 +9432,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-09-08",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "also_seen": [],
       "stars_history": {
         "2026-09-08": 96,
@@ -9342,11 +9453,12 @@
         "2026-12-10": 438,
         "2026-12-11": 469,
         "2026-12-12": 1273,
-        "2026-12-13": 1067
+        "2026-12-13": 1067,
+        "2026-12-14": 1524
       },
       "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
       "trend": "up",
-      "trend_delta": 618
+      "trend_delta": 1075
     },
     {
       "id": "github:jo-inc/camofox-browser",
@@ -13921,7 +14033,7 @@
       "url": "https://github.com/Alishahryar1/free-claude-code",
       "canonical_url": "github.com/alishahryar1/free-claude-code",
       "company": null,
-      "stars": 388,
+      "stars": 500,
       "momentum": 27,
       "tags": [
         "python"
@@ -13929,7 +14041,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-14",
       "also_seen": [],
       "stars_history": {
         "2026-08-04": 278,
@@ -13937,11 +14049,12 @@
         "2026-08-25": 891,
         "2026-10-12": 705,
         "2026-11-12": 636,
-        "2026-12-05": 388
+        "2026-12-05": 388,
+        "2026-12-14": 500
       },
       "description": "Use Claude Code, Codex and Pi for free from your terminal, app, IDE, or phone like OpenClaw (voice supported)",
-      "trend": "down",
-      "trend_delta": -248
+      "trend": "up",
+      "trend_delta": 112
     },
     {
       "id": "github:livekit/agents",
@@ -15624,7 +15737,7 @@
       "url": "https://github.com/AlexsJones/llmfit",
       "canonical_url": "github.com/alexsjones/llmfit",
       "company": null,
-      "stars": 193,
+      "stars": 553,
       "momentum": 12,
       "tags": [
         "rust"
@@ -15632,17 +15745,18 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "also_seen": [],
       "stars_history": {
         "2026-07-22": 129,
         "2026-08-18": 198,
         "2026-09-11": 258,
-        "2026-12-13": 193
+        "2026-12-13": 193,
+        "2026-12-14": 553
       },
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "trend": "down",
-      "trend_delta": -65
+      "trend": "up",
+      "trend_delta": 295
     },
     {
       "id": "github:ayghri/i-have-adhd",
@@ -22112,6 +22226,34 @@
       "trend_delta": 0
     },
     {
+      "id": "github:openai/skills",
+      "name": "skills",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "source": "GitHub",
+      "discovered_by": "manual",
+      "url": "https://github.com/openai/skills",
+      "canonical_url": "github.com/openai/skills",
+      "company": "OpenAI",
+      "stars": 185,
+      "momentum": 0,
+      "tags": [],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-06-30",
+      "last_seen": "2026-12-14",
+      "also_seen": [],
+      "stars_history": {
+        "2026-09-07": 46,
+        "2026-09-08": 351,
+        "2026-09-09": 490,
+        "2026-12-14": 185
+      },
+      "description": "Skills Catalog for Codex",
+      "trend": "down",
+      "trend_delta": -305
+    },
+    {
       "id": "github:anthropics/skills",
       "name": "skills",
       "quadrant": "Tools",
@@ -22144,33 +22286,6 @@
       "description": "Public repository for Agent Skills",
       "trend": "up",
       "trend_delta": 1389
-    },
-    {
-      "id": "github:openai/skills",
-      "name": "skills",
-      "quadrant": "Tools",
-      "ring": "Assess",
-      "source": "GitHub",
-      "discovered_by": "manual",
-      "url": "https://github.com/openai/skills",
-      "canonical_url": "github.com/openai/skills",
-      "company": "OpenAI",
-      "stars": 490,
-      "momentum": 0,
-      "tags": [],
-      "topics": [],
-      "archived_at": null,
-      "first_seen": "2026-06-30",
-      "last_seen": "2026-09-09",
-      "also_seen": [],
-      "stars_history": {
-        "2026-09-07": 46,
-        "2026-09-08": 351,
-        "2026-09-09": 490
-      },
-      "description": "Skills Catalog for Codex",
-      "trend": "up",
-      "trend_delta": 444
     },
     {
       "id": "github:ruvnet/ruflo",
@@ -24692,7 +24807,7 @@
       "url": "https://github.com/heygen-com/hyperframes",
       "canonical_url": "github.com/heygen-com/hyperframes",
       "company": null,
-      "stars": 580,
+      "stars": 1923,
       "momentum": 36,
       "tags": [
         "typescript"
@@ -24700,7 +24815,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-10-03",
+      "last_seen": "2026-12-14",
       "also_seen": [],
       "stars_history": {
         "2026-06-22": 369,
@@ -24710,11 +24825,12 @@
         "2026-09-30": 324,
         "2026-10-01": 624,
         "2026-10-02": 627,
-        "2026-10-03": 580
+        "2026-10-03": 580,
+        "2026-12-14": 1923
       },
       "description": "Write HTML. Render video. Built for agents.",
-      "trend": "down",
-      "trend_delta": -2047
+      "trend": "up",
+      "trend_delta": 1343
     },
     {
       "id": "github:garrytan/gstack",
@@ -28955,7 +29071,7 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "canonical_url": "github.com/nousresearch/hermes-agent",
       "company": null,
-      "stars": 579,
+      "stars": 676,
       "momentum": 100,
       "tags": [
         "python"
@@ -28963,7 +29079,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-03",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "also_seen": [],
       "stars_history": {
         "2026-06-03": 1735,
@@ -28983,11 +29099,12 @@
         "2026-09-07": 520,
         "2026-12-10": 376,
         "2026-12-12": 336,
-        "2026-12-13": 579
+        "2026-12-13": 579,
+        "2026-12-14": 676
       },
       "description": "The agent that grows with you",
       "trend": "up",
-      "trend_delta": 59
+      "trend_delta": 156
     },
     {
       "id": "github:chopratejas/headroom",
