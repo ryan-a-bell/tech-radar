@@ -1,7 +1,34 @@
 {
-  "generated": "2026-12-14",
-  "count": 1037,
+  "generated": "2026-12-16",
+  "count": 1038,
   "items": [
+    {
+      "id": "github:danieldaeschle/rusty-teams",
+      "name": "rusty-teams",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "canonical_url": "github.com/danieldaeschle/rusty-teams",
+      "company": null,
+      "stars": 621,
+      "momentum": 62,
+      "tags": [
+        "rust"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-16": 621
+      },
+      "description": "A fast, native Microsoft Teams chat client.",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:Genymobile/scrcpy",
       "name": "scrcpy",
@@ -93,7 +120,7 @@
       "url": "https://github.com/horizon-rust/horizon",
       "canonical_url": "github.com/horizon-rust/horizon",
       "company": null,
-      "stars": 131,
+      "stars": 1216,
       "momentum": 13,
       "tags": [
         "rust"
@@ -101,14 +128,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "also_seen": [],
       "stars_history": {
-        "2026-12-14": 131
+        "2026-12-14": 131,
+        "2026-12-16": 1216
       },
       "description": "Minecraft 26.3 rewritten in Rust.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 1085
     },
     {
       "id": "github:KeygraphHQ/shannon",
@@ -203,7 +231,7 @@
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "canonical_url": "github.com/twobirdsfly/hentai-park",
       "company": null,
-      "stars": 3388,
+      "stars": 2654,
       "momentum": 100,
       "tags": [
         "typescript"
@@ -211,16 +239,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "also_seen": [],
       "stars_history": {
         "2026-12-12": 1638,
         "2026-12-13": 1651,
-        "2026-12-14": 3388
+        "2026-12-14": 3388,
+        "2026-12-16": 2654
       },
       "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "trend": "up",
-      "trend_delta": 1750
+      "trend_delta": 1016
     },
     {
       "id": "github:BaaRai/ARTEX",
@@ -953,7 +982,7 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "canonical_url": "github.com/bittersecurity/decepticon",
       "company": null,
-      "stars": 602,
+      "stars": 1685,
       "momentum": 7,
       "tags": [
         "python"
@@ -961,17 +990,18 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-16",
       "also_seen": [],
       "stars_history": {
         "2026-12-06": 73,
         "2026-12-07": 751,
         "2026-12-08": 713,
-        "2026-12-09": 602
+        "2026-12-09": 602,
+        "2026-12-16": 1685
       },
       "description": "Autonomous Hacking Agent for Red Team",
       "trend": "up",
-      "trend_delta": 529
+      "trend_delta": 1083
     },
     {
       "id": "github:ArnasDon/wacrm",
@@ -9424,7 +9454,7 @@
       "url": "https://github.com/mksglu/context-mode",
       "canonical_url": "github.com/mksglu/context-mode",
       "company": null,
-      "stars": 1524,
+      "stars": 968,
       "momentum": 9,
       "tags": [
         "typescript"
@@ -9432,7 +9462,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-09-08",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "also_seen": [],
       "stars_history": {
         "2026-09-08": 96,
@@ -9454,11 +9484,12 @@
         "2026-12-11": 469,
         "2026-12-12": 1273,
         "2026-12-13": 1067,
-        "2026-12-14": 1524
+        "2026-12-14": 1524,
+        "2026-12-16": 968
       },
       "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
       "trend": "up",
-      "trend_delta": 1075
+      "trend_delta": 793
     },
     {
       "id": "github:jo-inc/camofox-browser",
@@ -24807,7 +24838,7 @@
       "url": "https://github.com/heygen-com/hyperframes",
       "canonical_url": "github.com/heygen-com/hyperframes",
       "company": null,
-      "stars": 1923,
+      "stars": 3193,
       "momentum": 36,
       "tags": [
         "typescript"
@@ -24815,7 +24846,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "also_seen": [],
       "stars_history": {
         "2026-06-22": 369,
@@ -24826,11 +24857,12 @@
         "2026-10-01": 624,
         "2026-10-02": 627,
         "2026-10-03": 580,
-        "2026-12-14": 1923
+        "2026-12-14": 1923,
+        "2026-12-16": 3193
       },
       "description": "Write HTML. Render video. Built for agents.",
       "trend": "up",
-      "trend_delta": 1343
+      "trend_delta": 2613
     },
     {
       "id": "github:garrytan/gstack",
@@ -25741,7 +25773,7 @@
       "url": "https://github.com/mattpocock/skills",
       "canonical_url": "github.com/mattpocock/skills",
       "company": null,
-      "stars": 1117,
+      "stars": 953,
       "momentum": 100,
       "tags": [
         "shell"
@@ -25749,7 +25781,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-17",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-16",
       "also_seen": [],
       "stars_history": {
         "2026-06-17": 1849,
@@ -25797,11 +25829,12 @@
         "2026-11-06": 2058,
         "2026-11-07": 1111,
         "2026-11-10": 1223,
-        "2026-12-05": 1117
+        "2026-12-05": 1117,
+        "2026-12-16": 953
       },
       "description": "Skills for Real Engineers. Straight from my .claude directory.",
       "trend": "down",
-      "trend_delta": -106
+      "trend_delta": -164
     },
     {
       "id": "github:alexzhang13/rlm",
@@ -26586,7 +26619,7 @@
       "url": "https://github.com/shiyu-coder/Kronos",
       "canonical_url": "github.com/shiyu-coder/kronos",
       "company": null,
-      "stars": 65,
+      "stars": 76,
       "momentum": 24,
       "tags": [
         "python"
@@ -26594,7 +26627,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-15",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-16",
       "also_seen": [],
       "stars_history": {
         "2026-06-15": 244,
@@ -26613,11 +26646,12 @@
         "2026-11-01": 611,
         "2026-11-02": 855,
         "2026-11-03": 503,
-        "2026-12-13": 65
+        "2026-12-13": 65,
+        "2026-12-16": 76
       },
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "trend": "down",
-      "trend_delta": -438
+      "trend_delta": -427
     },
     {
       "id": "github:Introduction-to-Autonomous-Robots/Introduction-to-Autonomous-Robots",
@@ -28118,7 +28152,7 @@
       "url": "https://github.com/obra/superpowers",
       "canonical_url": "github.com/obra/superpowers",
       "company": null,
-      "stars": 904,
+      "stars": 588,
       "momentum": 100,
       "tags": [
         "shell"
@@ -28126,7 +28160,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-06",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-16",
       "also_seen": [],
       "stars_history": {
         "2026-06-06": 1008,
@@ -28191,11 +28225,12 @@
         "2026-11-30": 910,
         "2026-12-02": 1022,
         "2026-12-03": 973,
-        "2026-12-04": 904
+        "2026-12-04": 904,
+        "2026-12-16": 588
       },
       "description": "An agentic skills framework & software development methodology that works.",
       "trend": "down",
-      "trend_delta": -12
+      "trend_delta": -316
     },
     {
       "id": "github:openai/plugins",
@@ -28207,7 +28242,7 @@
       "url": "https://github.com/openai/plugins",
       "canonical_url": "github.com/openai/plugins",
       "company": "OpenAI",
-      "stars": 498,
+      "stars": 106,
       "momentum": 4,
       "tags": [
         "javascript"
@@ -28215,7 +28250,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-06",
-      "last_seen": "2026-09-10",
+      "last_seen": "2026-12-16",
       "also_seen": [],
       "stars_history": {
         "2026-06-06": 215,
@@ -28225,11 +28260,12 @@
         "2026-06-10": 284,
         "2026-07-12": 29,
         "2026-09-09": 105,
-        "2026-09-10": 498
+        "2026-09-10": 498,
+        "2026-12-16": 106
       },
       "description": "OpenAI Plugins",
-      "trend": "up",
-      "trend_delta": 469
+      "trend": "down",
+      "trend_delta": -392
     },
     {
       "id": "github:nginx/nginx",
@@ -29071,7 +29107,7 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "canonical_url": "github.com/nousresearch/hermes-agent",
       "company": null,
-      "stars": 676,
+      "stars": 672,
       "momentum": 100,
       "tags": [
         "python"
@@ -29079,7 +29115,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "also_seen": [],
       "stars_history": {
         "2026-06-03": 1735,
@@ -29100,11 +29136,12 @@
         "2026-12-10": 376,
         "2026-12-12": 336,
         "2026-12-13": 579,
-        "2026-12-14": 676
+        "2026-12-14": 676,
+        "2026-12-16": 672
       },
       "description": "The agent that grows with you",
       "trend": "up",
-      "trend_delta": 156
+      "trend_delta": 152
     },
     {
       "id": "github:chopratejas/headroom",
