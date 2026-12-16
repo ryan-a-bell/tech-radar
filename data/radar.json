@@ -1,7 +1,34 @@
 {
   "generated": "2026-12-16",
-  "count": 1038,
+  "count": 1041,
   "items": [
+    {
+      "id": "github:vllm-project/vllm-ascend",
+      "name": "vllm-ascend",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "canonical_url": "github.com/vllm-project/vllm-ascend",
+      "company": null,
+      "stars": 6,
+      "momentum": 0,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-16": 6
+      },
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:danieldaeschle/rusty-teams",
       "name": "rusty-teams",
@@ -12,7 +39,7 @@
       "url": "https://github.com/danieldaeschle/rusty-teams",
       "canonical_url": "github.com/danieldaeschle/rusty-teams",
       "company": null,
-      "stars": 621,
+      "stars": 830,
       "momentum": 62,
       "tags": [
         "rust"
@@ -23,9 +50,63 @@
       "last_seen": "2026-12-16",
       "also_seen": [],
       "stars_history": {
-        "2026-12-16": 621
+        "2026-12-16": 830
       },
       "description": "A fast, native Microsoft Teams chat client.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:Zaneris/passenger",
+      "name": "passenger",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/Zaneris/passenger",
+      "canonical_url": "github.com/zaneris/passenger",
+      "company": null,
+      "stars": 521,
+      "momentum": 52,
+      "tags": [
+        "c#"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-16": 521
+      },
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:gofiber/fiber",
+      "name": "fiber",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/gofiber/fiber",
+      "canonical_url": "github.com/gofiber/fiber",
+      "company": null,
+      "stars": 124,
+      "momentum": 12,
+      "tags": [
+        "go"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-16": 124
+      },
+      "description": "\u26a1\ufe0f Express inspired web framework written in Go",
       "trend": "none",
       "trend_delta": 0
     },
@@ -120,7 +201,7 @@
       "url": "https://github.com/horizon-rust/horizon",
       "canonical_url": "github.com/horizon-rust/horizon",
       "company": null,
-      "stars": 1216,
+      "stars": 1040,
       "momentum": 13,
       "tags": [
         "rust"
@@ -132,11 +213,11 @@
       "also_seen": [],
       "stars_history": {
         "2026-12-14": 131,
-        "2026-12-16": 1216
+        "2026-12-16": 1040
       },
       "description": "Minecraft 26.3 rewritten in Rust.",
       "trend": "up",
-      "trend_delta": 1085
+      "trend_delta": 909
     },
     {
       "id": "github:KeygraphHQ/shannon",
@@ -982,7 +1063,7 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "canonical_url": "github.com/bittersecurity/decepticon",
       "company": null,
-      "stars": 1685,
+      "stars": 2615,
       "momentum": 7,
       "tags": [
         "python"
@@ -997,11 +1078,11 @@
         "2026-12-07": 751,
         "2026-12-08": 713,
         "2026-12-09": 602,
-        "2026-12-16": 1685
+        "2026-12-16": 2615
       },
       "description": "Autonomous Hacking Agent for Red Team",
       "trend": "up",
-      "trend_delta": 1083
+      "trend_delta": 2013
     },
     {
       "id": "github:ArnasDon/wacrm",
@@ -24809,7 +24890,7 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "canonical_url": "github.com/shanraisshan/claude-code-best-practice",
       "company": null,
-      "stars": 287,
+      "stars": 899,
       "momentum": 34,
       "tags": [
         "html"
@@ -24817,16 +24898,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-24",
-      "last_seen": "2026-06-26",
+      "last_seen": "2026-12-16",
       "also_seen": [],
       "stars_history": {
         "2026-06-24": 344,
         "2026-06-25": 450,
-        "2026-06-26": 287
+        "2026-06-26": 287,
+        "2026-12-16": 899
       },
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "trend": "down",
-      "trend_delta": -57
+      "trend": "up",
+      "trend_delta": 612
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -24838,7 +24920,7 @@
       "url": "https://github.com/heygen-com/hyperframes",
       "canonical_url": "github.com/heygen-com/hyperframes",
       "company": null,
-      "stars": 3193,
+      "stars": 2126,
       "momentum": 36,
       "tags": [
         "typescript"
@@ -24858,11 +24940,11 @@
         "2026-10-02": 627,
         "2026-10-03": 580,
         "2026-12-14": 1923,
-        "2026-12-16": 3193
+        "2026-12-16": 2126
       },
       "description": "Write HTML. Render video. Built for agents.",
       "trend": "up",
-      "trend_delta": 2613
+      "trend_delta": 1546
     },
     {
       "id": "github:garrytan/gstack",
@@ -25773,7 +25855,7 @@
       "url": "https://github.com/mattpocock/skills",
       "canonical_url": "github.com/mattpocock/skills",
       "company": null,
-      "stars": 953,
+      "stars": 1313,
       "momentum": 100,
       "tags": [
         "shell"
@@ -25830,11 +25912,11 @@
         "2026-11-07": 1111,
         "2026-11-10": 1223,
         "2026-12-05": 1117,
-        "2026-12-16": 953
+        "2026-12-16": 1313
       },
       "description": "Skills for Real Engineers. Straight from my .claude directory.",
-      "trend": "down",
-      "trend_delta": -164
+      "trend": "up",
+      "trend_delta": 196
     },
     {
       "id": "github:alexzhang13/rlm",
@@ -28242,7 +28324,7 @@
       "url": "https://github.com/openai/plugins",
       "canonical_url": "github.com/openai/plugins",
       "company": "OpenAI",
-      "stars": 106,
+      "stars": 621,
       "momentum": 4,
       "tags": [
         "javascript"
@@ -28261,11 +28343,11 @@
         "2026-07-12": 29,
         "2026-09-09": 105,
         "2026-09-10": 498,
-        "2026-12-16": 106
+        "2026-12-16": 621
       },
       "description": "OpenAI Plugins",
-      "trend": "down",
-      "trend_delta": -392
+      "trend": "up",
+      "trend_delta": 123
     },
     {
       "id": "github:nginx/nginx",
@@ -28883,7 +28965,7 @@
       "url": "https://github.com/aquasecurity/trivy",
       "canonical_url": "github.com/aquasecurity/trivy",
       "company": null,
-      "stars": 159,
+      "stars": 77,
       "momentum": 2,
       "tags": [
         "go"
@@ -28891,18 +28973,19 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-03",
-      "last_seen": "2026-06-07",
+      "last_seen": "2026-12-16",
       "also_seen": [],
       "stars_history": {
         "2026-06-03": 24,
         "2026-06-04": 255,
         "2026-06-05": 255,
         "2026-06-06": 159,
-        "2026-06-07": 159
+        "2026-06-07": 159,
+        "2026-12-16": 77
       },
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "trend": "up",
-      "trend_delta": 135
+      "trend": "down",
+      "trend_delta": -82
     },
     {
       "id": "github:supermemoryai/supermemory",
@@ -28942,7 +29025,7 @@
       "url": "https://github.com/jamwithai/production-agentic-rag-course",
       "canonical_url": "github.com/jamwithai/production-agentic-rag-course",
       "company": null,
-      "stars": 219,
+      "stars": 170,
       "momentum": 37,
       "tags": [
         "python"
@@ -28950,15 +29033,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-03",
-      "last_seen": "2026-10-04",
+      "last_seen": "2026-12-16",
       "also_seen": [],
       "stars_history": {
         "2026-06-03": 372,
-        "2026-10-04": 219
+        "2026-10-04": 219,
+        "2026-12-16": 170
       },
       "description": "A python project trending on GitHub.",
       "trend": "down",
-      "trend_delta": -153
+      "trend_delta": -49
     },
     {
       "id": "github:opendataloader-project/opendataloader-pdf",
