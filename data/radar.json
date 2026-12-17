@@ -1,7 +1,34 @@
 {
-  "generated": "2026-12-16",
-  "count": 1041,
+  "generated": "2026-12-17",
+  "count": 1042,
   "items": [
+    {
+      "id": "github:google-gemini/gemini-skills",
+      "name": "gemini-skills",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "canonical_url": "github.com/google-gemini/gemini-skills",
+      "company": null,
+      "stars": 242,
+      "momentum": 24,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-17": 242
+      },
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:vllm-project/vllm-ascend",
       "name": "vllm-ascend",
@@ -39,7 +66,7 @@
       "url": "https://github.com/danieldaeschle/rusty-teams",
       "canonical_url": "github.com/danieldaeschle/rusty-teams",
       "company": null,
-      "stars": 830,
+      "stars": 669,
       "momentum": 62,
       "tags": [
         "rust"
@@ -47,14 +74,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "also_seen": [],
       "stars_history": {
-        "2026-12-16": 830
+        "2026-12-16": 830,
+        "2026-12-17": 669
       },
       "description": "A fast, native Microsoft Teams chat client.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "down",
+      "trend_delta": -161
     },
     {
       "id": "github:Zaneris/passenger",
@@ -66,7 +94,7 @@
       "url": "https://github.com/Zaneris/passenger",
       "canonical_url": "github.com/zaneris/passenger",
       "company": null,
-      "stars": 521,
+      "stars": 388,
       "momentum": 52,
       "tags": [
         "c#"
@@ -74,14 +102,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "also_seen": [],
       "stars_history": {
-        "2026-12-16": 521
+        "2026-12-16": 521,
+        "2026-12-17": 388
       },
       "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "down",
+      "trend_delta": -133
     },
     {
       "id": "github:gofiber/fiber",
@@ -93,7 +122,7 @@
       "url": "https://github.com/gofiber/fiber",
       "canonical_url": "github.com/gofiber/fiber",
       "company": null,
-      "stars": 124,
+      "stars": 388,
       "momentum": 12,
       "tags": [
         "go"
@@ -101,14 +130,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "also_seen": [],
       "stars_history": {
-        "2026-12-16": 124
+        "2026-12-16": 124,
+        "2026-12-17": 388
       },
       "description": "\u26a1\ufe0f Express inspired web framework written in Go",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 264
     },
     {
       "id": "github:Genymobile/scrcpy",
@@ -1063,7 +1093,7 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "canonical_url": "github.com/bittersecurity/decepticon",
       "company": null,
-      "stars": 2615,
+      "stars": 1432,
       "momentum": 7,
       "tags": [
         "python"
@@ -1071,18 +1101,19 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "also_seen": [],
       "stars_history": {
         "2026-12-06": 73,
         "2026-12-07": 751,
         "2026-12-08": 713,
         "2026-12-09": 602,
-        "2026-12-16": 2615
+        "2026-12-16": 2615,
+        "2026-12-17": 1432
       },
       "description": "Autonomous Hacking Agent for Red Team",
       "trend": "up",
-      "trend_delta": 2013
+      "trend_delta": 830
     },
     {
       "id": "github:ArnasDon/wacrm",
@@ -24285,7 +24316,7 @@
       "url": "https://github.com/commaai/openpilot",
       "canonical_url": "github.com/commaai/openpilot",
       "company": null,
-      "stars": 458,
+      "stars": 359,
       "momentum": 8,
       "tags": [
         "python"
@@ -24293,17 +24324,18 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-27",
-      "last_seen": "2026-06-30",
+      "last_seen": "2026-12-17",
       "also_seen": [],
       "stars_history": {
         "2026-06-27": 80,
         "2026-06-28": 322,
         "2026-06-29": 465,
-        "2026-06-30": 458
+        "2026-06-30": 458,
+        "2026-12-17": 359
       },
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "trend": "up",
-      "trend_delta": 378
+      "trend": "down",
+      "trend_delta": -99
     },
     {
       "id": "github:grafana/grafana",
@@ -24890,7 +24922,7 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "canonical_url": "github.com/shanraisshan/claude-code-best-practice",
       "company": null,
-      "stars": 899,
+      "stars": 1270,
       "momentum": 34,
       "tags": [
         "html"
@@ -24898,17 +24930,18 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-24",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "also_seen": [],
       "stars_history": {
         "2026-06-24": 344,
         "2026-06-25": 450,
         "2026-06-26": 287,
-        "2026-12-16": 899
+        "2026-12-16": 899,
+        "2026-12-17": 1270
       },
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "trend": "up",
-      "trend_delta": 612
+      "trend_delta": 983
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -25855,7 +25888,7 @@
       "url": "https://github.com/mattpocock/skills",
       "canonical_url": "github.com/mattpocock/skills",
       "company": null,
-      "stars": 1313,
+      "stars": 1341,
       "momentum": 100,
       "tags": [
         "shell"
@@ -25863,7 +25896,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-17",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "also_seen": [],
       "stars_history": {
         "2026-06-17": 1849,
@@ -25912,11 +25945,12 @@
         "2026-11-07": 1111,
         "2026-11-10": 1223,
         "2026-12-05": 1117,
-        "2026-12-16": 1313
+        "2026-12-16": 1313,
+        "2026-12-17": 1341
       },
       "description": "Skills for Real Engineers. Straight from my .claude directory.",
       "trend": "up",
-      "trend_delta": 196
+      "trend_delta": 224
     },
     {
       "id": "github:alexzhang13/rlm",
@@ -28234,7 +28268,7 @@
       "url": "https://github.com/obra/superpowers",
       "canonical_url": "github.com/obra/superpowers",
       "company": null,
-      "stars": 588,
+      "stars": 576,
       "momentum": 100,
       "tags": [
         "shell"
@@ -28242,7 +28276,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-06",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "also_seen": [],
       "stars_history": {
         "2026-06-06": 1008,
@@ -28308,11 +28342,12 @@
         "2026-12-02": 1022,
         "2026-12-03": 973,
         "2026-12-04": 904,
-        "2026-12-16": 588
+        "2026-12-16": 588,
+        "2026-12-17": 576
       },
       "description": "An agentic skills framework & software development methodology that works.",
       "trend": "down",
-      "trend_delta": -316
+      "trend_delta": -328
     },
     {
       "id": "github:openai/plugins",
@@ -28324,7 +28359,7 @@
       "url": "https://github.com/openai/plugins",
       "canonical_url": "github.com/openai/plugins",
       "company": "OpenAI",
-      "stars": 621,
+      "stars": 1238,
       "momentum": 4,
       "tags": [
         "javascript"
@@ -28332,7 +28367,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-06",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "also_seen": [],
       "stars_history": {
         "2026-06-06": 215,
@@ -28343,11 +28378,12 @@
         "2026-07-12": 29,
         "2026-09-09": 105,
         "2026-09-10": 498,
-        "2026-12-16": 621
+        "2026-12-16": 621,
+        "2026-12-17": 1238
       },
       "description": "OpenAI Plugins",
       "trend": "up",
-      "trend_delta": 123
+      "trend_delta": 740
     },
     {
       "id": "github:nginx/nginx",
@@ -28965,7 +29001,7 @@
       "url": "https://github.com/aquasecurity/trivy",
       "canonical_url": "github.com/aquasecurity/trivy",
       "company": null,
-      "stars": 77,
+      "stars": 366,
       "momentum": 2,
       "tags": [
         "go"
@@ -28973,7 +29009,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-03",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "also_seen": [],
       "stars_history": {
         "2026-06-03": 24,
@@ -28981,11 +29017,12 @@
         "2026-06-05": 255,
         "2026-06-06": 159,
         "2026-06-07": 159,
-        "2026-12-16": 77
+        "2026-12-16": 77,
+        "2026-12-17": 366
       },
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "trend": "down",
-      "trend_delta": -82
+      "trend": "up",
+      "trend_delta": 207
     },
     {
       "id": "github:supermemoryai/supermemory",
