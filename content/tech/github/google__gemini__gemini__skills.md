@@ -8,15 +8,15 @@ discovered_by: scraper
 url: https://github.com/google-gemini/gemini-skills
 canonical_url: github.com/google-gemini/gemini-skills
 company: null
-stars: 242
+stars: 711
 momentum: 24
 tags: ["python"]
 topics: []
 archived_at: null
 first_seen: 2026-12-17
-last_seen: 2026-12-17
+last_seen: 2026-12-18
 also_seen: []
-stars_history: {"2026-12-17": 242}
+stars_history: {"2026-12-17": 242, "2026-12-18": 711}
 ---
 
 Skills for the Gemini API, SDK and model/agent interactions
