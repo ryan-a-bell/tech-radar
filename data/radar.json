@@ -1,7 +1,115 @@
 {
   "generated": "2026-12-18",
-  "count": 1043,
+  "count": 1047,
   "items": [
+    {
+      "id": "github:unitycatalog/unitycatalog",
+      "name": "unitycatalog",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "canonical_url": "github.com/unitycatalog/unitycatalog",
+      "company": null,
+      "stars": 137,
+      "momentum": 13,
+      "tags": [
+        "java"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-18": 137
+      },
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:NVIDIA/physicsnemo",
+      "name": "physicsnemo",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "canonical_url": "github.com/nvidia/physicsnemo",
+      "company": "NVIDIA",
+      "stars": 37,
+      "momentum": 3,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-18": 37
+      },
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:Leonxlnx/cinetic",
+      "name": "cinetic",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "canonical_url": "github.com/leonxlnx/cinetic",
+      "company": null,
+      "stars": 812,
+      "momentum": 81,
+      "tags": [
+        "typescript"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-18": 812
+      },
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:fastrepl/anarlog",
+      "name": "anarlog",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/fastrepl/anarlog",
+      "canonical_url": "github.com/fastrepl/anarlog",
+      "company": null,
+      "stars": 16,
+      "momentum": 1,
+      "tags": [
+        "rust"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-18": 16
+      },
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "manual:bytebase",
       "name": "Bytebase",
@@ -35,7 +143,7 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "canonical_url": "github.com/google-gemini/gemini-skills",
       "company": null,
-      "stars": 242,
+      "stars": 711,
       "momentum": 24,
       "tags": [
         "python"
@@ -43,14 +151,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "also_seen": [],
       "stars_history": {
-        "2026-12-17": 242
+        "2026-12-17": 242,
+        "2026-12-18": 711
       },
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 469
     },
     {
       "id": "github:vllm-project/vllm-ascend",
@@ -62,7 +171,7 @@
       "url": "https://github.com/vllm-project/vllm-ascend",
       "canonical_url": "github.com/vllm-project/vllm-ascend",
       "company": null,
-      "stars": 6,
+      "stars": 136,
       "momentum": 0,
       "tags": [
         "python"
@@ -70,14 +179,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
       "also_seen": [],
       "stars_history": {
-        "2026-12-16": 6
+        "2026-12-16": 6,
+        "2026-12-18": 136
       },
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 130
     },
     {
       "id": "github:danieldaeschle/rusty-teams",
@@ -5118,7 +5228,7 @@
       "url": "https://github.com/php/php-src",
       "canonical_url": "github.com/php/php-src",
       "company": null,
-      "stars": 716,
+      "stars": 17,
       "momentum": 11,
       "tags": [
         "c"
@@ -5126,16 +5236,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-10-24",
+      "last_seen": "2026-12-18",
       "also_seen": [],
       "stars_history": {
         "2026-10-22": 110,
         "2026-10-23": 287,
-        "2026-10-24": 716
+        "2026-10-24": 716,
+        "2026-12-18": 17
       },
       "description": "The PHP Interpreter",
-      "trend": "up",
-      "trend_delta": 606
+      "trend": "down",
+      "trend_delta": -699
     },
     {
       "id": "github:fastapi/fastapi",
@@ -22392,34 +22503,6 @@
       "trend_delta": 0
     },
     {
-      "id": "github:openai/skills",
-      "name": "skills",
-      "quadrant": "Tools",
-      "ring": "Assess",
-      "source": "GitHub",
-      "discovered_by": "manual",
-      "url": "https://github.com/openai/skills",
-      "canonical_url": "github.com/openai/skills",
-      "company": "OpenAI",
-      "stars": 185,
-      "momentum": 0,
-      "tags": [],
-      "topics": [],
-      "archived_at": null,
-      "first_seen": "2026-06-30",
-      "last_seen": "2026-12-14",
-      "also_seen": [],
-      "stars_history": {
-        "2026-09-07": 46,
-        "2026-09-08": 351,
-        "2026-09-09": 490,
-        "2026-12-14": 185
-      },
-      "description": "Skills Catalog for Codex",
-      "trend": "down",
-      "trend_delta": -305
-    },
-    {
       "id": "github:anthropics/skills",
       "name": "skills",
       "quadrant": "Tools",
@@ -22452,6 +22535,34 @@
       "description": "Public repository for Agent Skills",
       "trend": "up",
       "trend_delta": 1389
+    },
+    {
+      "id": "github:openai/skills",
+      "name": "skills",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "source": "GitHub",
+      "discovered_by": "manual",
+      "url": "https://github.com/openai/skills",
+      "canonical_url": "github.com/openai/skills",
+      "company": "OpenAI",
+      "stars": 185,
+      "momentum": 0,
+      "tags": [],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-06-30",
+      "last_seen": "2026-12-14",
+      "also_seen": [],
+      "stars_history": {
+        "2026-09-07": 46,
+        "2026-09-08": 351,
+        "2026-09-09": 490,
+        "2026-12-14": 185
+      },
+      "description": "Skills Catalog for Codex",
+      "trend": "down",
+      "trend_delta": -305
     },
     {
       "id": "github:ruvnet/ruflo",
@@ -23378,29 +23489,6 @@
       "trend_delta": 0
     },
     {
-      "id": "github:travisvn/awesome-claude-skills",
-      "name": "awesome-claude-skills",
-      "quadrant": "Techniques",
-      "ring": "Assess",
-      "source": "GitHub",
-      "discovered_by": "manual",
-      "url": "https://github.com/travisvn/awesome-claude-skills",
-      "canonical_url": "github.com/travisvn/awesome-claude-skills",
-      "company": null,
-      "stars": 0,
-      "momentum": 0,
-      "tags": [],
-      "topics": [],
-      "archived_at": null,
-      "first_seen": "2026-06-30",
-      "last_seen": "2026-06-30",
-      "also_seen": [],
-      "stars_history": {},
-      "description": "Curated collection of Claude Skills, resources, and tools for customizing Claude AI workflows",
-      "trend": "none",
-      "trend_delta": 0
-    },
-    {
       "id": "github:ComposioHQ/awesome-claude-skills",
       "name": "awesome-claude-skills",
       "quadrant": "Techniques",
@@ -23430,6 +23518,29 @@
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "trend": "up",
       "trend_delta": 45
+    },
+    {
+      "id": "github:travisvn/awesome-claude-skills",
+      "name": "awesome-claude-skills",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "source": "GitHub",
+      "discovered_by": "manual",
+      "url": "https://github.com/travisvn/awesome-claude-skills",
+      "canonical_url": "github.com/travisvn/awesome-claude-skills",
+      "company": null,
+      "stars": 0,
+      "momentum": 0,
+      "tags": [],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-06-30",
+      "last_seen": "2026-06-30",
+      "also_seen": [],
+      "stars_history": {},
+      "description": "Curated collection of Claude Skills, resources, and tools for customizing Claude AI workflows",
+      "trend": "none",
+      "trend_delta": 0
     },
     {
       "id": "github:heilcheng/awesome-agent-skills",
@@ -24339,7 +24450,7 @@
       "url": "https://github.com/commaai/openpilot",
       "canonical_url": "github.com/commaai/openpilot",
       "company": null,
-      "stars": 359,
+      "stars": 715,
       "momentum": 8,
       "tags": [
         "python"
@@ -24347,18 +24458,19 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "also_seen": [],
       "stars_history": {
         "2026-06-27": 80,
         "2026-06-28": 322,
         "2026-06-29": 465,
         "2026-06-30": 458,
-        "2026-12-17": 359
+        "2026-12-17": 359,
+        "2026-12-18": 715
       },
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "trend": "down",
-      "trend_delta": -99
+      "trend": "up",
+      "trend_delta": 257
     },
     {
       "id": "github:grafana/grafana",
@@ -24945,7 +25057,7 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "canonical_url": "github.com/shanraisshan/claude-code-best-practice",
       "company": null,
-      "stars": 1270,
+      "stars": 1179,
       "momentum": 34,
       "tags": [
         "html"
@@ -24953,18 +25065,19 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-24",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "also_seen": [],
       "stars_history": {
         "2026-06-24": 344,
         "2026-06-25": 450,
         "2026-06-26": 287,
         "2026-12-16": 899,
-        "2026-12-17": 1270
+        "2026-12-17": 1270,
+        "2026-12-18": 1179
       },
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "trend": "up",
-      "trend_delta": 983
+      "trend_delta": 892
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -25911,7 +26024,7 @@
       "url": "https://github.com/mattpocock/skills",
       "canonical_url": "github.com/mattpocock/skills",
       "company": null,
-      "stars": 1341,
+      "stars": 1242,
       "momentum": 100,
       "tags": [
         "shell"
@@ -25919,7 +26032,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-17",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "also_seen": [],
       "stars_history": {
         "2026-06-17": 1849,
@@ -25969,11 +26082,12 @@
         "2026-11-10": 1223,
         "2026-12-05": 1117,
         "2026-12-16": 1313,
-        "2026-12-17": 1341
+        "2026-12-17": 1341,
+        "2026-12-18": 1242
       },
       "description": "Skills for Real Engineers. Straight from my .claude directory.",
       "trend": "up",
-      "trend_delta": 224
+      "trend_delta": 125
     },
     {
       "id": "github:alexzhang13/rlm",
@@ -28291,7 +28405,7 @@
       "url": "https://github.com/obra/superpowers",
       "canonical_url": "github.com/obra/superpowers",
       "company": null,
-      "stars": 576,
+      "stars": 715,
       "momentum": 100,
       "tags": [
         "shell"
@@ -28299,7 +28413,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-06",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "also_seen": [],
       "stars_history": {
         "2026-06-06": 1008,
@@ -28366,11 +28480,12 @@
         "2026-12-03": 973,
         "2026-12-04": 904,
         "2026-12-16": 588,
-        "2026-12-17": 576
+        "2026-12-17": 576,
+        "2026-12-18": 715
       },
       "description": "An agentic skills framework & software development methodology that works.",
       "trend": "down",
-      "trend_delta": -328
+      "trend_delta": -189
     },
     {
       "id": "github:openai/plugins",
@@ -28382,7 +28497,7 @@
       "url": "https://github.com/openai/plugins",
       "canonical_url": "github.com/openai/plugins",
       "company": "OpenAI",
-      "stars": 1238,
+      "stars": 1117,
       "momentum": 4,
       "tags": [
         "javascript"
@@ -28390,7 +28505,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-06",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "also_seen": [],
       "stars_history": {
         "2026-06-06": 215,
@@ -28402,11 +28517,12 @@
         "2026-09-09": 105,
         "2026-09-10": 498,
         "2026-12-16": 621,
-        "2026-12-17": 1238
+        "2026-12-17": 1238,
+        "2026-12-18": 1117
       },
       "description": "OpenAI Plugins",
       "trend": "up",
-      "trend_delta": 740
+      "trend_delta": 619
     },
     {
       "id": "github:nginx/nginx",
@@ -29024,7 +29140,7 @@
       "url": "https://github.com/aquasecurity/trivy",
       "canonical_url": "github.com/aquasecurity/trivy",
       "company": null,
-      "stars": 366,
+      "stars": 320,
       "momentum": 2,
       "tags": [
         "go"
@@ -29032,7 +29148,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-03",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "also_seen": [],
       "stars_history": {
         "2026-06-03": 24,
@@ -29041,11 +29157,12 @@
         "2026-06-06": 159,
         "2026-06-07": 159,
         "2026-12-16": 77,
-        "2026-12-17": 366
+        "2026-12-17": 366,
+        "2026-12-18": 320
       },
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "trend": "up",
-      "trend_delta": 207
+      "trend_delta": 161
     },
     {
       "id": "github:supermemoryai/supermemory",
