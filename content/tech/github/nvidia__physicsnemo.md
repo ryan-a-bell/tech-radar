@@ -8,15 +8,15 @@ discovered_by: scraper
 url: https://github.com/NVIDIA/physicsnemo
 canonical_url: github.com/nvidia/physicsnemo
 company: NVIDIA
-stars: 37
+stars: 305
 momentum: 3
 tags: ["python"]
 topics: []
 archived_at: null
 first_seen: 2026-12-18
-last_seen: 2026-12-18
+last_seen: 2026-12-19
 also_seen: []
-stars_history: {"2026-12-18": 37}
+stars_history: {"2026-12-18": 37, "2026-12-19": 305}
 ---
 
 PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
