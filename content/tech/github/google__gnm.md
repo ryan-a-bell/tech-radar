@@ -8,15 +8,15 @@ discovered_by: scraper
 url: https://github.com/google/GNM
 canonical_url: github.com/google/gnm
 company: Google
-stars: 329
+stars: 1241
 momentum: 32
 tags: ["python"]
 topics: []
 archived_at: null
 first_seen: 2026-12-19
-last_seen: 2026-12-19
+last_seen: 2026-12-20
 also_seen: []
-stars_history: {"2026-12-19": 329}
+stars_history: {"2026-12-19": 329, "2026-12-20": 1241}
 ---
 
 An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
