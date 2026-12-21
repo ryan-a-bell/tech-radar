@@ -1,7 +1,142 @@
 {
-  "generated": "2026-12-20",
-  "count": 1052,
+  "generated": "2026-12-21",
+  "count": 1057,
   "items": [
+    {
+      "id": "github:HuskerMinion/techo5",
+      "name": "techo5",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "canonical_url": "github.com/huskerminion/techo5",
+      "company": null,
+      "stars": 158,
+      "momentum": 15,
+      "tags": [
+        "go"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-21": 158
+      },
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:NVIDIA/garak",
+      "name": "garak",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/NVIDIA/garak",
+      "canonical_url": "github.com/nvidia/garak",
+      "company": "NVIDIA",
+      "stars": 647,
+      "momentum": 64,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-21": 647
+      },
+      "description": "the LLM vulnerability scanner",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:MengTo/Skills",
+      "name": "Skills",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/MengTo/Skills",
+      "canonical_url": "github.com/mengto/skills",
+      "company": null,
+      "stars": 462,
+      "momentum": 46,
+      "tags": [
+        "html"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-21": 462
+      },
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:openhackai/OpenHack",
+      "name": "OpenHack",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/openhackai/OpenHack",
+      "canonical_url": "github.com/openhackai/openhack",
+      "company": null,
+      "stars": 1189,
+      "momentum": 100,
+      "tags": [
+        "typescript"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-21": 1189
+      },
+      "description": "The #1 Open Source Pentest Harness",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:deepseek-ai/3FS",
+      "name": "3FS",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "canonical_url": "github.com/deepseek-ai/3fs",
+      "company": null,
+      "stars": 86,
+      "momentum": 8,
+      "tags": [
+        "c++"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-21": 86
+      },
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:seemoo-lab/openhaystack",
       "name": "openhaystack",
@@ -40,7 +175,7 @@
       "url": "https://github.com/HiveForensics-AI/knolo-core",
       "canonical_url": "github.com/hiveforensics-ai/knolo-core",
       "company": null,
-      "stars": 326,
+      "stars": 471,
       "momentum": 1,
       "tags": [
         "javascript"
@@ -48,15 +183,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "also_seen": [],
       "stars_history": {
         "2026-12-19": 12,
-        "2026-12-20": 326
+        "2026-12-20": 326,
+        "2026-12-21": 471
       },
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "trend": "up",
-      "trend_delta": 314
+      "trend_delta": 459
     },
     {
       "id": "github:0x4m4/hexstrike-ai",
@@ -96,7 +232,7 @@
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "canonical_url": "github.com/sickn33/agentic-awesome-skills",
       "company": null,
-      "stars": 613,
+      "stars": 752,
       "momentum": 8,
       "tags": [
         "python"
@@ -104,15 +240,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "also_seen": [],
       "stars_history": {
         "2026-12-19": 83,
-        "2026-12-20": 613
+        "2026-12-20": 613,
+        "2026-12-21": 752
       },
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "trend": "up",
-      "trend_delta": 530
+      "trend_delta": 669
     },
     {
       "id": "github:google/GNM",
@@ -124,7 +261,7 @@
       "url": "https://github.com/google/GNM",
       "canonical_url": "github.com/google/gnm",
       "company": "Google",
-      "stars": 1241,
+      "stars": 1826,
       "momentum": 32,
       "tags": [
         "python"
@@ -132,15 +269,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "also_seen": [],
       "stars_history": {
         "2026-12-19": 329,
-        "2026-12-20": 1241
+        "2026-12-20": 1241,
+        "2026-12-21": 1826
       },
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "trend": "up",
-      "trend_delta": 912
+      "trend_delta": 1497
     },
     {
       "id": "github:unitycatalog/unitycatalog",
@@ -208,7 +346,7 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "canonical_url": "github.com/leonxlnx/cinetic",
       "company": null,
-      "stars": 1368,
+      "stars": 1919,
       "momentum": 81,
       "tags": [
         "typescript"
@@ -216,16 +354,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "also_seen": [],
       "stars_history": {
         "2026-12-18": 812,
         "2026-12-19": 1319,
-        "2026-12-20": 1368
+        "2026-12-20": 1368,
+        "2026-12-21": 1919
       },
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "trend": "up",
-      "trend_delta": 556
+      "trend_delta": 1107
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -237,7 +376,7 @@
       "url": "https://github.com/fastrepl/anarlog",
       "canonical_url": "github.com/fastrepl/anarlog",
       "company": null,
-      "stars": 532,
+      "stars": 791,
       "momentum": 1,
       "tags": [
         "rust"
@@ -245,16 +384,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "also_seen": [],
       "stars_history": {
         "2026-12-18": 16,
         "2026-12-19": 598,
-        "2026-12-20": 532
+        "2026-12-20": 532,
+        "2026-12-21": 791
       },
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "trend": "up",
-      "trend_delta": 516
+      "trend_delta": 775
     },
     {
       "id": "manual:bytebase",
@@ -4019,7 +4159,7 @@
       "url": "https://github.com/scenario-labs/skills",
       "canonical_url": "github.com/scenario-labs/skills",
       "company": null,
-      "stars": 674,
+      "stars": 102,
       "momentum": 22,
       "tags": [
         "python"
@@ -4027,15 +4167,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-11-05",
+      "last_seen": "2026-12-21",
       "also_seen": [],
       "stars_history": {
         "2026-11-04": 224,
-        "2026-11-05": 674
+        "2026-11-05": 674,
+        "2026-12-21": 102
       },
       "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
-      "trend": "up",
-      "trend_delta": 450
+      "trend": "down",
+      "trend_delta": -572
     },
     {
       "id": "github:The-PR-Agent/pr-agent",
@@ -10463,7 +10604,7 @@
       "url": "https://github.com/debpalash/VoiceStudio",
       "canonical_url": "github.com/debpalash/voicestudio",
       "company": null,
-      "stars": 756,
+      "stars": 1738,
       "momentum": 83,
       "tags": [
         "python"
@@ -10471,7 +10612,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-21",
       "also_seen": [],
       "stars_history": {
         "2026-09-03": 832,
@@ -10491,11 +10632,12 @@
         "2026-10-17": 2301,
         "2026-10-18": 2125,
         "2026-10-26": 2292,
-        "2026-12-06": 756
+        "2026-12-06": 756,
+        "2026-12-21": 1738
       },
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "trend": "down",
-      "trend_delta": -1536
+      "trend": "up",
+      "trend_delta": 982
     },
     {
       "id": "github:zyronon/TypeWords",
@@ -22655,34 +22797,6 @@
       "trend_delta": 0
     },
     {
-      "id": "github:openai/skills",
-      "name": "skills",
-      "quadrant": "Tools",
-      "ring": "Assess",
-      "source": "GitHub",
-      "discovered_by": "manual",
-      "url": "https://github.com/openai/skills",
-      "canonical_url": "github.com/openai/skills",
-      "company": "OpenAI",
-      "stars": 185,
-      "momentum": 0,
-      "tags": [],
-      "topics": [],
-      "archived_at": null,
-      "first_seen": "2026-06-30",
-      "last_seen": "2026-12-14",
-      "also_seen": [],
-      "stars_history": {
-        "2026-09-07": 46,
-        "2026-09-08": 351,
-        "2026-09-09": 490,
-        "2026-12-14": 185
-      },
-      "description": "Skills Catalog for Codex",
-      "trend": "down",
-      "trend_delta": -305
-    },
-    {
       "id": "github:anthropics/skills",
       "name": "skills",
       "quadrant": "Tools",
@@ -22715,6 +22829,34 @@
       "description": "Public repository for Agent Skills",
       "trend": "up",
       "trend_delta": 1389
+    },
+    {
+      "id": "github:openai/skills",
+      "name": "skills",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "source": "GitHub",
+      "discovered_by": "manual",
+      "url": "https://github.com/openai/skills",
+      "canonical_url": "github.com/openai/skills",
+      "company": "OpenAI",
+      "stars": 185,
+      "momentum": 0,
+      "tags": [],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-06-30",
+      "last_seen": "2026-12-14",
+      "also_seen": [],
+      "stars_history": {
+        "2026-09-07": 46,
+        "2026-09-08": 351,
+        "2026-09-09": 490,
+        "2026-12-14": 185
+      },
+      "description": "Skills Catalog for Codex",
+      "trend": "down",
+      "trend_delta": -305
     },
     {
       "id": "github:ruvnet/ruflo",
@@ -23641,29 +23783,6 @@
       "trend_delta": 0
     },
     {
-      "id": "github:travisvn/awesome-claude-skills",
-      "name": "awesome-claude-skills",
-      "quadrant": "Techniques",
-      "ring": "Assess",
-      "source": "GitHub",
-      "discovered_by": "manual",
-      "url": "https://github.com/travisvn/awesome-claude-skills",
-      "canonical_url": "github.com/travisvn/awesome-claude-skills",
-      "company": null,
-      "stars": 0,
-      "momentum": 0,
-      "tags": [],
-      "topics": [],
-      "archived_at": null,
-      "first_seen": "2026-06-30",
-      "last_seen": "2026-06-30",
-      "also_seen": [],
-      "stars_history": {},
-      "description": "Curated collection of Claude Skills, resources, and tools for customizing Claude AI workflows",
-      "trend": "none",
-      "trend_delta": 0
-    },
-    {
       "id": "github:ComposioHQ/awesome-claude-skills",
       "name": "awesome-claude-skills",
       "quadrant": "Techniques",
@@ -23693,6 +23812,29 @@
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "trend": "up",
       "trend_delta": 45
+    },
+    {
+      "id": "github:travisvn/awesome-claude-skills",
+      "name": "awesome-claude-skills",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "source": "GitHub",
+      "discovered_by": "manual",
+      "url": "https://github.com/travisvn/awesome-claude-skills",
+      "canonical_url": "github.com/travisvn/awesome-claude-skills",
+      "company": null,
+      "stars": 0,
+      "momentum": 0,
+      "tags": [],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-06-30",
+      "last_seen": "2026-06-30",
+      "also_seen": [],
+      "stars_history": {},
+      "description": "Curated collection of Claude Skills, resources, and tools for customizing Claude AI workflows",
+      "trend": "none",
+      "trend_delta": 0
     },
     {
       "id": "github:heilcheng/awesome-agent-skills",
@@ -25578,7 +25720,7 @@
       "url": "https://github.com/1jehuang/jcode",
       "canonical_url": "github.com/1jehuang/jcode",
       "company": null,
-      "stars": 527,
+      "stars": 454,
       "momentum": 8,
       "tags": [
         "rust"
@@ -25586,7 +25728,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-21",
-      "last_seen": "2026-08-01",
+      "last_seen": "2026-12-21",
       "also_seen": [],
       "stars_history": {
         "2026-06-21": 87,
@@ -25594,11 +25736,12 @@
         "2026-07-21": 568,
         "2026-07-22": 843,
         "2026-07-30": 640,
-        "2026-08-01": 527
+        "2026-08-01": 527,
+        "2026-12-21": 454
       },
       "description": "Coding Agent Harness",
       "trend": "down",
-      "trend_delta": -316
+      "trend_delta": -73
     },
     {
       "id": "github:bytedance/deer-flow",
@@ -25642,7 +25785,7 @@
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "canonical_url": "github.com/zhulinsen/daily_stock_analysis",
       "company": null,
-      "stars": 867,
+      "stars": 110,
       "momentum": 51,
       "tags": [
         "python"
@@ -25650,7 +25793,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-21",
-      "last_seen": "2026-11-14",
+      "last_seen": "2026-12-21",
       "also_seen": [],
       "stars_history": {
         "2026-06-21": 519,
@@ -25663,11 +25806,12 @@
         "2026-11-09": 505,
         "2026-11-11": 960,
         "2026-11-13": 272,
-        "2026-11-14": 867
+        "2026-11-14": 867,
+        "2026-12-21": 110
       },
       "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "trend": "up",
-      "trend_delta": 624
+      "trend": "down",
+      "trend_delta": -757
     },
     {
       "id": "github:topoteretes/cognee",
@@ -29739,7 +29883,7 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "canonical_url": "github.com/hkuds/vibe-trading",
       "company": null,
-      "stars": 660,
+      "stars": 302,
       "momentum": 19,
       "tags": [
         "python"
@@ -29747,7 +29891,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-03",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "also_seen": [],
       "stars_history": {
         "2026-06-03": 197,
@@ -29762,11 +29906,12 @@
         "2026-07-15": 1256,
         "2026-07-16": 915,
         "2026-12-19": 62,
-        "2026-12-20": 660
+        "2026-12-20": 660,
+        "2026-12-21": 302
       },
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "trend": "down",
-      "trend_delta": -255
+      "trend_delta": -613
     },
     {
       "id": "github:D4Vinci/Scrapling",
@@ -29838,7 +29983,7 @@
       "url": "https://github.com/affaan-m/ECC",
       "canonical_url": "github.com/affaan-m/ecc",
       "company": null,
-      "stars": 1109,
+      "stars": 630,
       "momentum": 100,
       "tags": [
         "javascript"
@@ -29846,7 +29991,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-03",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-21",
       "also_seen": [],
       "stars_history": {
         "2026-06-03": 2141,
@@ -29883,11 +30028,12 @@
         "2026-10-26": 853,
         "2026-10-27": 896,
         "2026-11-17": 902,
-        "2026-11-18": 1109
+        "2026-11-18": 1109,
+        "2026-12-21": 630
       },
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "trend": "up",
-      "trend_delta": 213
+      "trend": "down",
+      "trend_delta": -479
     }
   ]
 }
