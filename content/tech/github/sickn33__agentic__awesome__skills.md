@@ -8,15 +8,15 @@ discovered_by: scraper
 url: https://github.com/sickn33/agentic-awesome-skills
 canonical_url: github.com/sickn33/agentic-awesome-skills
 company: null
-stars: 752
+stars: 826
 momentum: 8
 tags: ["python"]
 topics: []
 archived_at: null
 first_seen: 2026-12-19
-last_seen: 2026-12-21
+last_seen: 2026-12-22
 also_seen: []
-stars_history: {"2026-12-19": 83, "2026-12-20": 613, "2026-12-21": 752}
+stars_history: {"2026-12-19": 83, "2026-12-20": 613, "2026-12-21": 752, "2026-12-22": 826}
 ---
 
 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.

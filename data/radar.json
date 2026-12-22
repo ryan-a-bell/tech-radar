@@ -1,7 +1,169 @@
 {
-  "generated": "2026-12-21",
-  "count": 1057,
+  "generated": "2026-12-22",
+  "count": 1063,
   "items": [
+    {
+      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "ui-ux-pro-max-skill",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "canonical_url": "github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "company": null,
+      "stars": 415,
+      "momentum": 41,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-22": 415
+      },
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:Jakubantalik/transitions.dev",
+      "name": "transitions.dev",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "canonical_url": "github.com/jakubantalik/transitions.dev",
+      "company": null,
+      "stars": 110,
+      "momentum": 11,
+      "tags": [
+        "html"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-22": 110
+      },
+      "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:kalil0321/reverse-api-engineer",
+      "name": "reverse-api-engineer",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "canonical_url": "github.com/kalil0321/reverse-api-engineer",
+      "company": null,
+      "stars": 341,
+      "momentum": 34,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-22": 341
+      },
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:twbs/bootstrap",
+      "name": "bootstrap",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/twbs/bootstrap",
+      "canonical_url": "github.com/twbs/bootstrap",
+      "company": null,
+      "stars": 16,
+      "momentum": 1,
+      "tags": [
+        "javascript"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-22": 16
+      },
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:NVIDIA/NOCA",
+      "name": "NOCA",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "canonical_url": "github.com/nvidia/noca",
+      "company": "NVIDIA",
+      "stars": 3282,
+      "momentum": 100,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-22": 3282
+      },
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:hacksider/Deep-Live-Cam",
+      "name": "Deep-Live-Cam",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "canonical_url": "github.com/hacksider/deep-live-cam",
+      "company": null,
+      "stars": 412,
+      "momentum": 41,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-22": 412
+      },
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:HuskerMinion/techo5",
       "name": "techo5",
@@ -39,7 +201,7 @@
       "url": "https://github.com/NVIDIA/garak",
       "canonical_url": "github.com/nvidia/garak",
       "company": "NVIDIA",
-      "stars": 647,
+      "stars": 1024,
       "momentum": 64,
       "tags": [
         "python"
@@ -47,14 +209,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "also_seen": [],
       "stars_history": {
-        "2026-12-21": 647
+        "2026-12-21": 647,
+        "2026-12-22": 1024
       },
       "description": "the LLM vulnerability scanner",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 377
     },
     {
       "id": "github:MengTo/Skills",
@@ -66,7 +229,7 @@
       "url": "https://github.com/MengTo/Skills",
       "canonical_url": "github.com/mengto/skills",
       "company": null,
-      "stars": 462,
+      "stars": 918,
       "momentum": 46,
       "tags": [
         "html"
@@ -74,14 +237,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "also_seen": [],
       "stars_history": {
-        "2026-12-21": 462
+        "2026-12-21": 462,
+        "2026-12-22": 918
       },
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 456
     },
     {
       "id": "github:openhackai/OpenHack",
@@ -93,7 +257,7 @@
       "url": "https://github.com/openhackai/OpenHack",
       "canonical_url": "github.com/openhackai/openhack",
       "company": null,
-      "stars": 1189,
+      "stars": 1088,
       "momentum": 100,
       "tags": [
         "typescript"
@@ -101,14 +265,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "also_seen": [],
       "stars_history": {
-        "2026-12-21": 1189
+        "2026-12-21": 1189,
+        "2026-12-22": 1088
       },
       "description": "The #1 Open Source Pentest Harness",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "down",
+      "trend_delta": -101
     },
     {
       "id": "github:deepseek-ai/3FS",
@@ -120,7 +285,7 @@
       "url": "https://github.com/deepseek-ai/3FS",
       "canonical_url": "github.com/deepseek-ai/3fs",
       "company": null,
-      "stars": 86,
+      "stars": 568,
       "momentum": 8,
       "tags": [
         "c++"
@@ -128,14 +293,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "also_seen": [],
       "stars_history": {
-        "2026-12-21": 86
+        "2026-12-21": 86,
+        "2026-12-22": 568
       },
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 482
     },
     {
       "id": "github:seemoo-lab/openhaystack",
@@ -232,7 +398,7 @@
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "canonical_url": "github.com/sickn33/agentic-awesome-skills",
       "company": null,
-      "stars": 752,
+      "stars": 826,
       "momentum": 8,
       "tags": [
         "python"
@@ -240,16 +406,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "also_seen": [],
       "stars_history": {
         "2026-12-19": 83,
         "2026-12-20": 613,
-        "2026-12-21": 752
+        "2026-12-21": 752,
+        "2026-12-22": 826
       },
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "trend": "up",
-      "trend_delta": 669
+      "trend_delta": 743
     },
     {
       "id": "github:google/GNM",
@@ -261,7 +428,7 @@
       "url": "https://github.com/google/GNM",
       "canonical_url": "github.com/google/gnm",
       "company": "Google",
-      "stars": 1826,
+      "stars": 2300,
       "momentum": 32,
       "tags": [
         "python"
@@ -269,16 +436,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "also_seen": [],
       "stars_history": {
         "2026-12-19": 329,
         "2026-12-20": 1241,
-        "2026-12-21": 1826
+        "2026-12-21": 1826,
+        "2026-12-22": 2300
       },
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "trend": "up",
-      "trend_delta": 1497
+      "trend_delta": 1971
     },
     {
       "id": "github:unitycatalog/unitycatalog",
@@ -346,7 +514,7 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "canonical_url": "github.com/leonxlnx/cinetic",
       "company": null,
-      "stars": 1919,
+      "stars": 1932,
       "momentum": 81,
       "tags": [
         "typescript"
@@ -354,17 +522,18 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "also_seen": [],
       "stars_history": {
         "2026-12-18": 812,
         "2026-12-19": 1319,
         "2026-12-20": 1368,
-        "2026-12-21": 1919
+        "2026-12-21": 1919,
+        "2026-12-22": 1932
       },
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "trend": "up",
-      "trend_delta": 1107
+      "trend_delta": 1120
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -376,7 +545,7 @@
       "url": "https://github.com/fastrepl/anarlog",
       "canonical_url": "github.com/fastrepl/anarlog",
       "company": null,
-      "stars": 791,
+      "stars": 803,
       "momentum": 1,
       "tags": [
         "rust"
@@ -384,17 +553,18 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "also_seen": [],
       "stars_history": {
         "2026-12-18": 16,
         "2026-12-19": 598,
         "2026-12-20": 532,
-        "2026-12-21": 791
+        "2026-12-21": 791,
+        "2026-12-22": 803
       },
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "trend": "up",
-      "trend_delta": 775
+      "trend_delta": 787
     },
     {
       "id": "manual:bytebase",
@@ -5360,8 +5530,14 @@
       ],
       "archived_at": null,
       "first_seen": "2026-10-25",
-      "last_seen": "2026-10-25",
-      "also_seen": [],
+      "last_seen": "2026-12-22",
+      "also_seen": [
+        {
+          "source": "GitHub",
+          "url": "https://github.com/google-research/harness2",
+          "seen": "2026-12-22"
+        }
+      ],
       "stars_history": {},
       "description": "Google Research framework that recursively improves an AI agent's harness (system prompt, guardrails, memory, tool guidance, subagents, skills, scripts, plugins) with model weights held fixed, via task-level refinement and a persistent improvement harness that carries lessons across tasks. Runs on OpenCode or Codex executors with JobBench, LAB and WorkBuddy-Bench benchmarks; relevant to agent/skill self-improvement.",
       "trend": "none",
@@ -9105,7 +9281,7 @@
       "url": "https://github.com/earendil-works/pi",
       "canonical_url": "github.com/earendil-works/pi",
       "company": null,
-      "stars": 400,
+      "stars": 310,
       "momentum": 45,
       "tags": [
         "typescript"
@@ -9113,16 +9289,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-09-16",
-      "last_seen": "2026-10-04",
+      "last_seen": "2026-12-22",
       "also_seen": [],
       "stars_history": {
         "2026-09-16": 458,
         "2026-10-01": 294,
-        "2026-10-04": 400
+        "2026-10-04": 400,
+        "2026-12-22": 310
       },
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "trend": "down",
-      "trend_delta": -58
+      "trend_delta": -90
     },
     {
       "id": "github:danny-avila/LibreChat",
@@ -15908,7 +16085,7 @@
       "url": "https://github.com/alibaba/open-code-review",
       "canonical_url": "github.com/alibaba/open-code-review",
       "company": null,
-      "stars": 764,
+      "stars": 55,
       "momentum": 18,
       "tags": [
         "go"
@@ -15916,7 +16093,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-11-17",
+      "last_seen": "2026-12-22",
       "also_seen": [],
       "stars_history": {
         "2026-07-24": 180,
@@ -15936,11 +16113,12 @@
         "2026-11-14": 897,
         "2026-11-15": 688,
         "2026-11-16": 946,
-        "2026-11-17": 764
+        "2026-11-17": 764,
+        "2026-12-22": 55
       },
       "description": "Open-source & free \u2014 Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in fine-tuned ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "trend": "up",
-      "trend_delta": 441
+      "trend": "down",
+      "trend_delta": -709
     },
     {
       "id": "github:jellyfin/jellyfin",
@@ -25720,7 +25898,7 @@
       "url": "https://github.com/1jehuang/jcode",
       "canonical_url": "github.com/1jehuang/jcode",
       "company": null,
-      "stars": 454,
+      "stars": 336,
       "momentum": 8,
       "tags": [
         "rust"
@@ -25728,7 +25906,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "also_seen": [],
       "stars_history": {
         "2026-06-21": 87,
@@ -25737,11 +25915,12 @@
         "2026-07-22": 843,
         "2026-07-30": 640,
         "2026-08-01": 527,
-        "2026-12-21": 454
+        "2026-12-21": 454,
+        "2026-12-22": 336
       },
       "description": "Coding Agent Harness",
       "trend": "down",
-      "trend_delta": -73
+      "trend_delta": -191
     },
     {
       "id": "github:bytedance/deer-flow",
@@ -28173,7 +28352,7 @@
       "url": "https://github.com/google/skills",
       "canonical_url": "github.com/google/skills",
       "company": "Google",
-      "stars": 449,
+      "stars": 109,
       "momentum": 48,
       "tags": [
         "python"
@@ -28181,7 +28360,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-08",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-12-22",
       "also_seen": [],
       "stars_history": {
         "2026-06-08": 481,
@@ -28195,11 +28374,12 @@
         "2026-10-03": 39,
         "2026-11-05": 199,
         "2026-11-06": 532,
-        "2026-11-07": 449
+        "2026-11-07": 449,
+        "2026-12-22": 109
       },
       "description": "Agent Skills for Google products and technologies",
-      "trend": "up",
-      "trend_delta": 410
+      "trend": "down",
+      "trend_delta": -340
     },
     {
       "id": "github:phuryn/pm-skills",
@@ -28646,7 +28826,7 @@
       "url": "https://github.com/vitejs/vite",
       "canonical_url": "github.com/vitejs/vite",
       "company": null,
-      "stars": 25,
+      "stars": 32,
       "momentum": 7,
       "tags": [
         "typescript"
@@ -28654,15 +28834,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-06",
-      "last_seen": "2026-06-07",
+      "last_seen": "2026-12-22",
       "also_seen": [],
       "stars_history": {
         "2026-06-06": 71,
-        "2026-06-07": 25
+        "2026-06-07": 25,
+        "2026-12-22": 32
       },
       "description": "Next generation frontend tooling. It's fast!",
-      "trend": "down",
-      "trend_delta": -46
+      "trend": "up",
+      "trend_delta": 7
     },
     {
       "id": "github:sveltejs/svelte",
@@ -29883,7 +30064,7 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "canonical_url": "github.com/hkuds/vibe-trading",
       "company": null,
-      "stars": 302,
+      "stars": 829,
       "momentum": 19,
       "tags": [
         "python"
@@ -29891,7 +30072,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "also_seen": [],
       "stars_history": {
         "2026-06-03": 197,
@@ -29907,11 +30088,12 @@
         "2026-07-16": 915,
         "2026-12-19": 62,
         "2026-12-20": 660,
-        "2026-12-21": 302
+        "2026-12-21": 302,
+        "2026-12-22": 829
       },
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "trend": "down",
-      "trend_delta": -613
+      "trend_delta": -86
     },
     {
       "id": "github:D4Vinci/Scrapling",
