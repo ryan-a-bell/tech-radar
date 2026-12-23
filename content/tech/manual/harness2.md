@@ -14,7 +14,7 @@ tags: []
 topics: ["AI", "Agents", "Skills", "Prompts"]
 archived_at: null
 first_seen: 2026-10-25
-last_seen: 2026-12-22
+last_seen: 2026-12-23
 also_seen: [{"source": "GitHub", "url": "https://github.com/google-research/harness2", "seen": "2026-12-22"}]
 stars_history: {}
 ---

@@ -8,15 +8,15 @@ discovered_by: scraper
 url: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 canonical_url: github.com/nextlevelbuilder/ui-ux-pro-max-skill
 company: null
-stars: 415
+stars: 1255
 momentum: 41
 tags: ["python"]
 topics: []
 archived_at: null
 first_seen: 2026-12-22
-last_seen: 2026-12-22
+last_seen: 2026-12-23
 also_seen: []
-stars_history: {"2026-12-22": 415}
+stars_history: {"2026-12-22": 415, "2026-12-23": 1255}
 ---
 
 An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
