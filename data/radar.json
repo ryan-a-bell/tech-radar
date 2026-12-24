@@ -1,7 +1,115 @@
 {
-  "generated": "2026-12-23",
-  "count": 1063,
+  "generated": "2026-12-24",
+  "count": 1067,
   "items": [
+    {
+      "id": "github:anthropics/sandbox-runtime",
+      "name": "sandbox-runtime",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "canonical_url": "github.com/anthropics/sandbox-runtime",
+      "company": "Anthropic",
+      "stars": 429,
+      "momentum": 42,
+      "tags": [
+        "typescript"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-24": 429
+      },
+      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:pydantic/monty",
+      "name": "monty",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/pydantic/monty",
+      "canonical_url": "github.com/pydantic/monty",
+      "company": null,
+      "stars": 124,
+      "momentum": 12,
+      "tags": [
+        "rust"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-24": 124
+      },
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:google-gemini/demolab",
+      "name": "demolab",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/google-gemini/demolab",
+      "canonical_url": "github.com/google-gemini/demolab",
+      "company": null,
+      "stars": 550,
+      "momentum": 55,
+      "tags": [
+        "javascript"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-24": 550
+      },
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:x119/OpenIHU",
+      "name": "OpenIHU",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/x119/OpenIHU",
+      "canonical_url": "github.com/x119/openihu",
+      "company": null,
+      "stars": 37,
+      "momentum": 3,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-24": 37
+      },
+      "description": "Take control of your Volvo.",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
       "name": "ui-ux-pro-max-skill",
@@ -12,7 +120,7 @@
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "canonical_url": "github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "company": null,
-      "stars": 1255,
+      "stars": 1267,
       "momentum": 41,
       "tags": [
         "python"
@@ -20,15 +128,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "also_seen": [],
       "stars_history": {
         "2026-12-22": 415,
-        "2026-12-23": 1255
+        "2026-12-23": 1255,
+        "2026-12-24": 1267
       },
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "trend": "up",
-      "trend_delta": 840
+      "trend_delta": 852
     },
     {
       "id": "github:Jakubantalik/transitions.dev",
@@ -68,7 +177,7 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "canonical_url": "github.com/kalil0321/reverse-api-engineer",
       "company": null,
-      "stars": 341,
+      "stars": 851,
       "momentum": 34,
       "tags": [
         "python"
@@ -76,14 +185,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
       "also_seen": [],
       "stars_history": {
-        "2026-12-22": 341
+        "2026-12-22": 341,
+        "2026-12-24": 851
       },
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 510
     },
     {
       "id": "github:twbs/bootstrap",
@@ -123,7 +233,7 @@
       "url": "https://github.com/NVIDIA/NOCA",
       "canonical_url": "github.com/nvidia/noca",
       "company": "NVIDIA",
-      "stars": 2976,
+      "stars": 1654,
       "momentum": 100,
       "tags": [
         "python"
@@ -131,15 +241,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "also_seen": [],
       "stars_history": {
         "2026-12-22": 3282,
-        "2026-12-23": 2976
+        "2026-12-23": 2976,
+        "2026-12-24": 1654
       },
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "trend": "down",
-      "trend_delta": -306
+      "trend_delta": -1628
     },
     {
       "id": "github:hacksider/Deep-Live-Cam",
@@ -151,7 +262,7 @@
       "url": "https://github.com/hacksider/Deep-Live-Cam",
       "canonical_url": "github.com/hacksider/deep-live-cam",
       "company": null,
-      "stars": 858,
+      "stars": 447,
       "momentum": 41,
       "tags": [
         "python"
@@ -159,15 +270,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "also_seen": [],
       "stars_history": {
         "2026-12-22": 412,
-        "2026-12-23": 858
+        "2026-12-23": 858,
+        "2026-12-24": 447
       },
       "description": "real time face swap and one-click video deepfake with only a single image",
       "trend": "up",
-      "trend_delta": 446
+      "trend_delta": 35
     },
     {
       "id": "github:HuskerMinion/techo5",
@@ -557,7 +669,7 @@
       "url": "https://github.com/fastrepl/anarlog",
       "canonical_url": "github.com/fastrepl/anarlog",
       "company": null,
-      "stars": 648,
+      "stars": 378,
       "momentum": 1,
       "tags": [
         "rust"
@@ -565,7 +677,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "also_seen": [],
       "stars_history": {
         "2026-12-18": 16,
@@ -573,11 +685,12 @@
         "2026-12-20": 532,
         "2026-12-21": 791,
         "2026-12-22": 803,
-        "2026-12-23": 648
+        "2026-12-23": 648,
+        "2026-12-24": 378
       },
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "trend": "up",
-      "trend_delta": 632
+      "trend_delta": 362
     },
     {
       "id": "manual:bytebase",
@@ -6861,7 +6974,7 @@
       "url": "https://github.com/BerriAI/litellm",
       "canonical_url": "github.com/berriai/litellm",
       "company": null,
-      "stars": 95,
+      "stars": 80,
       "momentum": 9,
       "tags": [
         "python"
@@ -6869,14 +6982,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-10-09",
-      "last_seen": "2026-10-09",
+      "last_seen": "2026-12-24",
       "also_seen": [],
       "stars_history": {
-        "2026-10-09": 95
+        "2026-10-09": 95,
+        "2026-12-24": 80
       },
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "down",
+      "trend_delta": -15
     },
     {
       "id": "github:twostraws/SwiftUI-Agent-Skill",
@@ -9294,7 +9408,7 @@
       "url": "https://github.com/earendil-works/pi",
       "canonical_url": "github.com/earendil-works/pi",
       "company": null,
-      "stars": 534,
+      "stars": 424,
       "momentum": 45,
       "tags": [
         "typescript"
@@ -9302,18 +9416,19 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-09-16",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "also_seen": [],
       "stars_history": {
         "2026-09-16": 458,
         "2026-10-01": 294,
         "2026-10-04": 400,
         "2026-12-22": 310,
-        "2026-12-23": 534
+        "2026-12-23": 534,
+        "2026-12-24": 424
       },
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "trend": "up",
-      "trend_delta": 134
+      "trend_delta": 24
     },
     {
       "id": "github:danny-avila/LibreChat",
@@ -10591,7 +10706,7 @@
       "url": "https://github.com/f/prompts.chat",
       "canonical_url": "github.com/f/prompts.chat",
       "company": null,
-      "stars": 168,
+      "stars": 146,
       "momentum": 16,
       "tags": [
         "html"
@@ -10599,14 +10714,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-09-04",
-      "last_seen": "2026-09-04",
+      "last_seen": "2026-12-24",
       "also_seen": [],
       "stars_history": {
-        "2026-09-04": 168
+        "2026-09-04": 168,
+        "2026-12-24": 146
       },
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source \u2014 self-host for your organization with complete privacy.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "down",
+      "trend_delta": -22
     },
     {
       "id": "github:magnitudedev/magnitude",
@@ -16099,7 +16215,7 @@
       "url": "https://github.com/alibaba/open-code-review",
       "canonical_url": "github.com/alibaba/open-code-review",
       "company": null,
-      "stars": 419,
+      "stars": 440,
       "momentum": 18,
       "tags": [
         "go"
@@ -16107,7 +16223,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "also_seen": [],
       "stars_history": {
         "2026-07-24": 180,
@@ -16129,11 +16245,12 @@
         "2026-11-16": 946,
         "2026-11-17": 764,
         "2026-12-22": 55,
-        "2026-12-23": 419
+        "2026-12-23": 419,
+        "2026-12-24": 440
       },
       "description": "Open-source & free \u2014 Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in fine-tuned ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "trend": "down",
-      "trend_delta": -345
+      "trend_delta": -324
     },
     {
       "id": "github:jellyfin/jellyfin",
@@ -18423,7 +18540,7 @@
       "url": "https://github.com/pingdotgg/t3code",
       "canonical_url": "github.com/pingdotgg/t3code",
       "company": null,
-      "stars": 3216,
+      "stars": 1050,
       "momentum": 7,
       "tags": [
         "typescript"
@@ -18431,7 +18548,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-13",
-      "last_seen": "2026-11-02",
+      "last_seen": "2026-12-24",
       "also_seen": [],
       "stars_history": {
         "2026-07-13": 75,
@@ -18443,11 +18560,12 @@
         "2026-10-30": 920,
         "2026-10-31": 1148,
         "2026-11-01": 3100,
-        "2026-11-02": 3216
+        "2026-11-02": 3216,
+        "2026-12-24": 1050
       },
       "description": "A typescript project trending on GitHub.",
-      "trend": "up",
-      "trend_delta": 2729
+      "trend": "down",
+      "trend_delta": -2166
     },
     {
       "id": "manual:github:super-productivity/super-productivity",
@@ -23027,13 +23145,13 @@
       "url": "https://github.com/anthropics/skills",
       "canonical_url": "github.com/anthropics/skills",
       "company": "Anthropic",
-      "stars": 1676,
+      "stars": 417,
       "momentum": 0,
       "tags": [],
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-30",
-      "last_seen": "2026-11-10",
+      "last_seen": "2026-12-24",
       "also_seen": [],
       "stars_history": {
         "2026-08-12": 485,
@@ -23045,11 +23163,12 @@
         "2026-10-30": 287,
         "2026-11-07": 386,
         "2026-11-09": 1052,
-        "2026-11-10": 1676
+        "2026-11-10": 1676,
+        "2026-12-24": 417
       },
       "description": "Public repository for Agent Skills",
-      "trend": "up",
-      "trend_delta": 1389
+      "trend": "down",
+      "trend_delta": -1259
     },
     {
       "id": "github:ruvnet/ruflo",
@@ -25089,7 +25208,7 @@
       "url": "https://github.com/stablyai/orca",
       "canonical_url": "github.com/stablyai/orca",
       "company": null,
-      "stars": 1565,
+      "stars": 3007,
       "momentum": 33,
       "tags": [
         "typescript"
@@ -25097,7 +25216,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-25",
-      "last_seen": "2026-10-21",
+      "last_seen": "2026-12-24",
       "also_seen": [],
       "stars_history": {
         "2026-06-25": 331,
@@ -25106,11 +25225,12 @@
         "2026-10-18": 830,
         "2026-10-19": 1591,
         "2026-10-20": 1590,
-        "2026-10-21": 1565
+        "2026-10-21": 1565,
+        "2026-12-24": 3007
       },
       "description": "Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subscription. Available on desktop and mobile.",
       "trend": "up",
-      "trend_delta": 330
+      "trend_delta": 1442
     },
     {
       "id": "github:every-app/open-seo",
@@ -28368,7 +28488,7 @@
       "url": "https://github.com/google/skills",
       "canonical_url": "github.com/google/skills",
       "company": "Google",
-      "stars": 430,
+      "stars": 265,
       "momentum": 48,
       "tags": [
         "python"
@@ -28376,7 +28496,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-08",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "also_seen": [],
       "stars_history": {
         "2026-06-08": 481,
@@ -28392,11 +28512,12 @@
         "2026-11-06": 532,
         "2026-11-07": 449,
         "2026-12-22": 109,
-        "2026-12-23": 430
+        "2026-12-23": 430,
+        "2026-12-24": 265
       },
       "description": "Agent Skills for Google products and technologies",
       "trend": "down",
-      "trend_delta": -19
+      "trend_delta": -184
     },
     {
       "id": "github:phuryn/pm-skills",
