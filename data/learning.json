@@ -99,6 +99,68 @@
       "blurb": "Mean reversion, momentum, and the unglamorous plumbing of actually running a strategy live."
     },
     {
+      "id": "algorithmic-trading-methods",
+      "type": "book",
+      "title": "Algorithmic Trading Methods",
+      "author": "Robert Kissell",
+      "year": 2020,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Quant",
+        "ML"
+      ],
+      "pages": 612,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Second edition of a reference on execution as much as strategy: market microstructure, transaction cost analysis, and market impact models, plus optimization and machine learning. Useful for putting realistic costs into a backtest."
+    },
+    {
+      "id": "all-about-asset-allocation",
+      "type": "book",
+      "title": "All About Asset Allocation",
+      "author": "Richard A. Ferri",
+      "year": 2010,
+      "status": "Discovered",
+      "topics": [
+        "Quant"
+      ],
+      "pages": 352,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Second edition of a plain guide to asset allocation for individual investors: building an allocation that fits your needs, knowing when to change it, and picking the funds and ETFs to fill it."
+    },
+    {
+      "id": "asset-management-a-systematic-approach-to-factor-investing",
+      "type": "book",
+      "title": "Asset Management: A Systematic Approach to Factor Investing",
+      "author": "Andrew Ang",
+      "year": 2014,
+      "status": "Discovered",
+      "topics": [
+        "Quant"
+      ],
+      "pages": 720,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Argues that asset class labels matter less than the overlapping factor risks underneath them. Runs from mean-variance investing through factor premiums to delegated management in mutual funds, hedge funds, and private equity."
+    },
+    {
       "id": "attention-is-all-you-need",
       "type": "article",
       "title": "Attention Is All You Need",
@@ -694,6 +756,26 @@
       "blurb": "Covers enterprise ML pipelines, distributed training, advanced MLflow, feature pipelines, retraining, monitoring, deployment, and rollout management."
     },
     {
+      "id": "day-trading-and-swing-trading-the-currency-market",
+      "type": "book",
+      "title": "Day Trading and Swing Trading the Currency Market",
+      "author": "Kathy Lien",
+      "year": 2015,
+      "status": "Discovered",
+      "topics": [
+        "Trading"
+      ],
+      "pages": 288,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Third edition of a standard forex text, covering both technical and fundamental strategies for short- to medium-term currency trades."
+    },
+    {
       "id": "ddia",
       "type": "book",
       "title": "Designing Data-Intensive Applications",
@@ -776,6 +858,27 @@
       "blurb": "A deep dive into discovery skills for software sales and presales teams, organized around seven levels of discovery mastery."
     },
     {
+      "id": "efficiently-inefficient",
+      "type": "book",
+      "title": "Efficiently Inefficient",
+      "author": "Lasse Heje Pedersen",
+      "year": 2015,
+      "status": "Discovered",
+      "topics": [
+        "Quant",
+        "Trading"
+      ],
+      "pages": 368,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "How hedge fund strategies in equities, macro, and arbitrage work, and why markets stay just inefficient enough to pay for them. Includes interviews with managers such as Cliff Asness, Jim Chanos, and George Soros."
+    },
+    {
       "id": "epat-algo-trading",
       "type": "certification",
       "title": "Executive Programme in Algorithmic Trading (EPAT)",
@@ -797,6 +900,69 @@
       "finished": null,
       "shelved": null,
       "blurb": "Six-month, live-instructor program covering Python, statistics, econometrics, market microstructure, machine learning, backtesting, and trading technology, capped with a final project."
+    },
+    {
+      "id": "evidence-based-technical-analysis",
+      "type": "book",
+      "title": "Evidence-Based Technical Analysis",
+      "author": "David Aronson",
+      "year": 2006,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Quant"
+      ],
+      "pages": 544,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Applies the scientific method and statistical inference to trading signals. The case study backtests 6,402 rules on the S&P 500 with data-mining bias corrected for, and none of them comes out statistically significant."
+    },
+    {
+      "id": "expected-returns-an-investor-s-guide-to-harvesting-market-re",
+      "type": "book",
+      "title": "Expected Returns: An Investor's Guide to Harvesting Market Rewards",
+      "author": "Antti Ilmanen",
+      "year": 2011,
+      "status": "Discovered",
+      "topics": [
+        "Quant",
+        "Trading"
+      ],
+      "pages": 592,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "A survey of where long-run returns come from, across asset classes, alternative betas, and tactical timing. Argues for harvesting several premiums at once to get a more balanced portfolio."
+    },
+    {
+      "id": "fortune-s-formula",
+      "type": "book",
+      "title": "Fortune's Formula",
+      "author": "William Poundstone",
+      "year": 2005,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Quant"
+      ],
+      "pages": 400,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "The story of the Kelly formula, from Claude Shannon and John Kelly at Bell Labs to Ed Thorp using it in Las Vegas and then at his hedge fund. The readable way into Kelly sizing, including why it stays controversial."
     },
     {
       "id": "frm",
@@ -1144,6 +1310,28 @@
       "blurb": "The classic systems-thinking essay ranking twelve places to intervene in a complex system, from tweaking parameters (weakest) up through feedback loops, information flows, rules, goals, and paradigms (strongest) \u2014 the framework swyx leans on in 'The Case for AI Systems Engineering'."
     },
     {
+      "id": "machine-trading",
+      "type": "book",
+      "title": "Machine Trading",
+      "author": "Ernest P. Chan",
+      "year": 2017,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Quant",
+        "ML"
+      ],
+      "pages": 272,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Chan's follow-up to Algorithmic Trading, moving on to factor models, time-series analysis, AI techniques, and options strategies. The AI chapter concentrates on methods that reduce overfitting."
+    },
+    {
       "id": "mastering-technical-sales-the-sales-engineer-s-handbook-4th-",
       "type": "book",
       "title": "Mastering Technical Sales: The Sales Engineer's Handbook (4th Edition)",
@@ -1184,6 +1372,26 @@
       "finished": null,
       "shelved": null,
       "blurb": "The official MLflow open-source project channel \u2014 tutorials, release walkthroughs, and talks straight from the maintainers. Queued to work through after the NeuralNine crash course."
+    },
+    {
+      "id": "modern-portfolio-theory-and-investment-analysis",
+      "type": "book",
+      "title": "Modern Portfolio Theory and Investment Analysis",
+      "author": "Edwin J. Elton, Martin J. Gruber, Stephen J. Brown & William N. Goetzmann",
+      "year": 2014,
+      "status": "Discovered",
+      "topics": [
+        "Quant"
+      ],
+      "pages": 752,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Ninth edition of the classic portfolio theory textbook: combining securities into portfolios, equilibrium models, security analysis, and evaluating the investment process."
     },
     {
       "id": "neuralnine-mlflow-crash-course",
@@ -1360,6 +1568,47 @@
       "blurb": "How PCA turns a set of correlated time series into uncorrelated components, cutting noise and surfacing the shared common factors that drive financial series \u2014 a preprocessing step before modeling."
     },
     {
+      "id": "pioneering-portfolio-management",
+      "type": "book",
+      "title": "Pioneering Portfolio Management",
+      "author": "David F. Swensen",
+      "year": 2009,
+      "status": "Discovered",
+      "topics": [
+        "Quant"
+      ],
+      "pages": 400,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Swensen's account of the investment process behind Yale's endowment, updated from the 2000 original. Covers spending goals, investment philosophy, asset allocation, and alternative asset classes."
+    },
+    {
+      "id": "portfolio-management-formulas",
+      "type": "book",
+      "title": "Portfolio Management Formulas",
+      "author": "Ralph Vince",
+      "year": 1990,
+      "status": "Discovered",
+      "topics": [
+        "Quant",
+        "Trading"
+      ],
+      "pages": 253,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "The book that brought optimal f to a wide audience. Covers the math of position sizing through optimal fixed fractional trading, risk of ruin, and sizing a whole portfolio of systems."
+    },
+    {
       "id": "prompt-engineering",
       "type": "book",
       "title": "Prompt Engineering for Generative AI",
@@ -1491,6 +1740,68 @@
       "blurb": "Self-paced courses covering LEAN, Python/C#, backtesting, universes, portfolio management, and the Algorithm Framework \u2014 completions generate QuantConnect certificates."
     },
     {
+      "id": "quantitative-equity-investing-techniques-and-strategies",
+      "type": "book",
+      "title": "Quantitative Equity Investing: Techniques and Strategies",
+      "author": "Frank J. Fabozzi, Sergio M. Focardi & Petter N. Kolm",
+      "year": 2010,
+      "status": "Discovered",
+      "topics": [
+        "Quant",
+        "Trading"
+      ],
+      "pages": 511,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "A technical text on quant equity work, from financial econometrics and factor models to portfolio optimization, including Black-Litterman and robust methods. Also covers transaction costs and trade execution."
+    },
+    {
+      "id": "quantitative-equity-portfolio-management",
+      "type": "book",
+      "title": "Quantitative Equity Portfolio Management",
+      "author": "Ludwig B. Chincarini & Daehwan Kim",
+      "year": 2022,
+      "status": "Discovered",
+      "topics": [
+        "Quant"
+      ],
+      "pages": 800,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Second edition of a textbook that builds a quant equity portfolio end to end: choosing factors, fundamental and economic factor models, forecasting premiums, then weights and optimization. Chapters come with problems and data labs."
+    },
+    {
+      "id": "quantitative-trading-systems",
+      "type": "book",
+      "title": "Quantitative Trading Systems",
+      "author": "Howard B. Bandy",
+      "year": 2011,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Quant"
+      ],
+      "pages": 376,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Practical methods for designing, testing, and validating trading systems, focused on why good backtests lose money live. AmiBroker's own guide points here for walk-forward validation."
+    },
+    {
       "id": "rag-in-practice",
       "type": "book",
       "title": "Retrieval-Augmented Generation in Practice",
@@ -1549,6 +1860,67 @@
       "finished": null,
       "shelved": null,
       "blurb": "RAMS \u2014 the annual symposium (co-sponsored by IEEE, ASQ, SAE and other engineering societies) where reliability, maintainability, and safety engineers present methods, case studies, and tutorials, alongside certification workshops for the profession."
+    },
+    {
+      "id": "risk-and-asset-allocation",
+      "type": "book",
+      "title": "Risk and Asset Allocation",
+      "author": "Attilio Meucci",
+      "year": 2005,
+      "status": "Discovered",
+      "topics": [
+        "Quant"
+      ],
+      "pages": 532,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "A mathematical treatment of portfolio optimization that takes estimation risk seriously, using Bayesian, resampling, and robust techniques. Free MATLAB code and an exercise book accompany it."
+    },
+    {
+      "id": "risk-management-in-trading",
+      "type": "book",
+      "title": "Risk Management in Trading",
+      "author": "Davis W. Edwards",
+      "year": 2014,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Quant"
+      ],
+      "pages": 320,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "How hedge funds and proprietary trading desks control risk day to day, including backtesting and trade forensics, mark-to-market, and Value-at-Risk. Explains risk managers' jargon for people who aren't quants."
+    },
+    {
+      "id": "risk-parity-fundamentals",
+      "type": "book",
+      "title": "Risk Parity Fundamentals",
+      "author": "Edward E. Qian",
+      "year": 2016,
+      "status": "Discovered",
+      "topics": [
+        "Quant"
+      ],
+      "pages": 246,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Risk parity explained by the person credited with coining the term: allocating by risk rather than capital, the role of leverage, and the market conditions where the approach does well or badly."
     },
     {
       "id": "rl-intro",
@@ -1742,6 +2114,27 @@
       "blurb": "Recommended by three separate engineers this quarter \u2014 finally queuing it."
     },
     {
+      "id": "testing-and-tuning-market-trading-systems",
+      "type": "book",
+      "title": "Testing and Tuning Market Trading Systems",
+      "author": "Timothy Masters",
+      "year": 2018,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Quant"
+      ],
+      "pages": 321,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Statistical tests of whether a trading system is valid, with C++ code: unbiased trade simulation, trade analysis, and permutation tests that estimate how likely a backtest was just good luck."
+    },
+    {
       "id": "the-all-weather-trader-mr-serenity-s-thoughts-on-trading-com",
       "type": "book",
       "title": "The All Weather Trader: Mr. Serenity's Thoughts on Trading Come Rain or Shine",
@@ -1804,6 +2197,89 @@
       "blurb": "Essay version of swyx's AI Engineer Sydney keynote: diagnoses weak agent ROI with four bounds (intelligence, efficiency, context, throughput), borrows Goldratt's Theory of Constraints and Meadows' leverage points, and argues for AI Systems Engineering as a discipline alongside ML systems engineering."
     },
     {
+      "id": "the-evaluation-and-optimization-of-trading-strategies",
+      "type": "book",
+      "title": "The Evaluation and Optimization of Trading Strategies",
+      "author": "Robert Pardo",
+      "year": 2008,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Quant"
+      ],
+      "pages": 368,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "The updated edition of the 1992 book on designing, testing, and optimizing trading systems, with a full chapter on walk-forward analysis. Background reading for any walk-forward optimization pipeline."
+    },
+    {
+      "id": "the-kelly-capital-growth-investment-criterion",
+      "type": "book",
+      "title": "The Kelly Capital Growth Investment Criterion",
+      "author": "Leonard C. MacLean, Edward O. Thorp & William T. Ziemba (Editors)",
+      "year": 2011,
+      "status": "Discovered",
+      "topics": [
+        "Quant",
+        "Trading"
+      ],
+      "pages": 853,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "A large collection of classic and new papers on the Kelly criterion, covering its good and bad properties, fixed-mix strategies, and use in practice. A reference to dip into rather than read straight through."
+    },
+    {
+      "id": "the-little-book-of-currency-trading",
+      "type": "book",
+      "title": "The Little Book of Currency Trading",
+      "author": "Kathy Lien",
+      "year": 2010,
+      "status": "Discovered",
+      "topics": [
+        "Trading"
+      ],
+      "pages": 224,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "A short primer on the forex market, from short-term swings to long-term moves, including a tool for judging whether a currency is trending or ranging. The lighter companion to Lien's day and swing trading book."
+    },
+    {
+      "id": "the-mathematics-of-money-management",
+      "type": "book",
+      "title": "The Mathematics of Money Management",
+      "author": "Ralph Vince",
+      "year": 1992,
+      "status": "Discovered",
+      "topics": [
+        "Quant",
+        "Trading"
+      ],
+      "pages": 400,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Vince's follow-up to Portfolio Management Formulas, joining optimal f position sizing to modern portfolio theory. Covers parametric optimal f, correlated positions, and the efficient frontier."
+    },
+    {
       "id": "the-six-habits-of-highly-effective-sales-engineers",
       "type": "book",
       "title": "The Six Habits of Highly Effective Sales Engineers",
@@ -1822,6 +2298,48 @@
       "finished": null,
       "shelved": null,
       "blurb": "A framework of six habits for technical sales engineers to sharpen software demonstrations and win more deals."
+    },
+    {
+      "id": "the-theory-of-poker",
+      "type": "book",
+      "title": "The Theory of Poker",
+      "author": "David Sklansky",
+      "year": 1999,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Skills"
+      ],
+      "pages": 317,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "The classic on poker as decision-making with incomplete information, built around the Fundamental Theorem of Poker, semi-bluffing, and implied odds. On the list for how it carries over to trading decisions."
+    },
+    {
+      "id": "thinking-in-bets",
+      "type": "book",
+      "title": "Thinking in Bets",
+      "author": "Annie Duke",
+      "year": 2018,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Skills"
+      ],
+      "pages": 288,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "A former poker pro on making decisions without all the facts. The key idea is to avoid 'resulting', or judging a decision by its outcome, which applies directly to reviewing trades."
     },
     {
       "id": "thoughts-from-enjoy-the-ride",
@@ -1843,6 +2361,26 @@
       "finished": null,
       "shelved": null,
       "blurb": "Basso's occasional Substack on trading, markets, and life, with practical pieces such as choosing what to trade in a new futures portfolio and increasing capital efficiency. Companion to his site, enjoytheride.world, where he says his hedging rules and book list live."
+    },
+    {
+      "id": "trade-your-way-to-financial-freedom",
+      "type": "book",
+      "title": "Trade Your Way to Financial Freedom",
+      "author": "Van K. Tharp",
+      "year": 2006,
+      "status": "Discovered",
+      "topics": [
+        "Trading"
+      ],
+      "pages": 482,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-25",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Second edition of Tharp's guide to designing a trading system that suits you, organized around a 17-step model. Best known for its treatment of R-multiples, expectancy, and position sizing."
     },
     {
       "id": "understanding-deep-learning",
