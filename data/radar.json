@@ -1,7 +1,169 @@
 {
   "generated": "2026-12-25",
-  "count": 1068,
+  "count": 1074,
   "items": [
+    {
+      "id": "github:mlflow/mlflow",
+      "name": "mlflow",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/mlflow/mlflow",
+      "canonical_url": "github.com/mlflow/mlflow",
+      "company": null,
+      "stars": 95,
+      "momentum": 9,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-25": 95
+      },
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:Gamer92000/echo-dot-assist",
+      "name": "echo-dot-assist",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "canonical_url": "github.com/gamer92000/echo-dot-assist",
+      "company": null,
+      "stars": 308,
+      "momentum": 30,
+      "tags": [
+        "c"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-25": 308
+      },
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:ccch1mneyyy/dsh-TUI",
+      "name": "dsh-TUI",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "canonical_url": "github.com/ccch1mneyyy/dsh-tui",
+      "company": null,
+      "stars": 55,
+      "momentum": 5,
+      "tags": [
+        "typescript"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-25": 55
+      },
+      "description": "DSH's officially top-recommended TUI plugin \u2014 high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH \u5b98\u65b9\u9996\u63a8\u7684 TUI \u63d2\u4ef6\uff0c\u9ad8\u6027\u80fd\u4f4e\u5360\u7528\uff0c\u53ef\u7231\u50cf\u7d20\u9cb8\u9c7c\uff0c\u6d41\u7545\u9f20\u6807\u4ea4\u4e92\uff0cnpm \u4e00\u952e\u5b89\u88c5",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:ccch1mneyyy/dsh-Go",
+      "name": "dsh-Go",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "canonical_url": "github.com/ccch1mneyyy/dsh-go",
+      "company": null,
+      "stars": 2386,
+      "momentum": 100,
+      "tags": [
+        "dart"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-25": 2386
+      },
+      "description": "dsh-go \u2014 DeepSeek Harness Claude Code Codex Antigravity\u7b49Agent\u88c5\u8fdb\u53e3\u888b\uff1a\u624b\u673a\u672c\u673a\u8fd0\u884c\uff0c\u4e5f\u80fd\u9065\u63a7\u4f60\u7684\u7535\u8111\u3002",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:armanlife/arman-vpn-client",
+      "name": "arman-vpn-client",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "canonical_url": "github.com/armanlife/arman-vpn-client",
+      "company": null,
+      "stars": 396,
+      "momentum": 39,
+      "tags": [
+        "go"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-25": 396
+      },
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:0x0funky/agent-sprite-forge",
+      "name": "agent-sprite-forge",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "canonical_url": "github.com/0x0funky/agent-sprite-forge",
+      "company": null,
+      "stars": 127,
+      "momentum": 12,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-25": 127
+      },
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:anthropics/sandbox-runtime",
       "name": "sandbox-runtime",
@@ -39,7 +201,7 @@
       "url": "https://github.com/pydantic/monty",
       "canonical_url": "github.com/pydantic/monty",
       "company": null,
-      "stars": 124,
+      "stars": 281,
       "momentum": 12,
       "tags": [
         "rust"
@@ -47,14 +209,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "also_seen": [],
       "stars_history": {
-        "2026-12-24": 124
+        "2026-12-24": 124,
+        "2026-12-25": 281
       },
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 157
     },
     {
       "id": "github:google-gemini/demolab",
@@ -66,7 +229,7 @@
       "url": "https://github.com/google-gemini/demolab",
       "canonical_url": "github.com/google-gemini/demolab",
       "company": null,
-      "stars": 550,
+      "stars": 882,
       "momentum": 55,
       "tags": [
         "javascript"
@@ -74,14 +237,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "also_seen": [],
       "stars_history": {
-        "2026-12-24": 550
+        "2026-12-24": 550,
+        "2026-12-25": 882
       },
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 332
     },
     {
       "id": "manual:trading-skills",
@@ -148,7 +312,7 @@
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "canonical_url": "github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "company": null,
-      "stars": 1267,
+      "stars": 1963,
       "momentum": 41,
       "tags": [
         "python"
@@ -156,16 +320,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "also_seen": [],
       "stars_history": {
         "2026-12-22": 415,
         "2026-12-23": 1255,
-        "2026-12-24": 1267
+        "2026-12-24": 1267,
+        "2026-12-25": 1963
       },
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "trend": "up",
-      "trend_delta": 852
+      "trend_delta": 1548
     },
     {
       "id": "github:Jakubantalik/transitions.dev",
@@ -205,7 +370,7 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "canonical_url": "github.com/kalil0321/reverse-api-engineer",
       "company": null,
-      "stars": 851,
+      "stars": 1522,
       "momentum": 34,
       "tags": [
         "python"
@@ -213,15 +378,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "also_seen": [],
       "stars_history": {
         "2026-12-22": 341,
-        "2026-12-24": 851
+        "2026-12-24": 851,
+        "2026-12-25": 1522
       },
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "trend": "up",
-      "trend_delta": 510
+      "trend_delta": 1181
     },
     {
       "id": "github:twbs/bootstrap",
@@ -1898,7 +2064,7 @@
       "url": "https://github.com/thesysdev/openui",
       "canonical_url": "github.com/thesysdev/openui",
       "company": null,
-      "stars": 1182,
+      "stars": 301,
       "momentum": 96,
       "tags": [
         "typescript"
@@ -1906,17 +2072,18 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-25",
       "also_seen": [],
       "stars_history": {
         "2026-12-05": 969,
         "2026-12-06": 1055,
         "2026-12-07": 1306,
-        "2026-12-08": 1182
+        "2026-12-08": 1182,
+        "2026-12-25": 301
       },
       "description": "The Open Standard for Generative UI",
-      "trend": "up",
-      "trend_delta": 213
+      "trend": "down",
+      "trend_delta": -881
     },
     {
       "id": "github:figma/mcp-server-guide",
@@ -7002,7 +7169,7 @@
       "url": "https://github.com/BerriAI/litellm",
       "canonical_url": "github.com/berriai/litellm",
       "company": null,
-      "stars": 80,
+      "stars": 267,
       "momentum": 9,
       "tags": [
         "python"
@@ -7010,15 +7177,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-10-09",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "also_seen": [],
       "stars_history": {
         "2026-10-09": 95,
-        "2026-12-24": 80
+        "2026-12-24": 80,
+        "2026-12-25": 267
       },
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "trend": "down",
-      "trend_delta": -15
+      "trend": "up",
+      "trend_delta": 172
     },
     {
       "id": "github:twostraws/SwiftUI-Agent-Skill",
@@ -16243,7 +16411,7 @@
       "url": "https://github.com/alibaba/open-code-review",
       "canonical_url": "github.com/alibaba/open-code-review",
       "company": null,
-      "stars": 440,
+      "stars": 455,
       "momentum": 18,
       "tags": [
         "go"
@@ -16251,7 +16419,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "also_seen": [],
       "stars_history": {
         "2026-07-24": 180,
@@ -16274,11 +16442,12 @@
         "2026-11-17": 764,
         "2026-12-22": 55,
         "2026-12-23": 419,
-        "2026-12-24": 440
+        "2026-12-24": 440,
+        "2026-12-25": 455
       },
       "description": "Open-source & free \u2014 Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in fine-tuned ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "trend": "down",
-      "trend_delta": -324
+      "trend_delta": -309
     },
     {
       "id": "github:jellyfin/jellyfin",
@@ -18568,7 +18737,7 @@
       "url": "https://github.com/pingdotgg/t3code",
       "canonical_url": "github.com/pingdotgg/t3code",
       "company": null,
-      "stars": 1050,
+      "stars": 1283,
       "momentum": 7,
       "tags": [
         "typescript"
@@ -18576,7 +18745,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-13",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "also_seen": [],
       "stars_history": {
         "2026-07-13": 75,
@@ -18589,11 +18758,12 @@
         "2026-10-31": 1148,
         "2026-11-01": 3100,
         "2026-11-02": 3216,
-        "2026-12-24": 1050
+        "2026-12-24": 1050,
+        "2026-12-25": 1283
       },
       "description": "A typescript project trending on GitHub.",
       "trend": "down",
-      "trend_delta": -2166
+      "trend_delta": -1933
     },
     {
       "id": "manual:github:super-productivity/super-productivity",
