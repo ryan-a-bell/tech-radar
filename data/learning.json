@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "items": [
     {
       "id": "afml",
@@ -381,6 +381,50 @@
       "finished": null,
       "shelved": null,
       "blurb": "The annual gathering of USC's Barry Boehm Center for Systems and Software Engineering (BCSSE) \u2014 a virtual forum (formerly the Annual Research Review) where academia, industry, and government share work on systems- and software-engineering practices and cost estimation (COCOMO, PSM)."
+    },
+    {
+      "id": "bst-235-how-traders-can-compete-in-the-markets-and-find-prof",
+      "type": "video",
+      "title": "BST 235: How Traders Can Compete in the Markets and Find Profitable Edges",
+      "author": "Jason Strimpel, Andrew Swanscott",
+      "source": "Better System Trader",
+      "url": "https://bettersystemtrader.com/235/",
+      "year": 2024,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Quant"
+      ],
+      "duration": "1h 1m",
+      "rating": null,
+      "added": "2026-12-24",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Strimpel argues for starting from an economic reason rather than mining indicators, using crack spreads versus refiner stocks as his example. Also compares event-based (Zipline Reloaded) and vector-based (VectorBT) backtesting at 56:00, and describes his weekly 15-delta AutoZone iron condors at 58:04."
+    },
+    {
+      "id": "bst-236-how-to-profit-and-protect-in-any-market-conditions",
+      "type": "video",
+      "title": "BST 236: How to Profit and Protect in Any Market Conditions",
+      "author": "Tom Basso, Andrew Swanscott",
+      "source": "Better System Trader",
+      "url": "https://bettersystemtrader.com/236/",
+      "year": 2024,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Quant"
+      ],
+      "duration": "58m",
+      "rating": null,
+      "added": "2026-12-24",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Basso on position sizing, running about 50 positions across 10 strategies, and adding strategies that fill the drawdowns of the others. Most useful part is his S&P futures hedge at 33:58: on with a 50-day Donchian, Bollinger, or Keltner break, off with a 21-day one."
     },
     {
       "id": "building-llm-apps",
@@ -1015,6 +1059,27 @@
       "blurb": "The International Council on Systems Engineering's flagship annual conference \u2014 a week of peer-reviewed papers, tutorials, and working-group sessions spanning model-based systems engineering, digital engineering, and the evolving practice of the discipline."
     },
     {
+      "id": "interviews-with-pro-traders-volumes-1-4-better-system-trader",
+      "type": "book",
+      "title": "Interviews with PRO Traders, Volumes 1-4 (Better System Trader eBooks)",
+      "author": "Andrew Swanscott",
+      "year": null,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Quant"
+      ],
+      "pages": null,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-24",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Transcripts of the first 100 Better System Trader episodes as four eBooks ($15 for the set at bettersystemtrader.com/ebooks1-4), with guests such as Kevin Davey, Bob Pardo, and Perry Kaufman. Worth having because it is the show's only official transcript source, though it stops well before episodes 235 and 236."
+    },
+    {
       "id": "kaabar-entry-price-doesnt-matter",
       "type": "article",
       "title": "The Market Does Not Care About Your Entry Price",
@@ -1316,6 +1381,49 @@
       "blurb": "Solid primer, aged fast \u2014 useful for the fundamentals, less so for anything model-specific."
     },
     {
+      "id": "pyquant-news",
+      "type": "article",
+      "title": "PyQuant News",
+      "author": "Jason Strimpel",
+      "source": "PyQuant News",
+      "url": "https://www.pyquantnews.com/",
+      "year": null,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Quant"
+      ],
+      "minutes": null,
+      "rating": null,
+      "added": "2026-12-24",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Strimpel's site and weekly newsletter of short, runnable Python examples for quant trading, including several on VectorBT. The newsletter is the free part; the site also sells his course."
+    },
+    {
+      "id": "python-for-algorithmic-trading-cookbook-second-edition",
+      "type": "book",
+      "title": "Python for Algorithmic Trading Cookbook (Second Edition)",
+      "author": "Jason Strimpel",
+      "year": 2026,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Quant"
+      ],
+      "pages": 536,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-24",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "The PyQuant News founder's recipe book, from market data through factor research to live trading on Interactive Brokers. Covers both kinds of backtest he contrasts in Better System Trader episode 235: vectorized with VectorBT (chapter 8) and event-driven with Zipline Reloaded (chapter 9)."
+    },
+    {
       "id": "quant-galore-chasing-vol-shorting",
       "type": "article",
       "title": "A Junior Quant's Guide to Chasing Vol and Shorting Stocks",
@@ -1593,6 +1701,27 @@
       "blurb": "Windowing, watermarks, and exactly-once semantics \u2014 relevant to the scraper pipeline's next rewrite."
     },
     {
+      "id": "successful-traders-size-their-positions-why-and-how",
+      "type": "book",
+      "title": "Successful Traders Size Their Positions - Why and How?",
+      "author": "Tom Basso, Brenda K. Russell-Basso (Editor)",
+      "year": 2019,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Quant"
+      ],
+      "pages": null,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-24",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "A short book, just under 100 pages, on nothing but position sizing: setting initial size from risk, volatility, and margin, then trimming open positions as those grow. Argues that too small hurts as much as too large, and suggests beginners start near 0.5% risk per position."
+    },
+    {
       "id": "team-topologies",
       "type": "book",
       "title": "Team Topologies",
@@ -1611,6 +1740,27 @@
       "finished": null,
       "shelved": null,
       "blurb": "Recommended by three separate engineers this quarter \u2014 finally queuing it."
+    },
+    {
+      "id": "the-all-weather-trader-mr-serenity-s-thoughts-on-trading-com",
+      "type": "book",
+      "title": "The All Weather Trader: Mr. Serenity's Thoughts on Trading Come Rain or Shine",
+      "author": "Tom Basso",
+      "year": 2023,
+      "status": "Discovered",
+      "topics": [
+        "Trading",
+        "Quant"
+      ],
+      "pages": 232,
+      "pages_read": null,
+      "rating": null,
+      "added": "2026-12-24",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Basso's case for building a portfolio that holds up in bull, bear, and sideways markets, through extreme diversification, futures, and managed equity exposure rather than one perfect system. The book-length version of what he covers in Better System Trader episode 236."
     },
     {
       "id": "the-c4-model-for-visualising-software-architecture",
@@ -1672,6 +1822,27 @@
       "finished": null,
       "shelved": null,
       "blurb": "A framework of six habits for technical sales engineers to sharpen software demonstrations and win more deals."
+    },
+    {
+      "id": "thoughts-from-enjoy-the-ride",
+      "type": "article",
+      "title": "Thoughts from Enjoy the Ride",
+      "author": "Tom Basso",
+      "source": "Substack",
+      "url": "https://etrworld.substack.com",
+      "year": null,
+      "status": "Discovered",
+      "topics": [
+        "Trading"
+      ],
+      "minutes": null,
+      "rating": null,
+      "added": "2026-12-24",
+      "started": null,
+      "queued": null,
+      "finished": null,
+      "shelved": null,
+      "blurb": "Basso's occasional Substack on trading, markets, and life, with practical pieces such as choosing what to trade in a new futures portfolio and increasing capital efficiency. Companion to his site, enjoytheride.world, where he says his hedging rules and book list live."
     },
     {
       "id": "understanding-deep-learning",
