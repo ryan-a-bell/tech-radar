@@ -1,7 +1,115 @@
 {
-  "generated": "2026-12-25",
-  "count": 1074,
+  "generated": "2026-12-26",
+  "count": 1078,
   "items": [
+    {
+      "id": "github:google/or-tools",
+      "name": "or-tools",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/google/or-tools",
+      "canonical_url": "github.com/google/or-tools",
+      "company": "Google",
+      "stars": 127,
+      "momentum": 12,
+      "tags": [
+        "c++"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-26": 127
+      },
+      "description": "Google's Operations Research tools:",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:sergebulaev/linkedin-skills",
+      "name": "linkedin-skills",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "canonical_url": "github.com/sergebulaev/linkedin-skills",
+      "company": null,
+      "stars": 33,
+      "momentum": 3,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-26": 33
+      },
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:future-agi/future-agi",
+      "name": "future-agi",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/future-agi/future-agi",
+      "canonical_url": "github.com/future-agi/future-agi",
+      "company": null,
+      "stars": 1180,
+      "momentum": 100,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-26": 1180
+      },
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing \u00b7 Evals \u00b7 Simulations \u00b7 Datasets \u00b7 Gateway \u00b7 Guardrails. Self-hostable. Apache 2.0.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:RxinnotRstar/Rxinns-video-museum",
+      "name": "Rxinns-video-museum",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "canonical_url": "github.com/rxinnotrstar/rxinns-video-museum",
+      "company": null,
+      "stars": 1526,
+      "momentum": 100,
+      "tags": [
+        "javascript"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-26": 1526
+      },
+      "description": "\u6536\u5f55\u67d0\u4e9b\u5947\u602a\u7684\u89c6\u9891\u3002",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:mlflow/mlflow",
       "name": "mlflow",
@@ -147,7 +255,7 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "canonical_url": "github.com/0x0funky/agent-sprite-forge",
       "company": null,
-      "stars": 127,
+      "stars": 142,
       "momentum": 12,
       "tags": [
         "python"
@@ -155,14 +263,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_seen": [],
       "stars_history": {
-        "2026-12-25": 127
+        "2026-12-25": 127,
+        "2026-12-26": 142
       },
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 15
     },
     {
       "id": "github:anthropics/sandbox-runtime",
@@ -229,7 +338,7 @@
       "url": "https://github.com/google-gemini/demolab",
       "canonical_url": "github.com/google-gemini/demolab",
       "company": null,
-      "stars": 882,
+      "stars": 870,
       "momentum": 55,
       "tags": [
         "javascript"
@@ -237,15 +346,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_seen": [],
       "stars_history": {
         "2026-12-24": 550,
-        "2026-12-25": 882
+        "2026-12-25": 882,
+        "2026-12-26": 870
       },
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "trend": "up",
-      "trend_delta": 332
+      "trend_delta": 320
     },
     {
       "id": "manual:trading-skills",
@@ -312,7 +422,7 @@
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "canonical_url": "github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "company": null,
-      "stars": 1963,
+      "stars": 1962,
       "momentum": 41,
       "tags": [
         "python"
@@ -320,17 +430,18 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_seen": [],
       "stars_history": {
         "2026-12-22": 415,
         "2026-12-23": 1255,
         "2026-12-24": 1267,
-        "2026-12-25": 1963
+        "2026-12-25": 1963,
+        "2026-12-26": 1962
       },
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "trend": "up",
-      "trend_delta": 1548
+      "trend_delta": 1547
     },
     {
       "id": "github:Jakubantalik/transitions.dev",
@@ -370,7 +481,7 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "canonical_url": "github.com/kalil0321/reverse-api-engineer",
       "company": null,
-      "stars": 1522,
+      "stars": 1504,
       "momentum": 34,
       "tags": [
         "python"
@@ -378,16 +489,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_seen": [],
       "stars_history": {
         "2026-12-22": 341,
         "2026-12-24": 851,
-        "2026-12-25": 1522
+        "2026-12-25": 1522,
+        "2026-12-26": 1504
       },
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "trend": "up",
-      "trend_delta": 1181
+      "trend_delta": 1163
     },
     {
       "id": "github:twbs/bootstrap",
@@ -2064,7 +2176,7 @@
       "url": "https://github.com/thesysdev/openui",
       "canonical_url": "github.com/thesysdev/openui",
       "company": null,
-      "stars": 301,
+      "stars": 354,
       "momentum": 96,
       "tags": [
         "typescript"
@@ -2072,18 +2184,19 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_seen": [],
       "stars_history": {
         "2026-12-05": 969,
         "2026-12-06": 1055,
         "2026-12-07": 1306,
         "2026-12-08": 1182,
-        "2026-12-25": 301
+        "2026-12-25": 301,
+        "2026-12-26": 354
       },
       "description": "The Open Standard for Generative UI",
       "trend": "down",
-      "trend_delta": -881
+      "trend_delta": -828
     },
     {
       "id": "github:figma/mcp-server-guide",
@@ -4286,7 +4399,7 @@
       "url": "https://github.com/meta/astryx",
       "canonical_url": "github.com/meta/astryx",
       "company": "Meta",
-      "stars": 1789,
+      "stars": 271,
       "momentum": 19,
       "tags": [
         "typescript"
@@ -4294,18 +4407,19 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-12",
+      "last_seen": "2026-12-26",
       "also_seen": [],
       "stars_history": {
         "2026-11-07": 198,
         "2026-11-09": 3324,
         "2026-11-10": 3111,
         "2026-11-11": 2842,
-        "2026-11-12": 1789
+        "2026-11-12": 1789,
+        "2026-12-26": 271
       },
       "description": "An open source design system that's fully customizable and agent ready",
-      "trend": "up",
-      "trend_delta": 1591
+      "trend": "down",
+      "trend_delta": -1518
     },
     {
       "id": "github:zed-industries/zed",
@@ -4761,7 +4875,7 @@
       "url": "https://github.com/Thysrael/Horizon",
       "canonical_url": "github.com/thysrael/horizon",
       "company": null,
-      "stars": 121,
+      "stars": 950,
       "momentum": 12,
       "tags": [
         "python"
@@ -4769,14 +4883,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04",
+      "last_seen": "2026-12-26",
       "also_seen": [],
       "stars_history": {
-        "2026-11-04": 121
+        "2026-11-04": 121,
+        "2026-12-26": 950
       },
       "description": "\ud83d\udce1 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 829
     },
     {
       "id": "github:JiaFeiMiao-K-Cat/DiscImageStudio",
@@ -8520,7 +8635,7 @@
       "url": "https://github.com/anthropics/claude-code-action",
       "canonical_url": "github.com/anthropics/claude-code-action",
       "company": "Anthropic",
-      "stars": 31,
+      "stars": 251,
       "momentum": 3,
       "tags": [
         "typescript"
@@ -8528,14 +8643,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-09-27",
-      "last_seen": "2026-09-27",
+      "last_seen": "2026-12-26",
       "also_seen": [],
       "stars_history": {
-        "2026-09-27": 31
+        "2026-09-27": 31,
+        "2026-12-26": 251
       },
       "description": "A typescript project trending on GitHub.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 220
     },
     {
       "id": "github:derv82/wifit3",
@@ -16411,7 +16527,7 @@
       "url": "https://github.com/alibaba/open-code-review",
       "canonical_url": "github.com/alibaba/open-code-review",
       "company": null,
-      "stars": 455,
+      "stars": 469,
       "momentum": 18,
       "tags": [
         "go"
@@ -16419,7 +16535,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "also_seen": [],
       "stars_history": {
         "2026-07-24": 180,
@@ -16443,11 +16559,12 @@
         "2026-12-22": 55,
         "2026-12-23": 419,
         "2026-12-24": 440,
-        "2026-12-25": 455
+        "2026-12-25": 455,
+        "2026-12-26": 469
       },
       "description": "Open-source & free \u2014 Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in fine-tuned ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "trend": "down",
-      "trend_delta": -309
+      "trend_delta": -295
     },
     {
       "id": "github:jellyfin/jellyfin",
@@ -25706,7 +25823,7 @@
       "url": "https://github.com/opendatalab/MinerU",
       "canonical_url": "github.com/opendatalab/mineru",
       "company": null,
-      "stars": 380,
+      "stars": 51,
       "momentum": 52,
       "tags": [
         "python"
@@ -25714,17 +25831,18 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-25",
-      "last_seen": "2026-06-29",
+      "last_seen": "2026-12-26",
       "also_seen": [],
       "stars_history": {
         "2026-06-25": 524,
         "2026-06-26": 644,
         "2026-06-27": 960,
-        "2026-06-29": 380
+        "2026-06-29": 380,
+        "2026-12-26": 51
       },
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "trend": "down",
-      "trend_delta": -144
+      "trend_delta": -329
     },
     {
       "id": "github:NanmiCoder/MediaCrawler",

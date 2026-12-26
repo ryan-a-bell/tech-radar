@@ -8,15 +8,15 @@ discovered_by: scraper
 url: https://github.com/anthropics/claude-code-action
 canonical_url: github.com/anthropics/claude-code-action
 company: Anthropic
-stars: 31
+stars: 251
 momentum: 3
 tags: ["typescript"]
 topics: []
 archived_at: null
 first_seen: 2026-09-27
-last_seen: 2026-09-27
+last_seen: 2026-12-26
 also_seen: []
-stars_history: {"2026-09-27": 31}
+stars_history: {"2026-09-27": 31, "2026-12-26": 251}
 ---
 
 A typescript project trending on GitHub.
