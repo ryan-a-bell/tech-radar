@@ -1,7 +1,34 @@
 {
-  "generated": "2026-12-27",
-  "count": 1081,
+  "generated": "2026-12-28",
+  "count": 1082,
   "items": [
+    {
+      "id": "github:thisnick/agent-wechat",
+      "name": "agent-wechat",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "canonical_url": "github.com/thisnick/agent-wechat",
+      "company": null,
+      "stars": 1183,
+      "momentum": 100,
+      "tags": [
+        "rust"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-28": 1183
+      },
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) \u00b7 \u5f00\u6e90\u5fae\u4fe1\u5ba2\u6237\u7aef",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:NVIDIA/warp",
       "name": "warp",
@@ -12,7 +39,7 @@
       "url": "https://github.com/NVIDIA/warp",
       "canonical_url": "github.com/nvidia/warp",
       "company": "NVIDIA",
-      "stars": 208,
+      "stars": 680,
       "momentum": 20,
       "tags": [
         "python"
@@ -20,14 +47,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "also_seen": [],
       "stars_history": {
-        "2026-12-27": 208
+        "2026-12-27": 208,
+        "2026-12-28": 680
       },
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 472
     },
     {
       "id": "github:lusor-ai/lusor",
@@ -39,7 +67,7 @@
       "url": "https://github.com/lusor-ai/lusor",
       "canonical_url": "github.com/lusor-ai/lusor",
       "company": null,
-      "stars": 46,
+      "stars": 922,
       "momentum": 4,
       "tags": [
         "typescript"
@@ -47,14 +75,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "also_seen": [],
       "stars_history": {
-        "2026-12-27": 46
+        "2026-12-27": 46,
+        "2026-12-28": 922
       },
       "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 876
     },
     {
       "id": "github:HeyPuter/everything",
@@ -93,7 +122,7 @@
       "url": "https://github.com/google/or-tools",
       "canonical_url": "github.com/google/or-tools",
       "company": "Google",
-      "stars": 645,
+      "stars": 604,
       "momentum": 12,
       "tags": [
         "c++"
@@ -101,15 +130,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "also_seen": [],
       "stars_history": {
         "2026-12-26": 127,
-        "2026-12-27": 645
+        "2026-12-27": 645,
+        "2026-12-28": 604
       },
       "description": "Google's Operations Research tools:",
       "trend": "up",
-      "trend_delta": 518
+      "trend_delta": 477
     },
     {
       "id": "github:sergebulaev/linkedin-skills",
@@ -121,7 +151,7 @@
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "canonical_url": "github.com/sergebulaev/linkedin-skills",
       "company": null,
-      "stars": 679,
+      "stars": 911,
       "momentum": 3,
       "tags": [
         "python"
@@ -129,15 +159,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "also_seen": [],
       "stars_history": {
         "2026-12-26": 33,
-        "2026-12-27": 679
+        "2026-12-27": 679,
+        "2026-12-28": 911
       },
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "trend": "up",
-      "trend_delta": 646
+      "trend_delta": 878
     },
     {
       "id": "github:future-agi/future-agi",
@@ -338,7 +369,7 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "canonical_url": "github.com/0x0funky/agent-sprite-forge",
       "company": null,
-      "stars": 770,
+      "stars": 1490,
       "momentum": 12,
       "tags": [
         "python"
@@ -346,16 +377,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "also_seen": [],
       "stars_history": {
         "2026-12-25": 127,
         "2026-12-26": 142,
-        "2026-12-27": 770
+        "2026-12-27": 770,
+        "2026-12-28": 1490
       },
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "trend": "up",
-      "trend_delta": 643
+      "trend_delta": 1363
     },
     {
       "id": "github:anthropics/sandbox-runtime",
@@ -2201,7 +2233,7 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "canonical_url": "github.com/bittersecurity/decepticon",
       "company": null,
-      "stars": 1432,
+      "stars": 1547,
       "momentum": 7,
       "tags": [
         "python"
@@ -2209,7 +2241,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-28",
       "also_seen": [],
       "stars_history": {
         "2026-12-06": 73,
@@ -2217,11 +2249,12 @@
         "2026-12-08": 713,
         "2026-12-09": 602,
         "2026-12-16": 2615,
-        "2026-12-17": 1432
+        "2026-12-17": 1432,
+        "2026-12-28": 1547
       },
       "description": "Autonomous Hacking Agent for Red Team",
       "trend": "up",
-      "trend_delta": 830
+      "trend_delta": 115
     },
     {
       "id": "github:ArnasDon/wacrm",
@@ -4960,7 +4993,7 @@
       "url": "https://github.com/Thysrael/Horizon",
       "canonical_url": "github.com/thysrael/horizon",
       "company": null,
-      "stars": 1578,
+      "stars": 1851,
       "momentum": 12,
       "tags": [
         "python"
@@ -4968,16 +5001,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "also_seen": [],
       "stars_history": {
         "2026-11-04": 121,
         "2026-12-26": 950,
-        "2026-12-27": 1578
+        "2026-12-27": 1578,
+        "2026-12-28": 1851
       },
       "description": "\ud83d\udce1 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
       "trend": "up",
-      "trend_delta": 1457
+      "trend_delta": 1730
     },
     {
       "id": "github:JiaFeiMiao-K-Cat/DiscImageStudio",
@@ -23510,6 +23544,34 @@
       "trend_delta": 0
     },
     {
+      "id": "github:openai/skills",
+      "name": "skills",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "source": "GitHub",
+      "discovered_by": "manual",
+      "url": "https://github.com/openai/skills",
+      "canonical_url": "github.com/openai/skills",
+      "company": "OpenAI",
+      "stars": 185,
+      "momentum": 0,
+      "tags": [],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-06-30",
+      "last_seen": "2026-12-14",
+      "also_seen": [],
+      "stars_history": {
+        "2026-09-07": 46,
+        "2026-09-08": 351,
+        "2026-09-09": 490,
+        "2026-12-14": 185
+      },
+      "description": "Skills Catalog for Codex",
+      "trend": "down",
+      "trend_delta": -305
+    },
+    {
       "id": "github:anthropics/skills",
       "name": "skills",
       "quadrant": "Tools",
@@ -23543,34 +23605,6 @@
       "description": "Public repository for Agent Skills",
       "trend": "down",
       "trend_delta": -1259
-    },
-    {
-      "id": "github:openai/skills",
-      "name": "skills",
-      "quadrant": "Tools",
-      "ring": "Assess",
-      "source": "GitHub",
-      "discovered_by": "manual",
-      "url": "https://github.com/openai/skills",
-      "canonical_url": "github.com/openai/skills",
-      "company": "OpenAI",
-      "stars": 185,
-      "momentum": 0,
-      "tags": [],
-      "topics": [],
-      "archived_at": null,
-      "first_seen": "2026-06-30",
-      "last_seen": "2026-12-14",
-      "also_seen": [],
-      "stars_history": {
-        "2026-09-07": 46,
-        "2026-09-08": 351,
-        "2026-09-09": 490,
-        "2026-12-14": 185
-      },
-      "description": "Skills Catalog for Codex",
-      "trend": "down",
-      "trend_delta": -305
     },
     {
       "id": "github:ruvnet/ruflo",
@@ -24497,6 +24531,29 @@
       "trend_delta": 0
     },
     {
+      "id": "github:travisvn/awesome-claude-skills",
+      "name": "awesome-claude-skills",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "source": "GitHub",
+      "discovered_by": "manual",
+      "url": "https://github.com/travisvn/awesome-claude-skills",
+      "canonical_url": "github.com/travisvn/awesome-claude-skills",
+      "company": null,
+      "stars": 0,
+      "momentum": 0,
+      "tags": [],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-06-30",
+      "last_seen": "2026-06-30",
+      "also_seen": [],
+      "stars_history": {},
+      "description": "Curated collection of Claude Skills, resources, and tools for customizing Claude AI workflows",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
       "id": "github:ComposioHQ/awesome-claude-skills",
       "name": "awesome-claude-skills",
       "quadrant": "Techniques",
@@ -24526,29 +24583,6 @@
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "trend": "up",
       "trend_delta": 45
-    },
-    {
-      "id": "github:travisvn/awesome-claude-skills",
-      "name": "awesome-claude-skills",
-      "quadrant": "Techniques",
-      "ring": "Assess",
-      "source": "GitHub",
-      "discovered_by": "manual",
-      "url": "https://github.com/travisvn/awesome-claude-skills",
-      "canonical_url": "github.com/travisvn/awesome-claude-skills",
-      "company": null,
-      "stars": 0,
-      "momentum": 0,
-      "tags": [],
-      "topics": [],
-      "archived_at": null,
-      "first_seen": "2026-06-30",
-      "last_seen": "2026-06-30",
-      "also_seen": [],
-      "stars_history": {},
-      "description": "Curated collection of Claude Skills, resources, and tools for customizing Claude AI workflows",
-      "trend": "none",
-      "trend_delta": 0
     },
     {
       "id": "github:heilcheng/awesome-agent-skills",
@@ -25910,7 +25944,7 @@
       "url": "https://github.com/opendatalab/MinerU",
       "canonical_url": "github.com/opendatalab/mineru",
       "company": null,
-      "stars": 962,
+      "stars": 1076,
       "momentum": 52,
       "tags": [
         "python"
@@ -25918,7 +25952,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-25",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "also_seen": [],
       "stars_history": {
         "2026-06-25": 524,
@@ -25926,11 +25960,12 @@
         "2026-06-27": 960,
         "2026-06-29": 380,
         "2026-12-26": 51,
-        "2026-12-27": 962
+        "2026-12-27": 962,
+        "2026-12-28": 1076
       },
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "trend": "up",
-      "trend_delta": 582
+      "trend_delta": 696
     },
     {
       "id": "github:NanmiCoder/MediaCrawler",
@@ -29874,7 +29909,7 @@
       "url": "https://github.com/Panniantong/Agent-Reach",
       "canonical_url": "github.com/panniantong/agent-reach",
       "company": null,
-      "stars": 1925,
+      "stars": 2228,
       "momentum": 14,
       "tags": [
         "python"
@@ -29882,7 +29917,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-06",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "also_seen": [],
       "stars_history": {
         "2026-06-06": 700,
@@ -29903,11 +29938,12 @@
         "2026-10-04": 979,
         "2026-10-05": 1156,
         "2026-10-26": 723,
-        "2026-12-27": 1925
+        "2026-12-27": 1925,
+        "2026-12-28": 2228
       },
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
       "trend": "up",
-      "trend_delta": 1202
+      "trend_delta": 1505
     },
     {
       "id": "github:github/spec-kit",
