@@ -1,7 +1,34 @@
 {
-  "generated": "2026-12-28",
-  "count": 1082,
+  "generated": "2026-12-29",
+  "count": 1083,
   "items": [
+    {
+      "id": "github:shinyobjectz/raea",
+      "name": "raea",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/shinyobjectz/raea",
+      "canonical_url": "github.com/shinyobjectz/raea",
+      "company": null,
+      "stars": 222,
+      "momentum": 22,
+      "tags": [
+        "typescript"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-29": 222
+      },
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:thisnick/agent-wechat",
       "name": "agent-wechat",
@@ -12,7 +39,7 @@
       "url": "https://github.com/thisnick/agent-wechat",
       "canonical_url": "github.com/thisnick/agent-wechat",
       "company": null,
-      "stars": 1183,
+      "stars": 1875,
       "momentum": 100,
       "tags": [
         "rust"
@@ -20,14 +47,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "also_seen": [],
       "stars_history": {
-        "2026-12-28": 1183
+        "2026-12-28": 1183,
+        "2026-12-29": 1875
       },
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) \u00b7 \u5f00\u6e90\u5fae\u4fe1\u5ba2\u6237\u7aef",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 692
     },
     {
       "id": "github:NVIDIA/warp",
@@ -95,7 +123,7 @@
       "url": "https://github.com/HeyPuter/everything",
       "canonical_url": "github.com/heyputer/everything",
       "company": null,
-      "stars": 1465,
+      "stars": 2380,
       "momentum": 100,
       "tags": [
         "javascript"
@@ -103,14 +131,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "also_seen": [],
       "stars_history": {
-        "2026-12-27": 1465
+        "2026-12-27": 1465,
+        "2026-12-29": 2380
       },
       "description": "We're rebuilding and open-sourcing the world\u2019s software from scratch.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 915
     },
     {
       "id": "github:google/or-tools",
@@ -369,7 +398,7 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "canonical_url": "github.com/0x0funky/agent-sprite-forge",
       "company": null,
-      "stars": 1490,
+      "stars": 2028,
       "momentum": 12,
       "tags": [
         "python"
@@ -377,17 +406,18 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "also_seen": [],
       "stars_history": {
         "2026-12-25": 127,
         "2026-12-26": 142,
         "2026-12-27": 770,
-        "2026-12-28": 1490
+        "2026-12-28": 1490,
+        "2026-12-29": 2028
       },
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "trend": "up",
-      "trend_delta": 1363
+      "trend_delta": 1901
     },
     {
       "id": "github:anthropics/sandbox-runtime",
@@ -2233,7 +2263,7 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "canonical_url": "github.com/bittersecurity/decepticon",
       "company": null,
-      "stars": 1547,
+      "stars": 2514,
       "momentum": 7,
       "tags": [
         "python"
@@ -2241,7 +2271,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "also_seen": [],
       "stars_history": {
         "2026-12-06": 73,
@@ -2250,11 +2280,12 @@
         "2026-12-09": 602,
         "2026-12-16": 2615,
         "2026-12-17": 1432,
-        "2026-12-28": 1547
+        "2026-12-28": 1547,
+        "2026-12-29": 2514
       },
       "description": "Autonomous Hacking Agent for Red Team",
       "trend": "up",
-      "trend_delta": 115
+      "trend_delta": 1082
     },
     {
       "id": "github:ArnasDon/wacrm",
@@ -4993,7 +5024,7 @@
       "url": "https://github.com/Thysrael/Horizon",
       "canonical_url": "github.com/thysrael/horizon",
       "company": null,
-      "stars": 1851,
+      "stars": 1223,
       "momentum": 12,
       "tags": [
         "python"
@@ -5001,17 +5032,18 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "also_seen": [],
       "stars_history": {
         "2026-11-04": 121,
         "2026-12-26": 950,
         "2026-12-27": 1578,
-        "2026-12-28": 1851
+        "2026-12-28": 1851,
+        "2026-12-29": 1223
       },
       "description": "\ud83d\udce1 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
       "trend": "up",
-      "trend_delta": 1730
+      "trend_delta": 1102
     },
     {
       "id": "github:JiaFeiMiao-K-Cat/DiscImageStudio",
@@ -13980,7 +14012,7 @@
       "url": "https://github.com/infiniflow/ragflow",
       "canonical_url": "github.com/infiniflow/ragflow",
       "company": null,
-      "stars": 473,
+      "stars": 273,
       "momentum": 13,
       "tags": [
         "go"
@@ -13988,16 +14020,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-13",
-      "last_seen": "2026-08-15",
+      "last_seen": "2026-12-29",
       "also_seen": [],
       "stars_history": {
         "2026-08-13": 139,
         "2026-08-14": 465,
-        "2026-08-15": 473
+        "2026-08-15": 473,
+        "2026-12-29": 273
       },
       "description": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
-      "trend": "up",
-      "trend_delta": 334
+      "trend": "down",
+      "trend_delta": -200
     },
     {
       "id": "github:cactus-compute/needle",
@@ -16434,7 +16467,7 @@
       "url": "https://github.com/pbakaus/impeccable",
       "canonical_url": "github.com/pbakaus/impeccable",
       "company": null,
-      "stars": 1339,
+      "stars": 528,
       "momentum": 41,
       "tags": [
         "javascript"
@@ -16442,7 +16475,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-27",
-      "last_seen": "2026-10-31",
+      "last_seen": "2026-12-29",
       "also_seen": [],
       "stars_history": {
         "2026-07-27": 413,
@@ -16460,11 +16493,12 @@
         "2026-10-28": 1471,
         "2026-10-29": 2881,
         "2026-10-30": 2299,
-        "2026-10-31": 1339
+        "2026-10-31": 1339,
+        "2026-12-29": 528
       },
       "description": "The design language that makes your AI harness better at design.",
-      "trend": "up",
-      "trend_delta": 392
+      "trend": "down",
+      "trend_delta": -811
     },
     {
       "id": "github:permissionlesstech/bitchat-android",
@@ -27076,7 +27110,7 @@
       "url": "https://github.com/mattpocock/skills",
       "canonical_url": "github.com/mattpocock/skills",
       "company": null,
-      "stars": 937,
+      "stars": 1073,
       "momentum": 100,
       "tags": [
         "shell"
@@ -27084,7 +27118,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-29",
       "also_seen": [],
       "stars_history": {
         "2026-06-17": 1849,
@@ -27137,11 +27171,12 @@
         "2026-12-17": 1341,
         "2026-12-18": 1242,
         "2026-12-19": 1170,
-        "2026-12-20": 937
+        "2026-12-20": 937,
+        "2026-12-29": 1073
       },
       "description": "Skills for Real Engineers. Straight from my .claude directory.",
-      "trend": "down",
-      "trend_delta": -180
+      "trend": "up",
+      "trend_delta": 136
     },
     {
       "id": "github:alexzhang13/rlm",
@@ -29909,7 +29944,7 @@
       "url": "https://github.com/Panniantong/Agent-Reach",
       "canonical_url": "github.com/panniantong/agent-reach",
       "company": null,
-      "stars": 2228,
+      "stars": 1682,
       "momentum": 14,
       "tags": [
         "python"
@@ -29917,7 +29952,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-06",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "also_seen": [],
       "stars_history": {
         "2026-06-06": 700,
@@ -29939,11 +29974,12 @@
         "2026-10-05": 1156,
         "2026-10-26": 723,
         "2026-12-27": 1925,
-        "2026-12-28": 2228
+        "2026-12-28": 2228,
+        "2026-12-29": 1682
       },
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
       "trend": "up",
-      "trend_delta": 1505
+      "trend_delta": 959
     },
     {
       "id": "github:github/spec-kit",
@@ -30430,7 +30466,7 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "canonical_url": "github.com/nousresearch/hermes-agent",
       "company": null,
-      "stars": 672,
+      "stars": 365,
       "momentum": 100,
       "tags": [
         "python"
@@ -30438,7 +30474,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-03",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-29",
       "also_seen": [],
       "stars_history": {
         "2026-06-03": 1735,
@@ -30460,11 +30496,12 @@
         "2026-12-12": 336,
         "2026-12-13": 579,
         "2026-12-14": 676,
-        "2026-12-16": 672
+        "2026-12-16": 672,
+        "2026-12-29": 365
       },
       "description": "The agent that grows with you",
-      "trend": "up",
-      "trend_delta": 152
+      "trend": "down",
+      "trend_delta": -307
     },
     {
       "id": "github:chopratejas/headroom",
