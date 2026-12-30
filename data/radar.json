@@ -1,7 +1,61 @@
 {
-  "generated": "2026-12-29",
-  "count": 1083,
+  "generated": "2026-12-30",
+  "count": 1085,
   "items": [
+    {
+      "id": "github:physicsdolphin/nv-uefi-unlocker",
+      "name": "nv-uefi-unlocker",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "canonical_url": "github.com/physicsdolphin/nv-uefi-unlocker",
+      "company": null,
+      "stars": 541,
+      "momentum": 54,
+      "tags": [
+        "rust"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-30": 541
+      },
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:yushui2022/Moltskin-Browser",
+      "name": "Moltskin-Browser",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "canonical_url": "github.com/yushui2022/moltskin-browser",
+      "company": null,
+      "stars": 480,
+      "momentum": 48,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-30": 480
+      },
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium \u2014 isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:shinyobjectz/raea",
       "name": "raea",
@@ -39,7 +93,7 @@
       "url": "https://github.com/thisnick/agent-wechat",
       "canonical_url": "github.com/thisnick/agent-wechat",
       "company": null,
-      "stars": 1875,
+      "stars": 978,
       "momentum": 100,
       "tags": [
         "rust"
@@ -47,15 +101,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "also_seen": [],
       "stars_history": {
         "2026-12-28": 1183,
-        "2026-12-29": 1875
+        "2026-12-29": 1875,
+        "2026-12-30": 978
       },
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) \u00b7 \u5f00\u6e90\u5fae\u4fe1\u5ba2\u6237\u7aef",
-      "trend": "up",
-      "trend_delta": 692
+      "trend": "down",
+      "trend_delta": -205
     },
     {
       "id": "github:NVIDIA/warp",
@@ -398,7 +453,7 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "canonical_url": "github.com/0x0funky/agent-sprite-forge",
       "company": null,
-      "stars": 2028,
+      "stars": 2252,
       "momentum": 12,
       "tags": [
         "python"
@@ -406,18 +461,19 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "also_seen": [],
       "stars_history": {
         "2026-12-25": 127,
         "2026-12-26": 142,
         "2026-12-27": 770,
         "2026-12-28": 1490,
-        "2026-12-29": 2028
+        "2026-12-29": 2028,
+        "2026-12-30": 2252
       },
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "trend": "up",
-      "trend_delta": 1901
+      "trend_delta": 2125
     },
     {
       "id": "github:anthropics/sandbox-runtime",
@@ -2263,7 +2319,7 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "canonical_url": "github.com/bittersecurity/decepticon",
       "company": null,
-      "stars": 2514,
+      "stars": 2028,
       "momentum": 7,
       "tags": [
         "python"
@@ -2271,7 +2327,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "also_seen": [],
       "stars_history": {
         "2026-12-06": 73,
@@ -2281,11 +2337,12 @@
         "2026-12-16": 2615,
         "2026-12-17": 1432,
         "2026-12-28": 1547,
-        "2026-12-29": 2514
+        "2026-12-29": 2514,
+        "2026-12-30": 2028
       },
       "description": "Autonomous Hacking Agent for Red Team",
       "trend": "up",
-      "trend_delta": 1082
+      "trend_delta": 596
     },
     {
       "id": "github:ArnasDon/wacrm",
@@ -5909,24 +5966,25 @@
       "url": "https://github.com/togg53192-cmd/jailbreaks",
       "canonical_url": "github.com/togg53192-cmd/jailbreaks",
       "company": null,
-      "stars": 730,
+      "stars": 1158,
       "momentum": 89,
       "tags": [],
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-01",
+      "last_seen": "2026-12-30",
       "also_seen": [],
       "stars_history": {
         "2026-10-27": 890,
         "2026-10-28": 1478,
         "2026-10-29": 1610,
         "2026-10-30": 2053,
-        "2026-11-01": 730
+        "2026-11-01": 730,
+        "2026-12-30": 1158
       },
       "description": "LIST OF ALL MY JAILBREAKS",
-      "trend": "down",
-      "trend_delta": -160
+      "trend": "up",
+      "trend_delta": 428
     },
     {
       "id": "github:JetBrains/thinkrail",
@@ -13757,7 +13815,7 @@
       "url": "https://github.com/cursor/plugins",
       "canonical_url": "github.com/cursor/plugins",
       "company": null,
-      "stars": 276,
+      "stars": 2631,
       "momentum": 4,
       "tags": [
         "typescript"
@@ -13765,7 +13823,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-15",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-30",
       "also_seen": [],
       "stars_history": {
         "2026-08-15": 41,
@@ -13796,11 +13854,12 @@
         "2026-12-02": 228,
         "2026-12-03": 232,
         "2026-12-04": 290,
-        "2026-12-05": 276
+        "2026-12-05": 276,
+        "2026-12-30": 2631
       },
       "description": "Cursor plugin specification and official plugins",
       "trend": "up",
-      "trend_delta": 62
+      "trend_delta": 2355
     },
     {
       "id": "github:deepseek-ai/awesome-deepseek-agent",
@@ -14012,7 +14071,7 @@
       "url": "https://github.com/infiniflow/ragflow",
       "canonical_url": "github.com/infiniflow/ragflow",
       "company": null,
-      "stars": 273,
+      "stars": 626,
       "momentum": 13,
       "tags": [
         "go"
@@ -14020,17 +14079,18 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-13",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "also_seen": [],
       "stars_history": {
         "2026-08-13": 139,
         "2026-08-14": 465,
         "2026-08-15": 473,
-        "2026-12-29": 273
+        "2026-12-29": 273,
+        "2026-12-30": 626
       },
       "description": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
-      "trend": "down",
-      "trend_delta": -200
+      "trend": "up",
+      "trend_delta": 153
     },
     {
       "id": "github:cactus-compute/needle",
@@ -16467,7 +16527,7 @@
       "url": "https://github.com/pbakaus/impeccable",
       "canonical_url": "github.com/pbakaus/impeccable",
       "company": null,
-      "stars": 528,
+      "stars": 1077,
       "momentum": 41,
       "tags": [
         "javascript"
@@ -16475,7 +16535,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-27",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "also_seen": [],
       "stars_history": {
         "2026-07-27": 413,
@@ -16494,11 +16554,12 @@
         "2026-10-29": 2881,
         "2026-10-30": 2299,
         "2026-10-31": 1339,
-        "2026-12-29": 528
+        "2026-12-29": 528,
+        "2026-12-30": 1077
       },
       "description": "The design language that makes your AI harness better at design.",
       "trend": "down",
-      "trend_delta": -811
+      "trend_delta": -262
     },
     {
       "id": "github:permissionlesstech/bitchat-android",
@@ -21384,7 +21445,7 @@
       "url": "https://github.com/coreyhaines31/marketingskills",
       "canonical_url": "github.com/coreyhaines31/marketingskills",
       "company": null,
-      "stars": 140,
+      "stars": 375,
       "momentum": 14,
       "tags": [
         "javascript"
@@ -21392,7 +21453,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-06",
-      "last_seen": "2026-10-03",
+      "last_seen": "2026-12-30",
       "also_seen": [],
       "stars_history": {
         "2026-07-06": 145,
@@ -21402,11 +21463,12 @@
         "2026-09-08": 580,
         "2026-09-09": 666,
         "2026-10-02": 139,
-        "2026-10-03": 140
+        "2026-10-03": 140,
+        "2026-12-30": 375
       },
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "trend": "down",
-      "trend_delta": -526
+      "trend": "up",
+      "trend_delta": 235
     },
     {
       "id": "github:gastownhall/gastown",
@@ -25978,7 +26040,7 @@
       "url": "https://github.com/opendatalab/MinerU",
       "canonical_url": "github.com/opendatalab/mineru",
       "company": null,
-      "stars": 1076,
+      "stars": 1025,
       "momentum": 52,
       "tags": [
         "python"
@@ -25986,7 +26048,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-30",
       "also_seen": [],
       "stars_history": {
         "2026-06-25": 524,
@@ -25995,11 +26057,12 @@
         "2026-06-29": 380,
         "2026-12-26": 51,
         "2026-12-27": 962,
-        "2026-12-28": 1076
+        "2026-12-28": 1076,
+        "2026-12-30": 1025
       },
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "trend": "up",
-      "trend_delta": 696
+      "trend_delta": 645
     },
     {
       "id": "github:NanmiCoder/MediaCrawler",
@@ -26242,7 +26305,7 @@
       "url": "https://github.com/firecrawl/firecrawl",
       "canonical_url": "github.com/firecrawl/firecrawl",
       "company": null,
-      "stars": 966,
+      "stars": 504,
       "momentum": 51,
       "tags": [
         "typescript"
@@ -26250,7 +26313,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-30",
       "also_seen": [],
       "stars_history": {
         "2026-06-22": 513,
@@ -26271,11 +26334,12 @@
         "2026-11-30": 796,
         "2026-12-02": 814,
         "2026-12-03": 839,
-        "2026-12-04": 966
+        "2026-12-04": 966,
+        "2026-12-30": 504
       },
       "description": "The API to search, scrape, and interact with the web at scale. \ud83d\udd25",
-      "trend": "up",
-      "trend_delta": 133
+      "trend": "down",
+      "trend_delta": -462
     },
     {
       "id": "github:JCodesMore/ai-website-cloner-template",
@@ -27110,7 +27174,7 @@
       "url": "https://github.com/mattpocock/skills",
       "canonical_url": "github.com/mattpocock/skills",
       "company": null,
-      "stars": 1073,
+      "stars": 1703,
       "momentum": 100,
       "tags": [
         "shell"
@@ -27118,7 +27182,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-17",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "also_seen": [],
       "stars_history": {
         "2026-06-17": 1849,
@@ -27172,11 +27236,12 @@
         "2026-12-18": 1242,
         "2026-12-19": 1170,
         "2026-12-20": 937,
-        "2026-12-29": 1073
+        "2026-12-29": 1073,
+        "2026-12-30": 1703
       },
       "description": "Skills for Real Engineers. Straight from my .claude directory.",
       "trend": "up",
-      "trend_delta": 136
+      "trend_delta": 766
     },
     {
       "id": "github:alexzhang13/rlm",
@@ -29500,7 +29565,7 @@
       "url": "https://github.com/obra/superpowers",
       "canonical_url": "github.com/obra/superpowers",
       "company": null,
-      "stars": 715,
+      "stars": 584,
       "momentum": 100,
       "tags": [
         "shell"
@@ -29508,7 +29573,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-30",
       "also_seen": [],
       "stars_history": {
         "2026-06-06": 1008,
@@ -29576,11 +29641,12 @@
         "2026-12-04": 904,
         "2026-12-16": 588,
         "2026-12-17": 576,
-        "2026-12-18": 715
+        "2026-12-18": 715,
+        "2026-12-30": 584
       },
       "description": "An agentic skills framework & software development methodology that works.",
       "trend": "down",
-      "trend_delta": -189
+      "trend_delta": -131
     },
     {
       "id": "github:openai/plugins",
@@ -30466,7 +30532,7 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "canonical_url": "github.com/nousresearch/hermes-agent",
       "company": null,
-      "stars": 365,
+      "stars": 779,
       "momentum": 100,
       "tags": [
         "python"
@@ -30474,7 +30540,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-03",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "also_seen": [],
       "stars_history": {
         "2026-06-03": 1735,
@@ -30497,11 +30563,12 @@
         "2026-12-13": 579,
         "2026-12-14": 676,
         "2026-12-16": 672,
-        "2026-12-29": 365
+        "2026-12-29": 365,
+        "2026-12-30": 779
       },
       "description": "The agent that grows with you",
-      "trend": "down",
-      "trend_delta": -307
+      "trend": "up",
+      "trend_delta": 107
     },
     {
       "id": "github:chopratejas/headroom",
@@ -30650,7 +30717,7 @@
       "url": "https://github.com/OpenBMB/VoxCPM",
       "canonical_url": "github.com/openbmb/voxcpm",
       "company": null,
-      "stars": 150,
+      "stars": 864,
       "momentum": 71,
       "tags": [
         "python"
@@ -30658,7 +30725,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-03",
-      "last_seen": "2026-10-24",
+      "last_seen": "2026-12-30",
       "also_seen": [],
       "stars_history": {
         "2026-06-03": 713,
@@ -30666,11 +30733,12 @@
         "2026-06-17": 408,
         "2026-09-14": 204,
         "2026-09-15": 216,
-        "2026-10-24": 150
+        "2026-10-24": 150,
+        "2026-12-30": 864
       },
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-      "trend": "down",
-      "trend_delta": -66
+      "trend": "up",
+      "trend_delta": 714
     },
     {
       "id": "github:HKUDS/Vibe-Trading",
