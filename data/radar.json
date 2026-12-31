@@ -1,7 +1,61 @@
 {
-  "generated": "2026-12-30",
-  "count": 1085,
+  "generated": "2026-12-31",
+  "count": 1087,
   "items": [
+    {
+      "id": "github:hatchet-dev/hatchet",
+      "name": "hatchet",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "canonical_url": "github.com/hatchet-dev/hatchet",
+      "company": null,
+      "stars": 22,
+      "momentum": 2,
+      "tags": [
+        "go"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-31": 22
+      },
+      "description": "\ud83e\ude93 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:OpenBMB/MiniCPM-o",
+      "name": "MiniCPM-o",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "canonical_url": "github.com/openbmb/minicpm-o",
+      "company": null,
+      "stars": 208,
+      "momentum": 20,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "also_seen": [],
+      "stars_history": {
+        "2026-12-31": 208
+      },
+      "description": "See, listen, and speak while thinking and acting.",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:physicsdolphin/nv-uefi-unlocker",
       "name": "nv-uefi-unlocker",
@@ -12,7 +66,7 @@
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "canonical_url": "github.com/physicsdolphin/nv-uefi-unlocker",
       "company": null,
-      "stars": 541,
+      "stars": 1777,
       "momentum": 54,
       "tags": [
         "rust"
@@ -20,14 +74,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "also_seen": [],
       "stars_history": {
-        "2026-12-30": 541
+        "2026-12-30": 541,
+        "2026-12-31": 1777
       },
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 1236
     },
     {
       "id": "github:yushui2022/Moltskin-Browser",
@@ -66,7 +121,7 @@
       "url": "https://github.com/shinyobjectz/raea",
       "canonical_url": "github.com/shinyobjectz/raea",
       "company": null,
-      "stars": 222,
+      "stars": 1489,
       "momentum": 22,
       "tags": [
         "typescript"
@@ -74,14 +129,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-31",
       "also_seen": [],
       "stars_history": {
-        "2026-12-29": 222
+        "2026-12-29": 222,
+        "2026-12-31": 1489
       },
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 1267
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -453,7 +509,7 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "canonical_url": "github.com/0x0funky/agent-sprite-forge",
       "company": null,
-      "stars": 2252,
+      "stars": 1251,
       "momentum": 12,
       "tags": [
         "python"
@@ -461,7 +517,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "also_seen": [],
       "stars_history": {
         "2026-12-25": 127,
@@ -469,11 +525,12 @@
         "2026-12-27": 770,
         "2026-12-28": 1490,
         "2026-12-29": 2028,
-        "2026-12-30": 2252
+        "2026-12-30": 2252,
+        "2026-12-31": 1251
       },
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "trend": "up",
-      "trend_delta": 2125
+      "trend_delta": 1124
     },
     {
       "id": "github:anthropics/sandbox-runtime",
@@ -1485,7 +1542,7 @@
       "url": "https://github.com/KeygraphHQ/shannon",
       "canonical_url": "github.com/keygraphhq/shannon",
       "company": null,
-      "stars": 672,
+      "stars": 178,
       "momentum": 7,
       "tags": [
         "typescript"
@@ -1493,15 +1550,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-31",
       "also_seen": [],
       "stars_history": {
         "2026-12-13": 78,
-        "2026-12-14": 672
+        "2026-12-14": 672,
+        "2026-12-31": 178
       },
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "trend": "up",
-      "trend_delta": 594
+      "trend": "down",
+      "trend_delta": -494
     },
     {
       "id": "github:abhinavxd/libredesk",
@@ -24627,29 +24685,6 @@
       "trend_delta": 0
     },
     {
-      "id": "github:travisvn/awesome-claude-skills",
-      "name": "awesome-claude-skills",
-      "quadrant": "Techniques",
-      "ring": "Assess",
-      "source": "GitHub",
-      "discovered_by": "manual",
-      "url": "https://github.com/travisvn/awesome-claude-skills",
-      "canonical_url": "github.com/travisvn/awesome-claude-skills",
-      "company": null,
-      "stars": 0,
-      "momentum": 0,
-      "tags": [],
-      "topics": [],
-      "archived_at": null,
-      "first_seen": "2026-06-30",
-      "last_seen": "2026-06-30",
-      "also_seen": [],
-      "stars_history": {},
-      "description": "Curated collection of Claude Skills, resources, and tools for customizing Claude AI workflows",
-      "trend": "none",
-      "trend_delta": 0
-    },
-    {
       "id": "github:ComposioHQ/awesome-claude-skills",
       "name": "awesome-claude-skills",
       "quadrant": "Techniques",
@@ -24679,6 +24714,29 @@
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "trend": "up",
       "trend_delta": 45
+    },
+    {
+      "id": "github:travisvn/awesome-claude-skills",
+      "name": "awesome-claude-skills",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "source": "GitHub",
+      "discovered_by": "manual",
+      "url": "https://github.com/travisvn/awesome-claude-skills",
+      "canonical_url": "github.com/travisvn/awesome-claude-skills",
+      "company": null,
+      "stars": 0,
+      "momentum": 0,
+      "tags": [],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2026-06-30",
+      "last_seen": "2026-06-30",
+      "also_seen": [],
+      "stars_history": {},
+      "description": "Curated collection of Claude Skills, resources, and tools for customizing Claude AI workflows",
+      "trend": "none",
+      "trend_delta": 0
     },
     {
       "id": "github:heilcheng/awesome-agent-skills",
@@ -26040,7 +26098,7 @@
       "url": "https://github.com/opendatalab/MinerU",
       "canonical_url": "github.com/opendatalab/mineru",
       "company": null,
-      "stars": 1025,
+      "stars": 971,
       "momentum": 52,
       "tags": [
         "python"
@@ -26048,7 +26106,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-25",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "also_seen": [],
       "stars_history": {
         "2026-06-25": 524,
@@ -26058,11 +26116,12 @@
         "2026-12-26": 51,
         "2026-12-27": 962,
         "2026-12-28": 1076,
-        "2026-12-30": 1025
+        "2026-12-30": 1025,
+        "2026-12-31": 971
       },
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "trend": "up",
-      "trend_delta": 645
+      "trend_delta": 591
     },
     {
       "id": "github:NanmiCoder/MediaCrawler",
@@ -26305,7 +26364,7 @@
       "url": "https://github.com/firecrawl/firecrawl",
       "canonical_url": "github.com/firecrawl/firecrawl",
       "company": null,
-      "stars": 504,
+      "stars": 1192,
       "momentum": 51,
       "tags": [
         "typescript"
@@ -26313,7 +26372,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "also_seen": [],
       "stars_history": {
         "2026-06-22": 513,
@@ -26335,11 +26394,12 @@
         "2026-12-02": 814,
         "2026-12-03": 839,
         "2026-12-04": 966,
-        "2026-12-30": 504
+        "2026-12-30": 504,
+        "2026-12-31": 1192
       },
       "description": "The API to search, scrape, and interact with the web at scale. \ud83d\udd25",
-      "trend": "down",
-      "trend_delta": -462
+      "trend": "up",
+      "trend_delta": 226
     },
     {
       "id": "github:JCodesMore/ai-website-cloner-template",
@@ -26605,7 +26665,7 @@
       "url": "https://github.com/bytedance/deer-flow",
       "canonical_url": "github.com/bytedance/deer-flow",
       "company": null,
-      "stars": 195,
+      "stars": 329,
       "momentum": 41,
       "tags": [
         "python"
@@ -26613,7 +26673,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-21",
-      "last_seen": "2026-09-08",
+      "last_seen": "2026-12-31",
       "also_seen": [],
       "stars_history": {
         "2026-06-21": 415,
@@ -26621,11 +26681,12 @@
         "2026-06-23": 738,
         "2026-06-24": 739,
         "2026-08-02": 209,
-        "2026-09-08": 195
+        "2026-09-08": 195,
+        "2026-12-31": 329
       },
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "trend": "down",
-      "trend_delta": -14
+      "trend": "up",
+      "trend_delta": 134
     },
     {
       "id": "github:ZhuLinsen/daily_stock_analysis",
@@ -27174,7 +27235,7 @@
       "url": "https://github.com/mattpocock/skills",
       "canonical_url": "github.com/mattpocock/skills",
       "company": null,
-      "stars": 1703,
+      "stars": 1482,
       "momentum": 100,
       "tags": [
         "shell"
@@ -27182,7 +27243,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-17",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "also_seen": [],
       "stars_history": {
         "2026-06-17": 1849,
@@ -27237,11 +27298,12 @@
         "2026-12-19": 1170,
         "2026-12-20": 937,
         "2026-12-29": 1073,
-        "2026-12-30": 1703
+        "2026-12-30": 1703,
+        "2026-12-31": 1482
       },
       "description": "Skills for Real Engineers. Straight from my .claude directory.",
       "trend": "up",
-      "trend_delta": 766
+      "trend_delta": 545
     },
     {
       "id": "github:alexzhang13/rlm",
@@ -28621,7 +28683,7 @@
       "url": "https://github.com/soxoj/maigret",
       "canonical_url": "github.com/soxoj/maigret",
       "company": null,
-      "stars": 224,
+      "stars": 134,
       "momentum": 26,
       "tags": [
         "python"
@@ -28629,18 +28691,19 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-10",
-      "last_seen": "2026-06-30",
+      "last_seen": "2026-12-31",
       "also_seen": [],
       "stars_history": {
         "2026-06-10": 261,
         "2026-06-11": 318,
         "2026-06-12": 661,
         "2026-06-29": 191,
-        "2026-06-30": 224
+        "2026-06-30": 224,
+        "2026-12-31": 134
       },
       "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Collect a dossier on a person by username from 3000+ sites",
       "trend": "down",
-      "trend_delta": -437
+      "trend_delta": -90
     },
     {
       "id": "github:activeloopai/hivemind",
