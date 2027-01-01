@@ -1,7 +1,88 @@
 {
-  "generated": "2026-12-31",
-  "count": 1087,
+  "generated": "2027-01-01",
+  "count": 1090,
   "items": [
+    {
+      "id": "github:DavidHDev/react-bits",
+      "name": "react-bits",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "canonical_url": "github.com/davidhdev/react-bits",
+      "company": null,
+      "stars": 374,
+      "momentum": 37,
+      "tags": [
+        "javascript"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "also_seen": [],
+      "stars_history": {
+        "2027-01-01": 374
+      },
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:google/osv-scanner",
+      "name": "osv-scanner",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/google/osv-scanner",
+      "canonical_url": "github.com/google/osv-scanner",
+      "company": "Google",
+      "stars": 160,
+      "momentum": 16,
+      "tags": [
+        "go"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "also_seen": [],
+      "stars_history": {
+        "2027-01-01": 160
+      },
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:t8y2/motty",
+      "name": "motty",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/t8y2/motty",
+      "canonical_url": "github.com/t8y2/motty",
+      "company": null,
+      "stars": 160,
+      "momentum": 16,
+      "tags": [
+        "go"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "also_seen": [],
+      "stars_history": {
+        "2027-01-01": 160
+      },
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window \u2014 Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:hatchet-dev/hatchet",
       "name": "hatchet",
@@ -12,7 +93,7 @@
       "url": "https://github.com/hatchet-dev/hatchet",
       "canonical_url": "github.com/hatchet-dev/hatchet",
       "company": null,
-      "stars": 22,
+      "stars": 313,
       "momentum": 2,
       "tags": [
         "go"
@@ -20,14 +101,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "also_seen": [],
       "stars_history": {
-        "2026-12-31": 22
+        "2026-12-31": 22,
+        "2027-01-01": 313
       },
       "description": "\ud83e\ude93 An orchestration engine for background tasks, AI agents, and durable workflows",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 291
     },
     {
       "id": "github:OpenBMB/MiniCPM-o",
@@ -39,7 +121,7 @@
       "url": "https://github.com/OpenBMB/MiniCPM-o",
       "canonical_url": "github.com/openbmb/minicpm-o",
       "company": null,
-      "stars": 208,
+      "stars": 365,
       "momentum": 20,
       "tags": [
         "python"
@@ -47,14 +129,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "also_seen": [],
       "stars_history": {
-        "2026-12-31": 208
+        "2026-12-31": 208,
+        "2027-01-01": 365
       },
       "description": "See, listen, and speak while thinking and acting.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 157
     },
     {
       "id": "github:physicsdolphin/nv-uefi-unlocker",
@@ -66,7 +149,7 @@
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "canonical_url": "github.com/physicsdolphin/nv-uefi-unlocker",
       "company": null,
-      "stars": 1777,
+      "stars": 1568,
       "momentum": 54,
       "tags": [
         "rust"
@@ -74,15 +157,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "also_seen": [],
       "stars_history": {
         "2026-12-30": 541,
-        "2026-12-31": 1777
+        "2026-12-31": 1777,
+        "2027-01-01": 1568
       },
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "trend": "up",
-      "trend_delta": 1236
+      "trend_delta": 1027
     },
     {
       "id": "github:yushui2022/Moltskin-Browser",
@@ -1542,7 +1626,7 @@
       "url": "https://github.com/KeygraphHQ/shannon",
       "canonical_url": "github.com/keygraphhq/shannon",
       "company": null,
-      "stars": 178,
+      "stars": 450,
       "momentum": 7,
       "tags": [
         "typescript"
@@ -1550,16 +1634,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "also_seen": [],
       "stars_history": {
         "2026-12-13": 78,
         "2026-12-14": 672,
-        "2026-12-31": 178
+        "2026-12-31": 178,
+        "2027-01-01": 450
       },
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "trend": "down",
-      "trend_delta": -494
+      "trend_delta": -222
     },
     {
       "id": "github:abhinavxd/libredesk",
@@ -3935,7 +4020,7 @@
       "url": "https://github.com/NVIDIA/SkillEvaluator",
       "canonical_url": "github.com/nvidia/skillevaluator",
       "company": "NVIDIA",
-      "stars": 869,
+      "stars": 153,
       "momentum": 95,
       "tags": [
         "python"
@@ -3943,15 +4028,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-18",
+      "last_seen": "2027-01-01",
       "also_seen": [],
       "stars_history": {
         "2026-11-16": 953,
-        "2026-11-18": 869
+        "2026-11-18": 869,
+        "2027-01-01": 153
       },
       "description": "Multi-tier framework for evaluating AI agent skills with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.",
       "trend": "down",
-      "trend_delta": -84
+      "trend_delta": -716
     },
     {
       "id": "github:martin-olivier/airgorah",
@@ -14009,7 +14095,7 @@
       "url": "https://github.com/unslothai/unsloth",
       "canonical_url": "github.com/unslothai/unsloth",
       "company": null,
-      "stars": 344,
+      "stars": 336,
       "momentum": 32,
       "tags": [
         "python"
@@ -14017,7 +14103,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-09",
+      "last_seen": "2027-01-01",
       "also_seen": [],
       "stars_history": {
         "2026-08-14": 328,
@@ -14028,11 +14114,12 @@
         "2026-12-06": 476,
         "2026-12-07": 483,
         "2026-12-08": 464,
-        "2026-12-09": 344
+        "2026-12-09": 344,
+        "2027-01-01": 336
       },
       "description": "Local UI to run and train LLMs and diffusion models, including Qwen3.8, Kimi K3, MiniMax-H3, Gemma 4, DeepSeek-V4, FLUX and more.",
       "trend": "down",
-      "trend_delta": -228
+      "trend_delta": -8
     },
     {
       "id": "github:lightningpixel/modly",
@@ -14814,7 +14901,7 @@
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "canonical_url": "github.com/ladybirdbrowser/ladybird",
       "company": null,
-      "stars": 56,
+      "stars": 168,
       "momentum": 4,
       "tags": [
         "c++"
@@ -14822,15 +14909,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-09",
-      "last_seen": "2026-08-11",
+      "last_seen": "2027-01-01",
       "also_seen": [],
       "stars_history": {
         "2026-08-09": 48,
-        "2026-08-11": 56
+        "2026-08-11": 56,
+        "2027-01-01": 168
       },
       "description": "Truly independent web browser",
       "trend": "up",
-      "trend_delta": 8
+      "trend_delta": 112
     },
     {
       "id": "manual:oh-my-pi",
@@ -16266,7 +16354,7 @@
       "url": "https://github.com/huggingface/speech-to-speech",
       "canonical_url": "github.com/huggingface/speech-to-speech",
       "company": "Hugging Face",
-      "stars": 442,
+      "stars": 258,
       "momentum": 22,
       "tags": [
         "python"
@@ -16274,17 +16362,18 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-29",
-      "last_seen": "2026-08-02",
+      "last_seen": "2027-01-01",
       "also_seen": [],
       "stars_history": {
         "2026-07-29": 227,
         "2026-07-30": 827,
         "2026-07-31": 628,
-        "2026-08-02": 442
+        "2026-08-02": 442,
+        "2027-01-01": 258
       },
       "description": "Build local voice agents with open-source models",
-      "trend": "up",
-      "trend_delta": 215
+      "trend": "down",
+      "trend_delta": -184
     },
     {
       "id": "github:pascalorg/editor",
@@ -17204,7 +17293,7 @@
       "url": "https://github.com/AlexsJones/llmfit",
       "canonical_url": "github.com/alexsjones/llmfit",
       "company": null,
-      "stars": 553,
+      "stars": 37,
       "momentum": 12,
       "tags": [
         "rust"
@@ -17212,18 +17301,19 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-14",
+      "last_seen": "2027-01-01",
       "also_seen": [],
       "stars_history": {
         "2026-07-22": 129,
         "2026-08-18": 198,
         "2026-09-11": 258,
         "2026-12-13": 193,
-        "2026-12-14": 553
+        "2026-12-14": 553,
+        "2027-01-01": 37
       },
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "trend": "up",
-      "trend_delta": 295
+      "trend": "down",
+      "trend_delta": -516
     },
     {
       "id": "github:ayghri/i-have-adhd",
@@ -26364,7 +26454,7 @@
       "url": "https://github.com/firecrawl/firecrawl",
       "canonical_url": "github.com/firecrawl/firecrawl",
       "company": null,
-      "stars": 1192,
+      "stars": 912,
       "momentum": 51,
       "tags": [
         "typescript"
@@ -26372,7 +26462,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "also_seen": [],
       "stars_history": {
         "2026-06-22": 513,
@@ -26395,11 +26485,12 @@
         "2026-12-03": 839,
         "2026-12-04": 966,
         "2026-12-30": 504,
-        "2026-12-31": 1192
+        "2026-12-31": 1192,
+        "2027-01-01": 912
       },
       "description": "The API to search, scrape, and interact with the web at scale. \ud83d\udd25",
-      "trend": "up",
-      "trend_delta": 226
+      "trend": "down",
+      "trend_delta": -54
     },
     {
       "id": "github:JCodesMore/ai-website-cloner-template",
@@ -27235,7 +27326,7 @@
       "url": "https://github.com/mattpocock/skills",
       "canonical_url": "github.com/mattpocock/skills",
       "company": null,
-      "stars": 1482,
+      "stars": 1052,
       "momentum": 100,
       "tags": [
         "shell"
@@ -27243,7 +27334,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-17",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "also_seen": [],
       "stars_history": {
         "2026-06-17": 1849,
@@ -27299,11 +27390,12 @@
         "2026-12-20": 937,
         "2026-12-29": 1073,
         "2026-12-30": 1703,
-        "2026-12-31": 1482
+        "2026-12-31": 1482,
+        "2027-01-01": 1052
       },
       "description": "Skills for Real Engineers. Straight from my .claude directory.",
       "trend": "up",
-      "trend_delta": 545
+      "trend_delta": 115
     },
     {
       "id": "github:alexzhang13/rlm",
@@ -28683,7 +28775,7 @@
       "url": "https://github.com/soxoj/maigret",
       "canonical_url": "github.com/soxoj/maigret",
       "company": null,
-      "stars": 134,
+      "stars": 683,
       "momentum": 26,
       "tags": [
         "python"
@@ -28691,7 +28783,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-10",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "also_seen": [],
       "stars_history": {
         "2026-06-10": 261,
@@ -28699,11 +28791,12 @@
         "2026-06-12": 661,
         "2026-06-29": 191,
         "2026-06-30": 224,
-        "2026-12-31": 134
+        "2026-12-31": 134,
+        "2027-01-01": 683
       },
       "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Collect a dossier on a person by username from 3000+ sites",
-      "trend": "down",
-      "trend_delta": -90
+      "trend": "up",
+      "trend_delta": 459
     },
     {
       "id": "github:activeloopai/hivemind",
