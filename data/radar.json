@@ -1,7 +1,115 @@
 {
-  "generated": "2027-01-01",
-  "count": 1090,
+  "generated": "2027-01-02",
+  "count": 1094,
   "items": [
+    {
+      "id": "github:monicahq/monica",
+      "name": "monica",
+      "quadrant": "Tools",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/monicahq/monica",
+      "canonical_url": "github.com/monicahq/monica",
+      "company": null,
+      "stars": 149,
+      "momentum": 14,
+      "tags": [
+        "php"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "also_seen": [],
+      "stars_history": {
+        "2027-01-02": 149
+      },
+      "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:anefzaoui/misterdownloadmanager",
+      "name": "misterdownloadmanager",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager",
+      "canonical_url": "github.com/anefzaoui/misterdownloadmanager",
+      "company": null,
+      "stars": 383,
+      "momentum": 38,
+      "tags": [
+        "rust"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "also_seen": [],
+      "stars_history": {
+        "2027-01-02": 383
+      },
+      "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:stanfordnlp/dspy",
+      "name": "dspy",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "canonical_url": "github.com/stanfordnlp/dspy",
+      "company": null,
+      "stars": 50,
+      "momentum": 5,
+      "tags": [
+        "python"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "also_seen": [],
+      "stars_history": {
+        "2027-01-02": 50
+      },
+      "description": "DSPy: The framework for programming\u2014not prompting\u2014language models",
+      "trend": "none",
+      "trend_delta": 0
+    },
+    {
+      "id": "github:storytold/craft-anything",
+      "name": "craft-anything",
+      "quadrant": "Languages",
+      "ring": "Discovered",
+      "source": "GitHub",
+      "discovered_by": "scraper",
+      "url": "https://github.com/storytold/craft-anything",
+      "canonical_url": "github.com/storytold/craft-anything",
+      "company": null,
+      "stars": 848,
+      "momentum": 84,
+      "tags": [
+        "rust"
+      ],
+      "topics": [],
+      "archived_at": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "also_seen": [],
+      "stars_history": {
+        "2027-01-02": 848
+      },
+      "description": "Craft Anything: understand how any software works, and craft your own.",
+      "trend": "none",
+      "trend_delta": 0
+    },
     {
       "id": "github:DavidHDev/react-bits",
       "name": "react-bits",
@@ -66,7 +174,7 @@
       "url": "https://github.com/t8y2/motty",
       "canonical_url": "github.com/t8y2/motty",
       "company": null,
-      "stars": 160,
+      "stars": 644,
       "momentum": 16,
       "tags": [
         "go"
@@ -74,14 +182,15 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "also_seen": [],
       "stars_history": {
-        "2027-01-01": 160
+        "2027-01-01": 160,
+        "2027-01-02": 644
       },
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window \u2014 Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-      "trend": "none",
-      "trend_delta": 0
+      "trend": "up",
+      "trend_delta": 484
     },
     {
       "id": "github:hatchet-dev/hatchet",
@@ -93,7 +202,7 @@
       "url": "https://github.com/hatchet-dev/hatchet",
       "canonical_url": "github.com/hatchet-dev/hatchet",
       "company": null,
-      "stars": 313,
+      "stars": 403,
       "momentum": 2,
       "tags": [
         "go"
@@ -101,15 +210,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "also_seen": [],
       "stars_history": {
         "2026-12-31": 22,
-        "2027-01-01": 313
+        "2027-01-01": 313,
+        "2027-01-02": 403
       },
       "description": "\ud83e\ude93 An orchestration engine for background tasks, AI agents, and durable workflows",
       "trend": "up",
-      "trend_delta": 291
+      "trend_delta": 381
     },
     {
       "id": "github:OpenBMB/MiniCPM-o",
@@ -149,7 +259,7 @@
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "canonical_url": "github.com/physicsdolphin/nv-uefi-unlocker",
       "company": null,
-      "stars": 1568,
+      "stars": 1978,
       "momentum": 54,
       "tags": [
         "rust"
@@ -157,16 +267,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "also_seen": [],
       "stars_history": {
         "2026-12-30": 541,
         "2026-12-31": 1777,
-        "2027-01-01": 1568
+        "2027-01-01": 1568,
+        "2027-01-02": 1978
       },
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "trend": "up",
-      "trend_delta": 1027
+      "trend_delta": 1437
     },
     {
       "id": "github:yushui2022/Moltskin-Browser",
@@ -205,7 +316,7 @@
       "url": "https://github.com/shinyobjectz/raea",
       "canonical_url": "github.com/shinyobjectz/raea",
       "company": null,
-      "stars": 1489,
+      "stars": 1014,
       "momentum": 22,
       "tags": [
         "typescript"
@@ -213,15 +324,16 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-02",
       "also_seen": [],
       "stars_history": {
         "2026-12-29": 222,
-        "2026-12-31": 1489
+        "2026-12-31": 1489,
+        "2027-01-02": 1014
       },
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
       "trend": "up",
-      "trend_delta": 1267
+      "trend_delta": 792
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -4020,7 +4132,7 @@
       "url": "https://github.com/NVIDIA/SkillEvaluator",
       "canonical_url": "github.com/nvidia/skillevaluator",
       "company": "NVIDIA",
-      "stars": 153,
+      "stars": 783,
       "momentum": 95,
       "tags": [
         "python"
@@ -4028,16 +4140,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "also_seen": [],
       "stars_history": {
         "2026-11-16": 953,
         "2026-11-18": 869,
-        "2027-01-01": 153
+        "2027-01-01": 153,
+        "2027-01-02": 783
       },
       "description": "Multi-tier framework for evaluating AI agent skills with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.",
       "trend": "down",
-      "trend_delta": -716
+      "trend_delta": -86
     },
     {
       "id": "github:martin-olivier/airgorah",
@@ -14095,7 +14208,7 @@
       "url": "https://github.com/unslothai/unsloth",
       "canonical_url": "github.com/unslothai/unsloth",
       "company": null,
-      "stars": 336,
+      "stars": 454,
       "momentum": 32,
       "tags": [
         "python"
@@ -14103,7 +14216,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "also_seen": [],
       "stars_history": {
         "2026-08-14": 328,
@@ -14115,11 +14228,12 @@
         "2026-12-07": 483,
         "2026-12-08": 464,
         "2026-12-09": 344,
-        "2027-01-01": 336
+        "2027-01-01": 336,
+        "2027-01-02": 454
       },
       "description": "Local UI to run and train LLMs and diffusion models, including Qwen3.8, Kimi K3, MiniMax-H3, Gemma 4, DeepSeek-V4, FLUX and more.",
-      "trend": "down",
-      "trend_delta": -8
+      "trend": "up",
+      "trend_delta": 110
     },
     {
       "id": "github:lightningpixel/modly",
@@ -14901,7 +15015,7 @@
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "canonical_url": "github.com/ladybirdbrowser/ladybird",
       "company": null,
-      "stars": 168,
+      "stars": 399,
       "momentum": 4,
       "tags": [
         "c++"
@@ -14909,16 +15023,17 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-08-09",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "also_seen": [],
       "stars_history": {
         "2026-08-09": 48,
         "2026-08-11": 56,
-        "2027-01-01": 168
+        "2027-01-01": 168,
+        "2027-01-02": 399
       },
       "description": "Truly independent web browser",
       "trend": "up",
-      "trend_delta": 112
+      "trend_delta": 343
     },
     {
       "id": "manual:oh-my-pi",
@@ -17293,7 +17408,7 @@
       "url": "https://github.com/AlexsJones/llmfit",
       "canonical_url": "github.com/alexsjones/llmfit",
       "company": null,
-      "stars": 37,
+      "stars": 385,
       "momentum": 12,
       "tags": [
         "rust"
@@ -17301,7 +17416,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-07-22",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "also_seen": [],
       "stars_history": {
         "2026-07-22": 129,
@@ -17309,11 +17424,12 @@
         "2026-09-11": 258,
         "2026-12-13": 193,
         "2026-12-14": 553,
-        "2027-01-01": 37
+        "2027-01-01": 37,
+        "2027-01-02": 385
       },
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "trend": "down",
-      "trend_delta": -516
+      "trend_delta": -168
     },
     {
       "id": "github:ayghri/i-have-adhd",
@@ -26454,7 +26570,7 @@
       "url": "https://github.com/firecrawl/firecrawl",
       "canonical_url": "github.com/firecrawl/firecrawl",
       "company": null,
-      "stars": 912,
+      "stars": 1120,
       "momentum": 51,
       "tags": [
         "typescript"
@@ -26462,7 +26578,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-22",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "also_seen": [],
       "stars_history": {
         "2026-06-22": 513,
@@ -26486,11 +26602,12 @@
         "2026-12-04": 966,
         "2026-12-30": 504,
         "2026-12-31": 1192,
-        "2027-01-01": 912
+        "2027-01-01": 912,
+        "2027-01-02": 1120
       },
       "description": "The API to search, scrape, and interact with the web at scale. \ud83d\udd25",
-      "trend": "down",
-      "trend_delta": -54
+      "trend": "up",
+      "trend_delta": 154
     },
     {
       "id": "github:JCodesMore/ai-website-cloner-template",
@@ -27326,7 +27443,7 @@
       "url": "https://github.com/mattpocock/skills",
       "canonical_url": "github.com/mattpocock/skills",
       "company": null,
-      "stars": 1052,
+      "stars": 1518,
       "momentum": 100,
       "tags": [
         "shell"
@@ -27334,7 +27451,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-17",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "also_seen": [],
       "stars_history": {
         "2026-06-17": 1849,
@@ -27391,11 +27508,12 @@
         "2026-12-29": 1073,
         "2026-12-30": 1703,
         "2026-12-31": 1482,
-        "2027-01-01": 1052
+        "2027-01-01": 1052,
+        "2027-01-02": 1518
       },
       "description": "Skills for Real Engineers. Straight from my .claude directory.",
       "trend": "up",
-      "trend_delta": 115
+      "trend_delta": 581
     },
     {
       "id": "github:alexzhang13/rlm",
@@ -28775,7 +28893,7 @@
       "url": "https://github.com/soxoj/maigret",
       "canonical_url": "github.com/soxoj/maigret",
       "company": null,
-      "stars": 683,
+      "stars": 832,
       "momentum": 26,
       "tags": [
         "python"
@@ -28783,7 +28901,7 @@
       "topics": [],
       "archived_at": null,
       "first_seen": "2026-06-10",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "also_seen": [],
       "stars_history": {
         "2026-06-10": 261,
@@ -28792,11 +28910,12 @@
         "2026-06-29": 191,
         "2026-06-30": 224,
         "2026-12-31": 134,
-        "2027-01-01": 683
+        "2027-01-01": 683,
+        "2027-01-02": 832
       },
       "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Collect a dossier on a person by username from 3000+ sites",
       "trend": "up",
-      "trend_delta": 459
+      "trend_delta": 608
     },
     {
       "id": "github:activeloopai/hivemind",
